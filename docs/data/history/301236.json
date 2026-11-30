@@ -3,18 +3,6 @@
   "name": "软通动力",
   "history": [
     {
-      "date": "2026-10-27",
-      "rank": 653
-    },
-    {
-      "date": "2026-10-28",
-      "rank": 837
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 803
-    },
-    {
       "date": "2026-10-30",
       "rank": 817
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-11-26",
-      "rank": 95
+      "rank": 82
     },
     {
       "date": "2026-11-27",
-      "rank": 79,
-      "price": 35.86,
-      "change_pct": 20.01
+      "rank": 38
+    },
+    {
+      "date": "2026-11-28",
+      "rank": 30
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 60
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 82,
+      "price": 40.48,
+      "change_pct": 12.8834
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 632.0,
-  "best_rank": 79,
+  "avg_rank": 564.0,
+  "best_rank": 30,
   "trend": "stable"
 }

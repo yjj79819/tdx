@@ -3,18 +3,6 @@
   "name": "大位科技",
   "history": [
     {
-      "date": "2026-10-27",
-      "rank": 999
-    },
-    {
-      "date": "2026-10-28",
-      "rank": 1034
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 984
-    },
-    {
       "date": "2026-10-30",
       "rank": 1480
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-11-26",
-      "rank": 257
+      "rank": 227
     },
     {
       "date": "2026-11-27",
-      "rank": 67,
-      "price": 5.93,
-      "change_pct": 10.02
+      "rank": 133
+    },
+    {
+      "date": "2026-11-28",
+      "rank": 117
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 179
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 54,
+      "price": 6.52,
+      "change_pct": 9.9494
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 878.0,
-  "best_rank": 67,
+  "avg_rank": 795.8,
+  "best_rank": 54,
   "trend": "stable"
 }

@@ -3,22 +3,6 @@
   "name": "金安国纪",
   "history": [
     {
-      "date": "2026-10-26",
-      "rank": 69
-    },
-    {
-      "date": "2026-10-27",
-      "rank": 10
-    },
-    {
-      "date": "2026-10-28",
-      "rank": 23
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 11
-    },
-    {
       "date": "2026-10-30",
       "rank": 18
     },
@@ -124,18 +108,34 @@
     },
     {
       "date": "2026-11-25",
-      "rank": 68
+      "rank": 64
     },
     {
       "date": "2026-11-26",
-      "rank": 63,
-      "price": 46.78,
-      "change_pct": 1.7
+      "rank": 91
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 132
+    },
+    {
+      "date": "2026-11-28",
+      "rank": 153
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 104
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 99,
+      "price": 56.15,
+      "change_pct": 9.1139
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 59.7,
-  "best_rank": 10,
+  "avg_rank": 72.2,
+  "best_rank": 14,
   "trend": "stable"
 }

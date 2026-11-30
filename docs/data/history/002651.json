@@ -3,10 +3,6 @@
   "name": "利君股份",
   "history": [
     {
-      "date": "2026-10-28",
-      "rank": 1931
-    },
-    {
       "date": "2026-11-02",
       "rank": 449
     },
@@ -52,18 +48,30 @@
     },
     {
       "date": "2026-11-26",
-      "rank": 72
+      "rank": 80
     },
     {
       "date": "2026-11-27",
-      "rank": 39,
-      "price": 9.56,
-      "change_pct": 10.01
+      "rank": 53
+    },
+    {
+      "date": "2026-11-28",
+      "rank": 34
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 71
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 43,
+      "price": 10.14,
+      "change_pct": 6.0669
     }
   ],
-  "continuous_days": 14,
-  "monthly_count": 14,
-  "avg_rank": 1094.4,
-  "best_rank": 39,
+  "continuous_days": 16,
+  "monthly_count": 16,
+  "avg_rank": 847.6,
+  "best_rank": 34,
   "trend": "stable"
 }

@@ -3,18 +3,6 @@
   "name": "骏亚科技",
   "history": [
     {
-      "date": "2026-10-27",
-      "rank": 752
-    },
-    {
-      "date": "2026-10-28",
-      "rank": 879
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 837
-    },
-    {
       "date": "2026-10-30",
       "rank": 1137
     },
@@ -116,18 +104,30 @@
     },
     {
       "date": "2026-11-26",
-      "rank": 117
+      "rank": 126
     },
     {
       "date": "2026-11-27",
-      "rank": 58,
-      "price": 15.97,
-      "change_pct": 9.99
+      "rank": 97
+    },
+    {
+      "date": "2026-11-28",
+      "rank": 58
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 155
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 56,
+      "price": 17.57,
+      "change_pct": 10.0188
     }
   ],
   "continuous_days": 30,
   "monthly_count": 30,
-  "avg_rank": 977.7,
-  "best_rank": 58,
+  "avg_rank": 906.0,
+  "best_rank": 56,
   "trend": "stable"
 }

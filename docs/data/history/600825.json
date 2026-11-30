@@ -3,18 +3,6 @@
   "name": "新华传媒",
   "history": [
     {
-      "date": "2026-10-27",
-      "rank": 11
-    },
-    {
-      "date": "2026-10-28",
-      "rank": 8
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 10
-    },
-    {
       "date": "2026-10-30",
       "rank": 19
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-11-26",
-      "rank": 21
+      "rank": 20
     },
     {
       "date": "2026-11-27",
-      "rank": 12,
-      "price": 12.36,
-      "change_pct": 9.96
+      "rank": 48
+    },
+    {
+      "date": "2026-11-28",
+      "rank": 51
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 33
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 19,
+      "price": 13.6,
+      "change_pct": 10.0324
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 30.1,
+  "avg_rank": 33.5,
   "best_rank": 5,
   "trend": "stable"
 }

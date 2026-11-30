@@ -3,18 +3,6 @@
   "name": "西陇科学",
   "history": [
     {
-      "date": "2026-10-27",
-      "rank": 1132
-    },
-    {
-      "date": "2026-10-28",
-      "rank": 989
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 1168
-    },
-    {
       "date": "2026-10-30",
       "rank": 1237
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-11-26",
-      "rank": 66
+      "rank": 69
     },
     {
       "date": "2026-11-27",
-      "rank": 42,
-      "price": 9.17,
-      "change_pct": 5.04
+      "rank": 101
+    },
+    {
+      "date": "2026-11-28",
+      "rank": 102
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 95
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 83,
+      "price": 9.13,
+      "change_pct": -0.4362
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 807.2,
+  "avg_rank": 715.1,
   "best_rank": 26,
   "trend": "stable"
 }

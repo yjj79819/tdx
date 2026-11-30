@@ -3,18 +3,6 @@
   "name": "龙江交通",
   "history": [
     {
-      "date": "2026-10-27",
-      "rank": 470
-    },
-    {
-      "date": "2026-10-28",
-      "rank": 124
-    },
-    {
-      "date": "2026-10-29",
-      "rank": 173
-    },
-    {
       "date": "2026-10-30",
       "rank": 253
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-11-26",
-      "rank": 69
+      "rank": 73
     },
     {
       "date": "2026-11-27",
-      "rank": 38,
-      "price": 4.18,
-      "change_pct": -5.0
+      "rank": 129
+    },
+    {
+      "date": "2026-11-28",
+      "rank": 136
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 151
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 90,
+      "price": 4.26,
+      "change_pct": 1.9139
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 87.2,
+  "avg_rank": 78.0,
   "best_rank": 7,
   "trend": "stable"
 }

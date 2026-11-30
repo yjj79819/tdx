@@ -12,18 +12,62 @@
     },
     {
       "date": "2026-11-18",
-      "rank": 41
+      "rank": 40
     },
     {
       "date": "2026-11-19",
-      "rank": 65,
-      "price": 55.98,
-      "change_pct": 19.97
+      "rank": 143
+    },
+    {
+      "date": "2026-11-20",
+      "rank": 163
+    },
+    {
+      "date": "2026-11-21",
+      "rank": 137
+    },
+    {
+      "date": "2026-11-22",
+      "rank": 113
+    },
+    {
+      "date": "2026-11-23",
+      "rank": 131
+    },
+    {
+      "date": "2026-11-24",
+      "rank": 178
+    },
+    {
+      "date": "2026-11-25",
+      "rank": 149
+    },
+    {
+      "date": "2026-11-26",
+      "rank": 65
+    },
+    {
+      "date": "2026-11-27",
+      "rank": 27
+    },
+    {
+      "date": "2026-11-28",
+      "rank": 25
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 42
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 34,
+      "price": 82.56,
+      "change_pct": 20.0
     }
   ],
-  "continuous_days": 4,
-  "monthly_count": 4,
-  "avg_rank": 158.5,
-  "best_rank": 41,
+  "continuous_days": 15,
+  "monthly_count": 15,
+  "avg_rank": 118.3,
+  "best_rank": 25,
   "trend": "stable"
 }
