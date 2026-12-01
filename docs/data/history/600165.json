@@ -1,0 +1,25 @@
+{
+  "code": "600165",
+  "name": "宁科生物",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "rank": 1894
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 343
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 90,
+      "price": 3.05,
+      "change_pct": 10.1083
+    }
+  ],
+  "continuous_days": 3,
+  "monthly_count": 3,
+  "avg_rank": 775.7,
+  "best_rank": 90,
+  "trend": "stable"
+}

@@ -3,14 +3,6 @@
   "name": "金螳螂",
   "history": [
     {
-      "date": "2026-10-30",
-      "rank": 396
-    },
-    {
-      "date": "2026-10-31",
-      "rank": 417
-    },
-    {
       "date": "2026-11-01",
       "rank": 497
     },
@@ -124,18 +116,22 @@
     },
     {
       "date": "2026-11-29",
-      "rank": 32
+      "rank": 29
     },
     {
       "date": "2026-11-30",
-      "rank": 11,
-      "price": 5.3,
-      "change_pct": 9.96
+      "rank": 12
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 16,
+      "price": 5.41,
+      "change_pct": 2.0755
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 135.2,
-  "best_rank": 11,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 113.8,
+  "best_rank": 12,
   "trend": "stable"
 }

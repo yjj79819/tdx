@@ -3,14 +3,6 @@
   "name": "华正新材",
   "history": [
     {
-      "date": "2026-10-30",
-      "rank": 125
-    },
-    {
-      "date": "2026-10-31",
-      "rank": 118
-    },
-    {
       "date": "2026-11-01",
       "rank": 147
     },
@@ -124,18 +116,22 @@
     },
     {
       "date": "2026-11-29",
-      "rank": 186
+      "rank": 182
     },
     {
       "date": "2026-11-30",
-      "rank": 89,
-      "price": 137.78,
-      "change_pct": 10.0
+      "rank": 77
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 50,
+      "price": 151.56,
+      "change_pct": 10.0015
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 194.7,
-  "best_rank": 89,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 194.3,
+  "best_rank": 50,
   "trend": "stable"
 }

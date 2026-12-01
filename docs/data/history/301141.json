@@ -1,0 +1,21 @@
+{
+  "code": "301141",
+  "name": "中科磁业",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "rank": 228
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 99,
+      "price": 38.1,
+      "change_pct": 20.0
+    }
+  ],
+  "continuous_days": 2,
+  "monthly_count": 2,
+  "avg_rank": 163.5,
+  "best_rank": 99,
+  "trend": "stable"
+}
