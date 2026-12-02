@@ -3,10 +3,6 @@
   "name": "神州数码",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 1173
-    },
-    {
       "date": "2026-11-02",
       "rank": 1431
     },
@@ -124,14 +120,16 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 70,
-      "price": 23.79,
-      "change_pct": 1.28
+      "rank": 43
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 42
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 656.3,
-  "best_rank": 52,
+  "avg_rank": 618.9,
+  "best_rank": 42,
   "trend": "stable"
 }

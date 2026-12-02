@@ -3,10 +3,6 @@
   "name": "新华传媒",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 5
-    },
-    {
       "date": "2026-11-02",
       "rank": 23
     },
@@ -124,14 +120,16 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 52,
-      "price": 12.24,
-      "change_pct": -10.0
+      "rank": 67
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 67
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 36.1,
-  "best_rank": 5,
+  "avg_rank": 38.5,
+  "best_rank": 11,
   "trend": "stable"
 }

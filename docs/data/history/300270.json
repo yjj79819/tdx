@@ -1,0 +1,19 @@
+{
+  "code": "300270",
+  "name": "中威电子",
+  "history": [
+    {
+      "date": "2026-12-01",
+      "rank": 291
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 278
+    }
+  ],
+  "continuous_days": 2,
+  "monthly_count": 2,
+  "avg_rank": 284.5,
+  "best_rank": 278,
+  "trend": "stable"
+}

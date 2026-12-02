@@ -3,10 +3,6 @@
   "name": "华丰科技",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 1284
-    },
-    {
       "date": "2026-11-02",
       "rank": 1258
     },
@@ -124,14 +120,16 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 81,
-      "price": 131.1,
-      "change_pct": -1.48
+      "rank": 29
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 28
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 518.6,
-  "best_rank": 35,
+  "avg_rank": 476.5,
+  "best_rank": 28,
   "trend": "stable"
 }

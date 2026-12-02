@@ -3,10 +3,6 @@
   "name": "中国稀土",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 301
-    },
-    {
       "date": "2026-11-02",
       "rank": 556
     },
@@ -124,14 +120,16 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 9,
-      "price": 43.49,
-      "change_pct": 9.99
+      "rank": 22
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 23
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 319.5,
-  "best_rank": 9,
+  "avg_rank": 311.0,
+  "best_rank": 15,
   "trend": "stable"
 }

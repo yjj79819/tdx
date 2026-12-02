@@ -1,0 +1,23 @@
+{
+  "code": "600505",
+  "name": "西昌电力",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "rank": 328
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 201
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 197
+    }
+  ],
+  "continuous_days": 3,
+  "monthly_count": 3,
+  "avg_rank": 242.0,
+  "best_rank": 197,
+  "trend": "stable"
+}

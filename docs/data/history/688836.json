@@ -3,10 +3,6 @@
   "name": "宇树科技",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 2
-    },
-    {
       "date": "2026-11-02",
       "rank": 8
     },
@@ -124,14 +120,16 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 42,
-      "price": 745.7,
-      "change_pct": -8.04
+      "rank": 21
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 21
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 16.2,
+  "avg_rank": 16.1,
   "best_rank": 1,
   "trend": "stable"
 }

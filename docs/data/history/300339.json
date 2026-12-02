@@ -3,10 +3,6 @@
   "name": "润和软件",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 315
-    },
-    {
       "date": "2026-11-02",
       "rank": 603
     },
@@ -124,14 +120,16 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 54,
-      "price": 39.71,
-      "change_pct": -4.61
+      "rank": 7
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 7
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 498.5,
-  "best_rank": 14,
+  "avg_rank": 487.1,
+  "best_rank": 7,
   "trend": "stable"
 }

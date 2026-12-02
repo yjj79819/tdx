@@ -3,10 +3,6 @@
   "name": "冰山冷热",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 12
-    },
-    {
       "date": "2026-11-02",
       "rank": 11
     },
@@ -124,14 +120,16 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 11,
-      "price": 14.38,
-      "change_pct": -10.01
+      "rank": 9
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 9
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 9.3,
+  "avg_rank": 9.2,
   "best_rank": 2,
   "trend": "stable"
 }

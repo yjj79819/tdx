@@ -3,10 +3,6 @@
   "name": "中京电子",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 321
-    },
-    {
       "date": "2026-11-02",
       "rank": 417
     },
@@ -124,14 +120,16 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 6,
-      "price": 20.7,
-      "change_pct": -3.27
+      "rank": 5
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 5
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 277.0,
+  "avg_rank": 266.7,
   "best_rank": 4,
   "trend": "stable"
 }

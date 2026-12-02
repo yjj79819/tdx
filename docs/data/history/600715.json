@@ -3,10 +3,6 @@
   "name": "文投控股",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 42
-    },
-    {
       "date": "2026-11-02",
       "rank": 17
     },
@@ -124,14 +120,16 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 41,
-      "price": 2.75,
-      "change_pct": -9.24
+      "rank": 78
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 77
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 22.3,
+  "avg_rank": 24.6,
   "best_rank": 1,
   "trend": "stable"
 }
