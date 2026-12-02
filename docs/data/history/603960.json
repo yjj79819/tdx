@@ -56,7 +56,9 @@
     },
     {
       "date": "2026-12-02",
-      "rank": 27
+      "rank": 27,
+      "price": 22.65,
+      "change_pct": 6.49
     }
   ],
   "continuous_days": 14,
