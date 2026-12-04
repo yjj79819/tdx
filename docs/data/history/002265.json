@@ -3,14 +3,6 @@
   "name": "建设工业",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 389
-    },
-    {
-      "date": "2026-11-02",
-      "rank": 374
-    },
-    {
       "date": "2026-11-03",
       "rank": 439
     },
@@ -124,14 +116,26 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 63,
-      "price": 22.65,
-      "change_pct": 10.0
+      "rank": 166
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 74
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 75
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 90,
+      "price": 23.1,
+      "change_pct": -3.3041
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 511.8,
-  "best_rank": 63,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 482.7,
+  "best_rank": 74,
   "trend": "stable"
 }

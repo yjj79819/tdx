@@ -3,10 +3,6 @@
   "name": "启明星辰",
   "history": [
     {
-      "date": "2026-11-02",
-      "rank": 678
-    },
-    {
       "date": "2026-11-03",
       "rank": 781
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-02",
-      "rank": 157,
-      "price": 14.71,
-      "change_pct": 10.02
+      "rank": 83
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 82
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 38,
+      "price": 15.88,
+      "change_pct": 1.2771
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 818.3,
-  "best_rank": 157,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 773.0,
+  "best_rank": 38,
   "trend": "stable"
 }

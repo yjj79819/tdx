@@ -1,0 +1,37 @@
+{
+  "code": "688489",
+  "name": "三未信安",
+  "history": [
+    {
+      "date": "2026-11-29",
+      "rank": 1342
+    },
+    {
+      "date": "2026-11-30",
+      "rank": 438
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 652
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 168
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 127
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 37,
+      "price": 49.61,
+      "change_pct": 20.0048
+    }
+  ],
+  "continuous_days": 6,
+  "monthly_count": 6,
+  "avg_rank": 460.7,
+  "best_rank": 37,
+  "trend": "stable"
+}

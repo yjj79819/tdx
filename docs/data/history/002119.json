@@ -3,22 +3,6 @@
   "name": "康强电子",
   "history": [
     {
-      "date": "2026-10-30",
-      "rank": 675
-    },
-    {
-      "date": "2026-10-31",
-      "rank": 743
-    },
-    {
-      "date": "2026-11-01",
-      "rank": 531
-    },
-    {
-      "date": "2026-11-02",
-      "rank": 514
-    },
-    {
       "date": "2026-11-03",
       "rank": 354
     },
@@ -124,18 +108,34 @@
     },
     {
       "date": "2026-11-29",
-      "rank": 148
+      "rank": 142
     },
     {
       "date": "2026-11-30",
-      "rank": 55,
-      "price": 19.93,
-      "change_pct": 9.99
+      "rank": 146
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 213
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 373
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 375
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 94,
+      "price": 20.7,
+      "change_pct": 1.4209
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 413.0,
-  "best_rank": 55,
+  "avg_rank": 371.7,
+  "best_rank": 94,
   "trend": "stable"
 }

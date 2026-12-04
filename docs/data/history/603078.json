@@ -3,14 +3,6 @@
   "name": "江化微",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 1629
-    },
-    {
-      "date": "2026-11-02",
-      "rank": 1677
-    },
-    {
       "date": "2026-11-03",
       "rank": 1219
     },
@@ -120,14 +112,26 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 58,
-      "price": 32.15,
-      "change_pct": 5.9
+      "rank": 130
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 68
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 69
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 100,
+      "price": 30.05,
+      "change_pct": -2.4959
     }
   ],
-  "continuous_days": 30,
-  "monthly_count": 30,
-  "avg_rank": 821.1,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 697.9,
   "best_rank": 50,
   "trend": "stable"
 }

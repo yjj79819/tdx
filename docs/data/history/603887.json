@@ -3,10 +3,6 @@
   "name": "城地香江",
   "history": [
     {
-      "date": "2026-11-02",
-      "rank": 1284
-    },
-    {
       "date": "2026-11-03",
       "rank": 1888
     },
@@ -116,14 +112,22 @@
     },
     {
       "date": "2026-12-02",
-      "rank": 151,
-      "price": 9.81,
-      "change_pct": 9.98
+      "rank": 79
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 95
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 98,
+      "price": 9.28,
+      "change_pct": -3.3333
     }
   ],
-  "continuous_days": 29,
-  "monthly_count": 29,
-  "avg_rank": 835.9,
-  "best_rank": 103,
+  "continuous_days": 30,
+  "monthly_count": 30,
+  "avg_rank": 769.2,
+  "best_rank": 79,
   "trend": "stable"
 }

@@ -80,14 +80,22 @@
     },
     {
       "date": "2026-12-02",
-      "rank": 62,
-      "price": 3.8,
-      "change_pct": -5.0
+      "rank": 73
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 79
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 79,
+      "price": 3.2,
+      "change_pct": -6.4327
     }
   ],
-  "continuous_days": 20,
-  "monthly_count": 20,
-  "avg_rank": 690.9,
+  "continuous_days": 22,
+  "monthly_count": 22,
+  "avg_rank": 635.8,
   "best_rank": 29,
   "trend": "stable"
 }

@@ -3,10 +3,6 @@
   "name": "黑芝麻",
   "history": [
     {
-      "date": "2026-11-02",
-      "rank": 247
-    },
-    {
       "date": "2026-11-03",
       "rank": 477
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-02",
-      "rank": 35,
-      "price": 6.66,
-      "change_pct": 10.08
+      "rank": 23
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 25
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 45,
+      "price": 6.42,
+      "change_pct": -5.0222
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 858.0,
-  "best_rank": 35,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 825.3,
+  "best_rank": 23,
   "trend": "stable"
 }

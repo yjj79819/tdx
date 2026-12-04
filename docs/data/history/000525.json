@@ -3,10 +3,6 @@
   "name": "红太阳",
   "history": [
     {
-      "date": "2026-11-02",
-      "rank": 57
-    },
-    {
       "date": "2026-11-03",
       "rank": 177
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-02",
-      "rank": 87,
-      "price": 5.18,
-      "change_pct": 9.98
+      "rank": 26
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 24
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 17,
+      "price": 5.5,
+      "change_pct": -3.3333
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 315.9,
-  "best_rank": 18,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 303.6,
+  "best_rank": 17,
   "trend": "stable"
 }

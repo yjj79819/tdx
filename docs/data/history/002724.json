@@ -3,10 +3,6 @@
   "name": "海洋王",
   "history": [
     {
-      "date": "2026-11-02",
-      "rank": 7
-    },
-    {
       "date": "2026-11-03",
       "rank": 28
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-02",
-      "rank": 65,
-      "price": 10.95,
-      "change_pct": 10.05
+      "rank": 62
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 64
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 88,
+      "price": 10.29,
+      "change_pct": 3.2129
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 66.9,
-  "best_rank": 7,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 69.2,
+  "best_rank": 24,
   "trend": "stable"
 }

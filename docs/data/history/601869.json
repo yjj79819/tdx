@@ -3,10 +3,6 @@
   "name": "长飞光纤",
   "history": [
     {
-      "date": "2026-11-02",
-      "rank": 101
-    },
-    {
       "date": "2026-11-03",
       "rank": 110
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-02",
-      "rank": 44,
-      "price": 282.81,
-      "change_pct": 10.0
+      "rank": 67
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 70
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 96,
+      "price": 285.94,
+      "change_pct": 0.9104
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 137.7,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 136.2,
   "best_rank": 44,
   "trend": "stable"
 }

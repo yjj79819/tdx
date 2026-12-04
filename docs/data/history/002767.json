@@ -1,0 +1,33 @@
+{
+  "code": "002767",
+  "name": "先锋电子",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "rank": 1138
+    },
+    {
+      "date": "2026-12-01",
+      "rank": 671
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 250
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 234
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 78,
+      "price": 16.91,
+      "change_pct": 2.9233
+    }
+  ],
+  "continuous_days": 5,
+  "monthly_count": 5,
+  "avg_rank": 474.2,
+  "best_rank": 78,
+  "trend": "stable"
+}
