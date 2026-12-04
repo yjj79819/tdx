@@ -3,10 +3,6 @@
   "name": "紫光股份",
   "history": [
     {
-      "date": "2026-11-02",
-      "rank": 172
-    },
-    {
       "date": "2026-11-03",
       "rank": 122
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-02",
-      "rank": 55,
-      "price": 26.67,
-      "change_pct": 5.83
+      "rank": 71
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 89
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 88,
+      "price": 25.58,
+      "change_pct": -2.959
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 122.5,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 119.3,
   "best_rank": 55,
   "trend": "stable"
 }
