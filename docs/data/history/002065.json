@@ -3,18 +3,6 @@
   "name": "东华软件",
   "history": [
     {
-      "date": "2026-11-03",
-      "rank": 1385
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 1326
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 1522
-    },
-    {
       "date": "2026-11-06",
       "rank": 1667
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-03",
-      "rank": 33
+      "rank": 34
     },
     {
       "date": "2026-12-04",
-      "rank": 48,
-      "price": 7.35,
-      "change_pct": -0.41
+      "rank": 41
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 27
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 18
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 12,
+      "price": 7.99,
+      "change_pct": 8.7075
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 1063.7,
-  "best_rank": 33,
+  "avg_rank": 933.0,
+  "best_rank": 12,
   "trend": "stable"
 }

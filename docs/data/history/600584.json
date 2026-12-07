@@ -3,18 +3,6 @@
   "name": "长电科技",
   "history": [
     {
-      "date": "2026-11-03",
-      "rank": 29
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 22
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 45
-    },
-    {
       "date": "2026-11-06",
       "rank": 101
     },
@@ -128,14 +116,26 @@
     },
     {
       "date": "2026-12-04",
-      "rank": 64,
-      "price": 58.5,
-      "change_pct": -3.94
+      "rank": 73
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 71
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 58
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 61,
+      "price": 56.86,
+      "change_pct": -2.8034
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 56.4,
+  "avg_rank": 59.7,
   "best_rank": 17,
   "trend": "stable"
 }

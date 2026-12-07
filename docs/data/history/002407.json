@@ -3,18 +3,6 @@
   "name": "多氟多",
   "history": [
     {
-      "date": "2026-11-03",
-      "rank": 174
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 104
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 192
-    },
-    {
       "date": "2026-11-06",
       "rank": 294
     },
@@ -128,14 +116,26 @@
     },
     {
       "date": "2026-12-04",
-      "rank": 20,
-      "price": 21.37,
-      "change_pct": -9.98
+      "rank": 83
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 107
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 59
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 48,
+      "price": 19.52,
+      "change_pct": -8.657
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 243.6,
+  "avg_rank": 237.6,
   "best_rank": 19,
   "trend": "stable"
 }

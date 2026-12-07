@@ -3,18 +3,6 @@
   "name": "凡拓数创",
   "history": [
     {
-      "date": "2026-11-03",
-      "rank": 74
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 48
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 79
-    },
-    {
       "date": "2026-11-06",
       "rank": 90
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-03",
-      "rank": 66
+      "rank": 65
     },
     {
       "date": "2026-12-04",
-      "rank": 71,
-      "price": 79.92,
-      "change_pct": -12.04
+      "rank": 113
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 115
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 79
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 84,
+      "price": 79.08,
+      "change_pct": -1.0511
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 64.5,
+  "avg_rank": 68.2,
   "best_rank": 18,
   "trend": "stable"
 }

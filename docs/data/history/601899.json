@@ -3,18 +3,6 @@
   "name": "紫金矿业",
   "history": [
     {
-      "date": "2026-11-03",
-      "rank": 44
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 50
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 70
-    },
-    {
       "date": "2026-11-06",
       "rank": 61
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-03",
-      "rank": 103
+      "rank": 91
     },
     {
       "date": "2026-12-04",
-      "rank": 62,
-      "price": 24.05,
-      "change_pct": -2.63
+      "rank": 77
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 79
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 92
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 98,
+      "price": 24.35,
+      "change_pct": 1.2474
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 76.0,
+  "avg_rank": 79.4,
   "best_rank": 25,
   "trend": "stable"
 }

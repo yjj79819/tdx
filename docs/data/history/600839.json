@@ -3,18 +3,6 @@
   "name": "四川长虹",
   "history": [
     {
-      "date": "2026-11-03",
-      "rank": 459
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 507
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 569
-    },
-    {
       "date": "2026-11-06",
       "rank": 570
     },
@@ -128,14 +116,26 @@
     },
     {
       "date": "2026-12-04",
-      "rank": 7,
-      "price": 8.6,
-      "change_pct": 9.97
+      "rank": 1
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 1
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 2
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 1,
+      "price": 9.26,
+      "change_pct": 7.6744
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 245.2,
-  "best_rank": 5,
+  "avg_rank": 197.2,
+  "best_rank": 1,
   "trend": "stable"
 }

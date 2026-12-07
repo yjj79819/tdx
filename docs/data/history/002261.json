@@ -3,18 +3,6 @@
   "name": "拓维信息",
   "history": [
     {
-      "date": "2026-11-03",
-      "rank": 497
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 428
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 305
-    },
-    {
       "date": "2026-11-06",
       "rank": 504
     },
@@ -128,14 +116,26 @@
     },
     {
       "date": "2026-12-04",
-      "rank": 6,
-      "price": 32.36,
-      "change_pct": 4.79
+      "rank": 6
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 5
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 7
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 7,
+      "price": 33.0,
+      "change_pct": 1.9778
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 177.4,
+  "avg_rank": 139.6,
   "best_rank": 4,
   "trend": "stable"
 }

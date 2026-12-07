@@ -1,12 +1,15 @@
 {
-  "last_update": "2026-12-04 13:39:51",
-  "stock_count": 28,
+  "last_update": "2026-12-07 09:20:14",
+  "stock_count": 42,
   "data_version": "3.0",
-  "unique_stocks": 28,
-  "total_records": 6244,
-  "dates": 223,
-  "latest_date": "2026-12-04",
+  "unique_stocks": 42,
+  "total_records": 9492,
+  "dates": 226,
+  "latest_date": "2026-12-07",
   "available_dates": [
+    "2026-12-07",
+    "2026-12-06",
+    "2026-12-05",
     "2026-12-04",
     "2026-12-03",
     "2026-12-02",
@@ -230,6 +233,5 @@
     "2026-04-28",
     "2026-04-27",
     "2026-04-26"
-  ],
-  "last_price_update": "2026-12-07 09:16:50"
+  ]
 }

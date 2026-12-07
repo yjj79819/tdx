@@ -3,26 +3,6 @@
   "name": "皇台酒业",
   "history": [
     {
-      "date": "2026-11-01",
-      "rank": 36
-    },
-    {
-      "date": "2026-11-02",
-      "rank": 25
-    },
-    {
-      "date": "2026-11-03",
-      "rank": 13
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 12
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 17
-    },
-    {
       "date": "2026-11-06",
       "rank": 42
     },
@@ -124,14 +104,38 @@
     },
     {
       "date": "2026-12-01",
-      "rank": 53,
-      "price": 16.18,
-      "change_pct": 9.99
+      "rank": 70
+    },
+    {
+      "date": "2026-12-02",
+      "rank": 161
+    },
+    {
+      "date": "2026-12-03",
+      "rank": 56
+    },
+    {
+      "date": "2026-12-04",
+      "rank": 67
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 73
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 28
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 44,
+      "price": 18.2,
+      "change_pct": 7.438
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 103.6,
-  "best_rank": 12,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 111.1,
+  "best_rank": 17,
   "trend": "stable"
 }

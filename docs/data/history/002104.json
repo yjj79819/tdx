@@ -3,18 +3,6 @@
   "name": "恒宝股份",
   "history": [
     {
-      "date": "2026-11-03",
-      "rank": 1110
-    },
-    {
-      "date": "2026-11-04",
-      "rank": 1018
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 1207
-    },
-    {
       "date": "2026-11-06",
       "rank": 995
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-03",
-      "rank": 36
+      "rank": 38
     },
     {
       "date": "2026-12-04",
-      "rank": 35,
-      "price": 10.23,
-      "change_pct": 8.03
+      "rank": 49
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 43
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 36
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 73,
+      "price": 10.77,
+      "change_pct": 5.2786
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 979.1,
-  "best_rank": 35,
+  "avg_rank": 880.2,
+  "best_rank": 36,
   "trend": "stable"
 }
