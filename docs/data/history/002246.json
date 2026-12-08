@@ -3,10 +3,6 @@
   "name": "北化股份",
   "history": [
     {
-      "date": "2026-11-06",
-      "rank": 1840
-    },
-    {
       "date": "2026-11-07",
       "rank": 1717
     },
@@ -108,18 +104,22 @@
     },
     {
       "date": "2026-12-06",
-      "rank": 94
+      "rank": 97
     },
     {
       "date": "2026-12-07",
-      "rank": 58,
-      "price": 22.13,
-      "change_pct": -10.0
+      "rank": 116
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 90,
+      "price": 20.25,
+      "change_pct": -8.4953
     }
   ],
   "continuous_days": 28,
   "monthly_count": 28,
-  "avg_rank": 989.8,
+  "avg_rank": 929.4,
   "best_rank": 17,
   "trend": "stable"
 }

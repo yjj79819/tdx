@@ -3,10 +3,6 @@
   "name": "华映科技",
   "history": [
     {
-      "date": "2026-11-06",
-      "rank": 1743
-    },
-    {
       "date": "2026-11-07",
       "rank": 1503
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 9,
-      "price": 4.37,
-      "change_pct": 10.08
+      "rank": 8
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 10,
+      "price": 4.49,
+      "change_pct": 2.746
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 794.6,
+  "avg_rank": 740.4,
   "best_rank": 7,
   "trend": "stable"
 }

@@ -3,18 +3,6 @@
   "name": "中嘉博创",
   "history": [
     {
-      "date": "2026-11-04",
-      "rank": 838
-    },
-    {
-      "date": "2026-11-05",
-      "rank": 615
-    },
-    {
-      "date": "2026-11-06",
-      "rank": 809
-    },
-    {
       "date": "2026-11-07",
       "rank": 804
     },
@@ -116,18 +104,34 @@
     },
     {
       "date": "2026-12-03",
-      "rank": 100
+      "rank": 104
     },
     {
       "date": "2026-12-04",
-      "rank": 74,
-      "price": 4.07,
-      "change_pct": -9.96
+      "rank": 105
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 111
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 183
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 108
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 43,
+      "price": 4.09,
+      "change_pct": 9.9462
     }
   ],
-  "continuous_days": 30,
-  "monthly_count": 30,
-  "avg_rank": 566.1,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 490.4,
   "best_rank": 18,
   "trend": "stable"
 }

@@ -3,10 +3,6 @@
   "name": "深圳华强",
   "history": [
     {
-      "date": "2026-11-06",
-      "rank": 847
-    },
-    {
       "date": "2026-11-07",
       "rank": 776
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 8,
-      "price": 29.34,
-      "change_pct": 10.01
+      "rank": 9
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 9,
+      "price": 28.5,
+      "change_pct": -2.863
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 287.0,
+  "avg_rank": 260.9,
   "best_rank": 8,
   "trend": "stable"
 }

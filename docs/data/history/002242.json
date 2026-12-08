@@ -3,10 +3,6 @@
   "name": "九阳股份",
   "history": [
     {
-      "date": "2026-11-06",
-      "rank": 7
-    },
-    {
       "date": "2026-11-07",
       "rank": 4
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 5,
-      "price": 36.3,
-      "change_pct": 1.97
+      "rank": 5
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 4,
+      "price": 37.3,
+      "change_pct": 2.7548
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 4.1,
+  "avg_rank": 4.0,
   "best_rank": 1,
   "trend": "stable"
 }

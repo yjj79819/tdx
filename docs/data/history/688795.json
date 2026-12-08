@@ -3,10 +3,6 @@
   "name": "摩尔线程",
   "history": [
     {
-      "date": "2026-11-06",
-      "rank": 426
-    },
-    {
       "date": "2026-11-07",
       "rank": 570
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-06",
-      "rank": 25
+      "rank": 26
     },
     {
       "date": "2026-12-07",
-      "rank": 34,
-      "price": 285.05,
-      "change_pct": 4.58
+      "rank": 38
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 89,
+      "price": 308.44,
+      "change_pct": 8.2056
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 201.7,
-  "best_rank": 25,
+  "avg_rank": 191.3,
+  "best_rank": 26,
   "trend": "stable"
 }

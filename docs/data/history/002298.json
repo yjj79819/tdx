@@ -3,10 +3,6 @@
   "name": "中电鑫龙",
   "history": [
     {
-      "date": "2026-11-06",
-      "rank": 1759
-    },
-    {
       "date": "2026-11-07",
       "rank": 1569
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-06",
-      "rank": 38
+      "rank": 42
     },
     {
       "date": "2026-12-07",
-      "rank": 30,
-      "price": 8.72,
-      "change_pct": 0.35
+      "rank": 76
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 95,
+      "price": 8.16,
+      "change_pct": -6.422
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 668.3,
+  "avg_rank": 617.8,
   "best_rank": 21,
   "trend": "stable"
 }

@@ -3,10 +3,6 @@
   "name": "莲花控股",
   "history": [
     {
-      "date": "2026-11-06",
-      "rank": 372
-    },
-    {
       "date": "2026-11-07",
       "rank": 427
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-06",
-      "rank": 74
+      "rank": 76
     },
     {
       "date": "2026-12-07",
-      "rank": 63,
-      "price": 9.44,
-      "change_pct": -7.63
+      "rank": 84
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 56,
+      "price": 9.8,
+      "change_pct": 3.8136
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 155.2,
+  "avg_rank": 146.1,
   "best_rank": 10,
   "trend": "stable"
 }
