@@ -3,10 +3,6 @@
   "name": "东信和平",
   "history": [
     {
-      "date": "2026-11-08",
-      "rank": 1943
-    },
-    {
       "date": "2026-11-19",
       "rank": 1650
     },
@@ -44,18 +40,42 @@
     },
     {
       "date": "2026-12-03",
-      "rank": 72
+      "rank": 74
     },
     {
       "date": "2026-12-04",
-      "rank": 53,
-      "price": 13.89,
-      "change_pct": 6.76
+      "rank": 82
+    },
+    {
+      "date": "2026-12-05",
+      "rank": 68
+    },
+    {
+      "date": "2026-12-06",
+      "rank": 91
+    },
+    {
+      "date": "2026-12-07",
+      "rank": 146
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 63
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 29
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 27,
+      "price": 15.8,
+      "change_pct": 10.0279
     }
   ],
-  "continuous_days": 12,
-  "monthly_count": 12,
-  "avg_rank": 1296.5,
-  "best_rank": 53,
+  "continuous_days": 17,
+  "monthly_count": 17,
+  "avg_rank": 827.6,
+  "best_rank": 27,
   "trend": "stable"
 }

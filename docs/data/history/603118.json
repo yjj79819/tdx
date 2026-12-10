@@ -3,14 +3,6 @@
   "name": "共进股份",
   "history": [
     {
-      "date": "2026-11-07",
-      "rank": 1012
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 631
-    },
-    {
       "date": "2026-11-09",
       "rank": 758
     },
@@ -124,18 +116,26 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 51
+      "rank": 55
     },
     {
       "date": "2026-12-08",
-      "rank": 57,
-      "price": 15.26,
-      "change_pct": -1.74
+      "rank": 93
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 132
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 99,
+      "price": 15.06,
+      "change_pct": 0.4
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 221.4,
+  "avg_rank": 178.5,
   "best_rank": 18,
   "trend": "stable"
 }

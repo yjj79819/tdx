@@ -3,10 +3,6 @@
   "name": "捷荣技术",
   "history": [
     {
-      "date": "2026-11-07",
-      "rank": 1480
-    },
-    {
       "date": "2026-11-09",
       "rank": 1940
     },
@@ -104,18 +100,26 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 49
+      "rank": 47
     },
     {
       "date": "2026-12-08",
-      "rank": 30,
-      "price": 14.42,
-      "change_pct": 9.99
+      "rank": 65
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 95
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 90,
+      "price": 14.34,
+      "change_pct": 1.4144
     }
   ],
-  "continuous_days": 27,
-  "monthly_count": 27,
-  "avg_rank": 871.9,
-  "best_rank": 30,
+  "continuous_days": 28,
+  "monthly_count": 28,
+  "avg_rank": 795.6,
+  "best_rank": 47,
   "trend": "stable"
 }

@@ -3,18 +3,6 @@
   "name": "合百集团",
   "history": [
     {
-      "date": "2026-11-06",
-      "rank": 389
-    },
-    {
-      "date": "2026-11-07",
-      "rank": 404
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 456
-    },
-    {
       "date": "2026-11-09",
       "rank": 667
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-06",
-      "rank": 68
+      "rank": 67
     },
     {
       "date": "2026-12-07",
-      "rank": 79,
-      "price": 6.35,
-      "change_pct": 2.75
+      "rank": 189
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 170
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 144
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 59,
+      "price": 6.54,
+      "change_pct": 5.9968
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 750.3,
-  "best_rank": 68,
+  "avg_rank": 726.3,
+  "best_rank": 59,
   "trend": "stable"
 }

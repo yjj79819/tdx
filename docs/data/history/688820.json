@@ -3,14 +3,6 @@
   "name": "盛合晶微",
   "history": [
     {
-      "date": "2026-11-07",
-      "rank": 1127
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 977
-    },
-    {
       "date": "2026-11-09",
       "rank": 998
     },
@@ -124,18 +116,26 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 65
+      "rank": 57
     },
     {
       "date": "2026-12-08",
-      "rank": 78,
-      "price": 156.89,
-      "change_pct": 12.18
+      "rank": 105
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 44
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 74,
+      "price": 167.53,
+      "change_pct": 7.6533
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 314.5,
+  "avg_rank": 253.0,
   "best_rank": 42,
   "trend": "stable"
 }

@@ -3,14 +3,6 @@
   "name": "岩山科技",
   "history": [
     {
-      "date": "2026-11-07",
-      "rank": 463
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 412
-    },
-    {
       "date": "2026-11-09",
       "rank": 419
     },
@@ -124,18 +116,26 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 22
+      "rank": 24
     },
     {
       "date": "2026-12-08",
-      "rank": 33,
-      "price": 5.76,
-      "change_pct": 1.05
+      "rank": 33
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 52
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 52,
+      "price": 5.9,
+      "change_pct": -1.8303
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 415.6,
-  "best_rank": 22,
+  "avg_rank": 391.5,
+  "best_rank": 24,
   "trend": "stable"
 }

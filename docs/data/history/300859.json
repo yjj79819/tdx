@@ -1,0 +1,25 @@
+{
+  "code": "300859",
+  "name": "西域旅游",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "rank": 890
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 120
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 84,
+      "price": 24.53,
+      "change_pct": 20.0098
+    }
+  ],
+  "continuous_days": 3,
+  "monthly_count": 3,
+  "avg_rank": 364.7,
+  "best_rank": 84,
+  "trend": "stable"
+}

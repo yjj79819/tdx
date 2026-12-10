@@ -1,0 +1,25 @@
+{
+  "code": "002339",
+  "name": "积成电子",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "rank": 235
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 124
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 87,
+      "price": 6.92,
+      "change_pct": 7.1207
+    }
+  ],
+  "continuous_days": 3,
+  "monthly_count": 3,
+  "avg_rank": 148.7,
+  "best_rank": 87,
+  "trend": "stable"
+}

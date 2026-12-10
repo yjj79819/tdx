@@ -3,14 +3,6 @@
   "name": "楚天龙",
   "history": [
     {
-      "date": "2026-11-07",
-      "rank": 902
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 1179
-    },
-    {
       "date": "2026-11-09",
       "rank": 1190
     },
@@ -124,18 +116,26 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 28
+      "rank": 31
     },
     {
       "date": "2026-12-08",
-      "rank": 36,
-      "price": 14.08,
-      "change_pct": -7.49
+      "rank": 39
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 46
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 44,
+      "price": 14.31,
+      "change_pct": 1.4174
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 731.8,
+  "avg_rank": 669.8,
   "best_rank": 22,
   "trend": "stable"
 }

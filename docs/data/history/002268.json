@@ -3,10 +3,6 @@
   "name": "电科网安",
   "history": [
     {
-      "date": "2026-11-08",
-      "rank": 1873
-    },
-    {
       "date": "2026-11-11",
       "rank": 1964
     },
@@ -92,14 +88,22 @@
     },
     {
       "date": "2026-12-08",
-      "rank": 14,
-      "price": 20.46,
-      "change_pct": 10.0
+      "rank": 8
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 11
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 15,
+      "price": 23.4,
+      "change_pct": 3.9538
     }
   ],
-  "continuous_days": 23,
-  "monthly_count": 23,
-  "avg_rank": 1120.3,
-  "best_rank": 11,
+  "continuous_days": 24,
+  "monthly_count": 24,
+  "avg_rank": 996.4,
+  "best_rank": 8,
   "trend": "stable"
 }

@@ -3,14 +3,6 @@
   "name": "大唐电信",
   "history": [
     {
-      "date": "2026-11-07",
-      "rank": 1825
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 1842
-    },
-    {
       "date": "2026-11-09",
       "rank": 1954
     },
@@ -116,18 +108,26 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 59
+      "rank": 66
     },
     {
       "date": "2026-12-08",
-      "rank": 74,
-      "price": 7.51,
-      "change_pct": -9.95
+      "rank": 24
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 19
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 19,
+      "price": 8.93,
+      "change_pct": 8.1114
     }
   ],
   "continuous_days": 30,
   "monthly_count": 30,
-  "avg_rank": 1236.5,
+  "avg_rank": 1114.1,
   "best_rank": 13,
   "trend": "stable"
 }

@@ -3,18 +3,6 @@
   "name": "星光股份",
   "history": [
     {
-      "date": "2026-11-06",
-      "rank": 646
-    },
-    {
-      "date": "2026-11-07",
-      "rank": 744
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 851
-    },
-    {
       "date": "2026-11-09",
       "rank": 1023
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-06",
-      "rank": 151
+      "rank": 132
     },
     {
       "date": "2026-12-07",
-      "rank": 65,
-      "price": 2.34,
-      "change_pct": 9.86
+      "rank": 180
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 69
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 65
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 76,
+      "price": 2.47,
+      "change_pct": 0.4065
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 770.8,
+  "avg_rank": 710.3,
   "best_rank": 65,
   "trend": "stable"
 }

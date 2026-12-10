@@ -3,14 +3,6 @@
   "name": "古越龙山",
   "history": [
     {
-      "date": "2026-11-07",
-      "rank": 1086
-    },
-    {
-      "date": "2026-11-08",
-      "rank": 1101
-    },
-    {
       "date": "2026-11-09",
       "rank": 1393
     },
@@ -92,18 +84,26 @@
     },
     {
       "date": "2026-12-07",
-      "rank": 117
+      "rank": 137
     },
     {
       "date": "2026-12-08",
-      "rank": 79,
-      "price": 9.23,
-      "change_pct": 6.83
+      "rank": 240
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 179
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 91,
+      "price": 9.39,
+      "change_pct": 6.4626
     }
   ],
   "continuous_days": 24,
   "monthly_count": 24,
-  "avg_rank": 1390.8,
-  "best_rank": 79,
+  "avg_rank": 1318.5,
+  "best_rank": 91,
   "trend": "stable"
 }

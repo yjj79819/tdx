@@ -6,104 +6,6 @@
       {
         "code": "600613",
         "name": "神奇制药",
-        "prev_rank": 4,
-        "prev_price": 8.92,
-        "today_rank": 3,
-        "today_price": 9.07,
-        "price_change": 1.68,
-        "still_in_top50": true,
-        "rank_change": 1
-      },
-      {
-        "code": "600127",
-        "name": "金健米业",
-        "prev_rank": 3,
-        "prev_price": 8.34,
-        "today_rank": 4,
-        "today_price": 8.38,
-        "price_change": 0.48,
-        "still_in_top50": true,
-        "rank_change": -1
-      },
-      {
-        "code": "600721",
-        "name": "百花医药",
-        "prev_rank": 13,
-        "prev_price": 13.2,
-        "today_rank": 15,
-        "today_price": 13.25,
-        "price_change": 0.38,
-        "still_in_top50": true,
-        "rank_change": -2
-      },
-      {
-        "code": "603118",
-        "name": "共进股份",
-        "prev_rank": 10,
-        "prev_price": 17.77,
-        "today_rank": 14,
-        "today_price": 17.72,
-        "price_change": -0.28,
-        "still_in_top50": true,
-        "rank_change": -4
-      },
-      {
-        "code": "002038",
-        "name": "双鹭药业",
-        "prev_rank": 39,
-        "prev_price": 7.08,
-        "today_rank": 50,
-        "today_price": 7.08,
-        "price_change": 0.0,
-        "still_in_top50": true,
-        "rank_change": -11
-      },
-      {
-        "code": "002412",
-        "name": "汉森制药",
-        "prev_rank": 19,
-        "prev_price": 10.19,
-        "today_rank": 24,
-        "today_price": 10.19,
-        "price_change": 0.0,
-        "still_in_top50": true,
-        "rank_change": -5
-      },
-      {
-        "code": "003040",
-        "name": "楚天龙",
-        "prev_rank": 37,
-        "prev_price": 12.79,
-        "today_rank": 46,
-        "today_price": 12.79,
-        "price_change": 0.0,
-        "still_in_top50": true,
-        "rank_change": -9
-      },
-      {
-        "code": "002579",
-        "name": "中京电子",
-        "prev_rank": 35,
-        "prev_price": 14.83,
-        "today_rank": 38,
-        "today_price": 14.85,
-        "price_change": 0.13,
-        "still_in_top50": true,
-        "rank_change": -3
-      }
-    ],
-    "win_rate": 50.0,
-    "win_count": 4,
-    "total": 8,
-    "rank_improved": 1
-  },
-  {
-    "review_date": "2026-08-21",
-    "target_date": "2026-08-21",
-    "results": [
-      {
-        "code": "600613",
-        "name": "神奇制药",
         "prev_rank": 3,
         "prev_price": 9.07,
         "today_rank": 3,
@@ -8818,5 +8720,103 @@
     "win_count": 4,
     "total": 8,
     "rank_improved": 1
+  },
+  {
+    "review_date": "2026-12-10",
+    "target_date": "2026-12-08",
+    "results": [
+      {
+        "code": "002131",
+        "name": "利欧股份",
+        "prev_rank": 8,
+        "prev_price": 4.64,
+        "today_rank": 17,
+        "today_price": 4.61,
+        "price_change": -0.65,
+        "still_in_top50": true,
+        "rank_change": -9
+      },
+      {
+        "code": "600839",
+        "name": "四川长虹",
+        "prev_rank": 5,
+        "prev_price": 9.38,
+        "today_rank": 2,
+        "today_price": 8.75,
+        "price_change": -6.72,
+        "still_in_top50": true,
+        "rank_change": 3
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "prev_rank": 16,
+        "prev_price": 11.36,
+        "today_rank": 16,
+        "today_price": 11.15,
+        "price_change": -1.85,
+        "still_in_top50": true,
+        "rank_change": 0
+      },
+      {
+        "code": "002579",
+        "name": "中京电子",
+        "prev_rank": 11,
+        "prev_price": 16.07,
+        "today_rank": 12,
+        "today_price": 16.82,
+        "price_change": 4.67,
+        "still_in_top50": true,
+        "rank_change": -1
+      },
+      {
+        "code": "000536",
+        "name": "华映科技",
+        "prev_rank": 10,
+        "prev_price": 4.49,
+        "today_rank": "-",
+        "today_price": 4.49,
+        "price_change": 0.0,
+        "still_in_top50": false,
+        "rank_change": 0
+      },
+      {
+        "code": "002272",
+        "name": "川润股份",
+        "prev_rank": 26,
+        "prev_price": 14.33,
+        "today_rank": "-",
+        "today_price": 14.33,
+        "price_change": 0.0,
+        "still_in_top50": false,
+        "rank_change": 0
+      },
+      {
+        "code": "002685",
+        "name": "华东重机",
+        "prev_rank": 24,
+        "prev_price": 8.45,
+        "today_rank": 7,
+        "today_price": 9.35,
+        "price_change": 10.65,
+        "still_in_top50": true,
+        "rank_change": 17
+      },
+      {
+        "code": "000521",
+        "name": "长虹美菱",
+        "prev_rank": 20,
+        "prev_price": 6.07,
+        "today_rank": 21,
+        "today_price": 6.36,
+        "price_change": 4.78,
+        "still_in_top50": true,
+        "rank_change": -1
+      }
+    ],
+    "win_rate": 37.5,
+    "win_count": 3,
+    "total": 8,
+    "rank_improved": 2
   }
 ]
