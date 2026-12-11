@@ -3,10 +3,6 @@
   "name": "中央商场",
   "history": [
     {
-      "date": "2026-11-09",
-      "rank": 1980
-    },
-    {
       "date": "2026-11-11",
       "rank": 845
     },
@@ -112,18 +108,22 @@
     },
     {
       "date": "2026-12-09",
-      "rank": 88
+      "rank": 90
     },
     {
       "date": "2026-12-10",
-      "rank": 47,
-      "price": 3.46,
-      "change_pct": 0.87
+      "rank": 51
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 79,
+      "price": 3.59,
+      "change_pct": 3.7572
     }
   ],
   "continuous_days": 29,
   "monthly_count": 29,
-  "avg_rank": 705.9,
+  "avg_rank": 640.5,
   "best_rank": 45,
   "trend": "stable"
 }

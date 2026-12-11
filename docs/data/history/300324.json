@@ -3,14 +3,6 @@
   "name": "旋极信息",
   "history": [
     {
-      "date": "2026-11-09",
-      "rank": 1783
-    },
-    {
-      "date": "2026-11-10",
-      "rank": 994
-    },
-    {
       "date": "2026-11-11",
       "rank": 1389
     },
@@ -124,18 +116,22 @@
     },
     {
       "date": "2026-12-09",
-      "rank": 34
+      "rank": 35
     },
     {
       "date": "2026-12-10",
-      "rank": 53,
-      "price": 6.29,
-      "change_pct": -2.02
+      "rank": 34
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 83,
+      "price": 5.22,
+      "change_pct": -17.0111
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 189.4,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 108.1,
   "best_rank": 13,
   "trend": "stable"
 }

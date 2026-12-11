@@ -1,0 +1,25 @@
+{
+  "code": "688130",
+  "name": "晶华微",
+  "history": [
+    {
+      "date": "2026-12-04",
+      "rank": 1293
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 355
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 5,
+      "price": 14.29,
+      "change_pct": 0.3511
+    }
+  ],
+  "continuous_days": 3,
+  "monthly_count": 3,
+  "avg_rank": 551.0,
+  "best_rank": 5,
+  "trend": "stable"
+}

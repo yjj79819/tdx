@@ -3,14 +3,6 @@
   "name": "格尔软件",
   "history": [
     {
-      "date": "2026-11-09",
-      "rank": 1427
-    },
-    {
-      "date": "2026-11-10",
-      "rank": 1493
-    },
-    {
       "date": "2026-11-11",
       "rank": 1692
     },
@@ -104,18 +96,22 @@
     },
     {
       "date": "2026-12-09",
-      "rank": 36
+      "rank": 37
     },
     {
       "date": "2026-12-10",
-      "rank": 41,
-      "price": 23.8,
-      "change_pct": 3.03
+      "rank": 49
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 52,
+      "price": 23.05,
+      "change_pct": -3.1513
     }
   ],
-  "continuous_days": 27,
-  "monthly_count": 27,
-  "avg_rank": 1001.6,
+  "continuous_days": 26,
+  "monthly_count": 26,
+  "avg_rank": 930.2,
   "best_rank": 6,
   "trend": "stable"
 }

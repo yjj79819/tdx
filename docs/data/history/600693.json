@@ -3,14 +3,6 @@
   "name": "东百集团",
   "history": [
     {
-      "date": "2026-11-09",
-      "rank": 300
-    },
-    {
-      "date": "2026-11-10",
-      "rank": 328
-    },
-    {
       "date": "2026-11-11",
       "rank": 131
     },
@@ -124,18 +116,22 @@
     },
     {
       "date": "2026-12-09",
-      "rank": 170
+      "rank": 165
     },
     {
       "date": "2026-12-10",
-      "rank": 63,
-      "price": 8.37,
-      "change_pct": 5.28
+      "rank": 71
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 85,
+      "price": 8.89,
+      "change_pct": 6.2127
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 324.7,
-  "best_rank": 63,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 317.8,
+  "best_rank": 71,
   "trend": "stable"
 }

@@ -1,0 +1,29 @@
+{
+  "code": "600658",
+  "name": "电子城",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "rank": 1885
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 507
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 218
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 69,
+      "price": 4.0,
+      "change_pct": 9.8901
+    }
+  ],
+  "continuous_days": 4,
+  "monthly_count": 4,
+  "avg_rank": 669.8,
+  "best_rank": 69,
+  "trend": "stable"
+}

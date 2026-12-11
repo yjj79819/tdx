@@ -1,0 +1,25 @@
+{
+  "code": "000030",
+  "name": "富奥股份",
+  "history": [
+    {
+      "date": "2026-12-09",
+      "rank": 734
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 274
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 80,
+      "price": 4.08,
+      "change_pct": 9.973
+    }
+  ],
+  "continuous_days": 3,
+  "monthly_count": 3,
+  "avg_rank": 362.7,
+  "best_rank": 80,
+  "trend": "stable"
+}

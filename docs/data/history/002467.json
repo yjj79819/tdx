@@ -3,14 +3,6 @@
   "name": "二六三",
   "history": [
     {
-      "date": "2026-11-09",
-      "rank": 1271
-    },
-    {
-      "date": "2026-11-10",
-      "rank": 1242
-    },
-    {
       "date": "2026-11-11",
       "rank": 1504
     },
@@ -120,18 +112,22 @@
     },
     {
       "date": "2026-12-09",
-      "rank": 33
+      "rank": 34
     },
     {
       "date": "2026-12-10",
-      "rank": 23,
-      "price": 5.58,
-      "change_pct": 10.06
+      "rank": 44
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 56,
+      "price": 5.26,
+      "change_pct": -5.7348
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 1308.0,
-  "best_rank": 23,
+  "continuous_days": 30,
+  "monthly_count": 30,
+  "avg_rank": 1270.4,
+  "best_rank": 34,
   "trend": "stable"
 }

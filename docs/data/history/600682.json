@@ -1,0 +1,21 @@
+{
+  "code": "600682",
+  "name": "南京新百",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "rank": 384
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 99,
+      "price": 5.25,
+      "change_pct": 10.0629
+    }
+  ],
+  "continuous_days": 2,
+  "monthly_count": 2,
+  "avg_rank": 241.5,
+  "best_rank": 99,
+  "trend": "stable"
+}

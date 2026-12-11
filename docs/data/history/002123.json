@@ -3,14 +3,6 @@
   "name": "梦网科技",
   "history": [
     {
-      "date": "2026-11-09",
-      "rank": 1532
-    },
-    {
-      "date": "2026-11-10",
-      "rank": 1698
-    },
-    {
       "date": "2026-11-11",
       "rank": 1888
     },
@@ -108,18 +100,22 @@
     },
     {
       "date": "2026-12-09",
-      "rank": 200
+      "rank": 184
     },
     {
       "date": "2026-12-10",
-      "rank": 88,
-      "price": 8.13,
-      "change_pct": 10.01
+      "rank": 86
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 84,
+      "price": 7.7,
+      "change_pct": -5.2891
     }
   ],
-  "continuous_days": 28,
-  "monthly_count": 28,
-  "avg_rank": 1274.3,
-  "best_rank": 88,
+  "continuous_days": 27,
+  "monthly_count": 27,
+  "avg_rank": 1204.3,
+  "best_rank": 84,
   "trend": "stable"
 }

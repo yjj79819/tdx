@@ -1,0 +1,29 @@
+{
+  "code": "600706",
+  "name": "曲江文旅",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "rank": 590
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 628
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 227
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 66,
+      "price": 7.56,
+      "change_pct": 10.0437
+    }
+  ],
+  "continuous_days": 4,
+  "monthly_count": 4,
+  "avg_rank": 377.8,
+  "best_rank": 66,
+  "trend": "stable"
+}

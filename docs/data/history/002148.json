@@ -3,10 +3,6 @@
   "name": "北纬科技",
   "history": [
     {
-      "date": "2026-11-10",
-      "rank": 434
-    },
-    {
       "date": "2026-11-11",
       "rank": 121
     },
@@ -124,14 +120,18 @@
     },
     {
       "date": "2026-12-10",
-      "rank": 22,
-      "price": 8.87,
-      "change_pct": 10.05
+      "rank": 47
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 58,
+      "price": 8.4,
+      "change_pct": -5.2988
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 41.5,
+  "avg_rank": 30.1,
   "best_rank": 1,
   "trend": "stable"
 }

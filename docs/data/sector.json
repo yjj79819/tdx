@@ -1,917 +1,909 @@
 [
   {
     "sector": "IT服务Ⅱ",
-    "count": 9,
-    "avg_change": -1.03,
+    "count": 8,
+    "avg_change": 2.18,
     "stocks": [
-      {
-        "code": "600410",
-        "name": "华胜天成",
-        "rank": 1,
-        "change_pct": 4.49
-      },
       {
         "code": "000158",
         "name": "常山北明",
+        "rank": 1,
+        "change_pct": -6.22
+      },
+      {
+        "code": "600410",
+        "name": "华胜天成",
         "rank": 3,
-        "change_pct": 5.4
+        "change_pct": -8.95
+      },
+      {
+        "code": "600797",
+        "name": "浙大网新",
+        "rank": 12,
+        "change_pct": 10.01
       },
       {
         "code": "002642",
         "name": "荣联科技",
-        "rank": 15,
-        "change_pct": -8.55
+        "rank": 16,
+        "change_pct": 1.5
       },
       {
-        "code": "000555",
-        "name": "神州信息",
-        "rank": 18,
-        "change_pct": 3.39
-      },
-      {
-        "code": "000034",
-        "name": "神州数码",
-        "rank": 19,
-        "change_pct": -8.02
+        "code": "600571",
+        "name": "信雅达",
+        "rank": 30,
+        "change_pct": 10.05
       }
     ]
   },
   {
     "sector": "通信设备",
-    "count": 9,
-    "avg_change": -1.16,
+    "count": 6,
+    "avg_change": -0.72,
     "stocks": [
       {
-        "code": "300502",
-        "name": "新易盛",
-        "rank": 31,
-        "change_pct": 2.54
+        "code": "002017",
+        "name": "东信和平",
+        "rank": 19,
+        "change_pct": 10.0
       },
       {
         "code": "300308",
         "name": "中际旭创",
+        "rank": 25,
+        "change_pct": 0.77
+      },
+      {
+        "code": "300502",
+        "name": "新易盛",
         "rank": 32,
-        "change_pct": 1.81
+        "change_pct": -1.92
       },
       {
-        "code": "003040",
-        "name": "楚天龙",
-        "rank": 36,
-        "change_pct": -7.49
+        "code": "002104",
+        "name": "恒宝股份",
+        "rank": 51,
+        "change_pct": -2.77
       },
       {
-        "code": "300394",
-        "name": "天孚通信",
-        "rank": 49,
-        "change_pct": 6.01
-      },
-      {
-        "code": "600487",
-        "name": "亨通光电",
-        "rank": 54,
-        "change_pct": 4.76
+        "code": "600198",
+        "name": "大唐电信",
+        "rank": 60,
+        "change_pct": -4.59
       }
     ]
   },
   {
-    "sector": "元件",
-    "count": 5,
-    "avg_change": 3.18,
+    "sector": "一般零售",
+    "count": 6,
+    "avg_change": 7.67,
     "stocks": [
       {
-        "code": "002579",
-        "name": "中京电子",
-        "rank": 11,
-        "change_pct": -1.47
+        "code": "600712",
+        "name": "南宁百货",
+        "rank": 36,
+        "change_pct": 10.11
       },
       {
-        "code": "002384",
-        "name": "东山精密",
-        "rank": 22,
-        "change_pct": 2.92
+        "code": "601086",
+        "name": "国芳集团",
+        "rank": 43,
+        "change_pct": 9.98
       },
       {
-        "code": "002436",
-        "name": "兴森科技",
-        "rank": 35,
-        "change_pct": 6.75
+        "code": "000759",
+        "name": "中百集团",
+        "rank": 48,
+        "change_pct": 9.96
       },
       {
-        "code": "000823",
-        "name": "超声电子",
-        "rank": 55,
-        "change_pct": 3.7
+        "code": "600280",
+        "name": "中央商场",
+        "rank": 79,
+        "change_pct": 3.76
       },
       {
-        "code": "002463",
-        "name": "沪电股份",
-        "rank": 66,
-        "change_pct": 3.98
+        "code": "600693",
+        "name": "东百集团",
+        "rank": 85,
+        "change_pct": 6.21
       }
     ]
   },
   {
     "sector": "半导体",
-    "count": 5,
-    "avg_change": 5.49,
+    "count": 4,
+    "avg_change": -3.27,
     "stocks": [
       {
-        "code": "600206",
-        "name": "有研新材",
-        "rank": 64,
-        "change_pct": 3.34
+        "code": "688130",
+        "name": "晶华微",
+        "rank": 5,
+        "change_pct": 0.35
       },
       {
         "code": "688825",
         "name": "长鑫科技",
-        "rank": 68,
-        "change_pct": 2.31
+        "rank": 39,
+        "change_pct": -4.74
       },
       {
-        "code": "688820",
-        "name": "盛合晶微",
-        "rank": 78,
-        "change_pct": 12.18
+        "code": "002156",
+        "name": "通富微电",
+        "rank": 88,
+        "change_pct": -4.88
       },
       {
-        "code": "600584",
-        "name": "长电科技",
-        "rank": 87,
-        "change_pct": 1.41
+        "code": "603986",
+        "name": "兆易创新",
+        "rank": 93,
+        "change_pct": -3.8
+      }
+    ]
+  },
+  {
+    "sector": "软件开发",
+    "count": 4,
+    "avg_change": 2.76,
+    "stocks": [
+      {
+        "code": "002261",
+        "name": "拓维信息",
+        "rank": 11,
+        "change_pct": -10.0
       },
       {
-        "code": "688795",
-        "name": "摩尔线程",
-        "rank": 89,
-        "change_pct": 8.21
+        "code": "300766",
+        "name": "每日互动",
+        "rank": 29,
+        "change_pct": 20.0
+      },
+      {
+        "code": "003029",
+        "name": "吉大正元",
+        "rank": 50,
+        "change_pct": 4.18
+      },
+      {
+        "code": "603232",
+        "name": "格尔软件",
+        "rank": 52,
+        "change_pct": -3.15
       }
     ]
   },
   {
     "sector": "计算机设备",
     "count": 4,
-    "avg_change": 3.65,
+    "avg_change": -4.38,
     "stocks": [
-      {
-        "code": "000066",
-        "name": "中国长城",
-        "rank": 7,
-        "change_pct": -8.73
-      },
       {
         "code": "002268",
         "name": "电科网安",
-        "rank": 14,
-        "change_pct": 10.0
+        "rank": 13,
+        "change_pct": 5.04
+      },
+      {
+        "code": "000066",
+        "name": "中国长城",
+        "rank": 20,
+        "change_pct": -1.05
       },
       {
         "code": "002197",
         "name": "证通电子",
-        "rank": 16,
-        "change_pct": 4.32
+        "rank": 37,
+        "change_pct": -4.48
       },
       {
         "code": "300324",
         "name": "旋极信息",
-        "rank": 21,
-        "change_pct": 9.02
+        "rank": 83,
+        "change_pct": -17.01
       }
     ]
   },
   {
-    "sector": "软件开发",
-    "count": 3,
-    "avg_change": 5.47,
+    "sector": "旅游及景区",
+    "count": 4,
+    "avg_change": 8.88,
     "stocks": [
       {
-        "code": "002261",
-        "name": "拓维信息",
-        "rank": 6,
-        "change_pct": 7.76
+        "code": "000888",
+        "name": "峨眉山A",
+        "rank": 17,
+        "change_pct": 9.99
       },
       {
-        "code": "603232",
-        "name": "格尔软件",
-        "rank": 23,
-        "change_pct": 2.58
+        "code": "000978",
+        "name": "桂林旅游",
+        "rank": 24,
+        "change_pct": 10.01
       },
       {
-        "code": "003029",
-        "name": "吉大正元",
-        "rank": 94,
-        "change_pct": 6.08
+        "code": "600706",
+        "name": "曲江文旅",
+        "rank": 66,
+        "change_pct": 10.04
+      },
+      {
+        "code": "600749",
+        "name": "西藏旅游",
+        "rank": 67,
+        "change_pct": 5.5
+      }
+    ]
+  },
+  {
+    "sector": "汽车零部件",
+    "count": 4,
+    "avg_change": 6.54,
+    "stocks": [
+      {
+        "code": "002708",
+        "name": "光洋股份",
+        "rank": 44,
+        "change_pct": 4.25
+      },
+      {
+        "code": "000678",
+        "name": "襄阳轴承",
+        "rank": 49,
+        "change_pct": 1.95
+      },
+      {
+        "code": "603166",
+        "name": "福达股份",
+        "rank": 65,
+        "change_pct": 9.98
+      },
+      {
+        "code": "000030",
+        "name": "富奥股份",
+        "rank": 80,
+        "change_pct": 9.97
       }
     ]
   },
   {
     "sector": "通用设备",
     "count": 3,
-    "avg_change": 6.61,
+    "avg_change": 5.41,
     "stocks": [
-      {
-        "code": "002131",
-        "name": "利欧股份",
-        "rank": 8,
-        "change_pct": 9.95
-      },
       {
         "code": "000530",
         "name": "冰山冷热",
-        "rank": 13,
-        "change_pct": -0.09
+        "rank": 9,
+        "change_pct": 9.98
       },
       {
-        "code": "002272",
-        "name": "川润股份",
-        "rank": 26,
-        "change_pct": 9.98
+        "code": "002164",
+        "name": "宁波东力",
+        "rank": 68,
+        "change_pct": 0.78
+      },
+      {
+        "code": "603667",
+        "name": "五洲新春",
+        "rank": 82,
+        "change_pct": 5.47
       }
     ]
   },
   {
-    "sector": "一般零售",
+    "sector": "通信服务",
     "count": 3,
-    "avg_change": 7.3,
+    "avg_change": -5.44,
     "stocks": [
       {
-        "code": "600280",
-        "name": "中央商场",
-        "rank": 46,
-        "change_pct": 10.06
+        "code": "002467",
+        "name": "二六三",
+        "rank": 56,
+        "change_pct": -5.73
       },
       {
-        "code": "603708",
-        "name": "家家悦",
-        "rank": 63,
-        "change_pct": 4.16
+        "code": "002148",
+        "name": "北纬科技",
+        "rank": 58,
+        "change_pct": -5.3
       },
       {
-        "code": "600693",
-        "name": "东百集团",
-        "rank": 65,
-        "change_pct": 7.69
+        "code": "002123",
+        "name": "梦网科技",
+        "rank": 84,
+        "change_pct": -5.29
+      }
+    ]
+  },
+  {
+    "sector": "消费电子",
+    "count": 3,
+    "avg_change": 4.96,
+    "stocks": [
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "rank": 72,
+        "change_pct": 10.02
+      },
+      {
+        "code": "601138",
+        "name": "工业富联",
+        "rank": 74,
+        "change_pct": -1.47
+      },
+      {
+        "code": "603890",
+        "name": "春秋电子",
+        "rank": 89,
+        "change_pct": 6.34
       }
     ]
   },
   {
     "sector": "农产品加工",
     "count": 2,
-    "avg_change": 8.02,
+    "avg_change": 0.03,
     "stocks": [
       {
         "code": "002086",
         "name": "东方海洋",
-        "rank": 2,
-        "change_pct": 9.98
+        "rank": 4,
+        "change_pct": -9.94
       },
       {
         "code": "600127",
         "name": "金健米业",
-        "rank": 37,
-        "change_pct": 6.05
+        "rank": 23,
+        "change_pct": 10.0
+      }
+    ]
+  },
+  {
+    "sector": "白色家电",
+    "count": 2,
+    "avg_change": 5.32,
+    "stocks": [
+      {
+        "code": "000521",
+        "name": "长虹美菱",
+        "rank": 10,
+        "change_pct": 10.06
+      },
+      {
+        "code": "000333",
+        "name": "美的集团",
+        "rank": 90,
+        "change_pct": 0.57
+      }
+    ]
+  },
+  {
+    "sector": "电力",
+    "count": 2,
+    "avg_change": 5.58,
+    "stocks": [
+      {
+        "code": "600396",
+        "name": "华电辽能",
+        "rank": 26,
+        "change_pct": 10.04
+      },
+      {
+        "code": "600900",
+        "name": "长江电力",
+        "rank": 63,
+        "change_pct": 1.12
+      }
+    ]
+  },
+  {
+    "sector": "元件",
+    "count": 2,
+    "avg_change": -4.96,
+    "stocks": [
+      {
+        "code": "002579",
+        "name": "中京电子",
+        "rank": 28,
+        "change_pct": -7.67
+      },
+      {
+        "code": "002384",
+        "name": "东山精密",
+        "rank": 34,
+        "change_pct": -2.26
       }
     ]
   },
   {
     "sector": "光学光电子",
     "count": 2,
-    "avg_change": 6.42,
+    "avg_change": 0.35,
     "stocks": [
-      {
-        "code": "000536",
-        "name": "华映科技",
-        "rank": 10,
-        "change_pct": 2.75
-      },
       {
         "code": "002456",
         "name": "欧菲光",
-        "rank": 39,
-        "change_pct": 10.1
-      }
-    ]
-  },
-  {
-    "sector": "非白酒",
-    "count": 2,
-    "avg_change": 8.41,
-    "stocks": [
-      {
-        "code": "601579",
-        "name": "会稽山",
-        "rank": 25,
-        "change_pct": 9.99
-      },
-      {
-        "code": "600059",
-        "name": "古越龙山",
-        "rank": 79,
-        "change_pct": 6.83
-      }
-    ]
-  },
-  {
-    "sector": "汽车零部件",
-    "count": 2,
-    "avg_change": 6.91,
-    "stocks": [
-      {
-        "code": "000678",
-        "name": "襄阳轴承",
-        "rank": 27,
-        "change_pct": 10.01
-      },
-      {
-        "code": "603960",
-        "name": "克来机电",
-        "rank": 84,
-        "change_pct": 3.81
-      }
-    ]
-  },
-  {
-    "sector": "消费电子",
-    "count": 2,
-    "avg_change": 5.54,
-    "stocks": [
-      {
-        "code": "002855",
-        "name": "捷荣技术",
-        "rank": 30,
-        "change_pct": 9.99
-      },
-      {
-        "code": "601138",
-        "name": "工业富联",
-        "rank": 86,
-        "change_pct": 1.1
-      }
-    ]
-  },
-  {
-    "sector": "白酒Ⅱ",
-    "count": 2,
-    "avg_change": -0.4,
-    "stocks": [
-      {
-        "code": "000995",
-        "name": "皇台酒业",
         "rank": 38,
-        "change_pct": -4.34
+        "change_pct": 2.33
       },
       {
-        "code": "603919",
-        "name": "金徽酒",
-        "rank": 62,
-        "change_pct": 3.54
+        "code": "000536",
+        "name": "华映科技",
+        "rank": 76,
+        "change_pct": -1.62
       }
     ]
   },
   {
-    "sector": "专用设备",
+    "sector": "广告营销",
     "count": 2,
-    "avg_change": 191.34,
+    "avg_change": -3.96,
     "stocks": [
       {
-        "code": "301661",
-        "name": "猎奇智能",
-        "rank": 40,
-        "change_pct": 372.68
+        "code": "002131",
+        "name": "利欧股份",
+        "rank": 41,
+        "change_pct": -6.94
       },
       {
-        "code": "603169",
-        "name": "兰石重装",
-        "rank": 59,
-        "change_pct": 10.0
+        "code": "002354",
+        "name": "天娱数科",
+        "rank": 92,
+        "change_pct": -0.98
       }
     ]
   },
   {
-    "sector": "化学制品",
+    "sector": "化学原料",
     "count": 2,
-    "avg_change": -8.2,
+    "avg_change": 5.96,
     "stocks": [
       {
-        "code": "002226",
-        "name": "江南化工",
+        "code": "000818",
+        "name": "航锦科技",
         "rank": 42,
-        "change_pct": -7.9
+        "change_pct": 10.02
       },
       {
-        "code": "002246",
-        "name": "北化股份",
-        "rank": 90,
-        "change_pct": -8.5
+        "code": "600722",
+        "name": "金牛化工",
+        "rank": 96,
+        "change_pct": 1.9
       }
     ]
   },
   {
-    "sector": "通信服务",
+    "sector": "电池",
     "count": 2,
-    "avg_change": 8.0,
+    "avg_change": 6.05,
     "stocks": [
       {
-        "code": "000889",
-        "name": "中嘉博创",
-        "rank": 43,
-        "change_pct": 9.95
+        "code": "300750",
+        "name": "宁德时代",
+        "rank": 47,
+        "change_pct": 2.09
       },
       {
-        "code": "002148",
-        "name": "北纬科技",
-        "rank": 71,
-        "change_pct": 6.06
-      }
-    ]
-  },
-  {
-    "sector": "装修装饰Ⅱ",
-    "count": 2,
-    "avg_change": -1.98,
-    "stocks": [
-      {
-        "code": "603030",
-        "name": "全筑股份",
-        "rank": 44,
-        "change_pct": -9.19
-      },
-      {
-        "code": "002081",
-        "name": "金螳螂",
-        "rank": 67,
-        "change_pct": 5.23
-      }
-    ]
-  },
-  {
-    "sector": "数字媒体",
-    "count": 2,
-    "avg_change": 7.99,
-    "stocks": [
-      {
-        "code": "603466",
-        "name": "风语筑",
-        "rank": 45,
-        "change_pct": 10.0
-      },
-      {
-        "code": "301313",
-        "name": "凡拓数创",
+        "code": "605378",
+        "name": "野马电池",
         "rank": 91,
-        "change_pct": 5.98
-      }
-    ]
-  },
-  {
-    "sector": "化学制药",
-    "count": 2,
-    "avg_change": 8.56,
-    "stocks": [
-      {
-        "code": "600664",
-        "name": "哈药股份",
-        "rank": 48,
-        "change_pct": 10.06
-      },
-      {
-        "code": "002872",
-        "name": "天圣制药",
-        "rank": 83,
-        "change_pct": 7.06
-      }
-    ]
-  },
-  {
-    "sector": "饮料乳品",
-    "count": 2,
-    "avg_change": 6.64,
-    "stocks": [
-      {
-        "code": "605179",
-        "name": "一鸣食品",
-        "rank": 52,
         "change_pct": 10.01
-      },
-      {
-        "code": "001318",
-        "name": "阳光乳业",
-        "rank": 100,
-        "change_pct": 3.28
       }
     ]
   },
   {
-    "sector": "工业金属",
+    "sector": "房地产开发",
     "count": 2,
-    "avg_change": 4.33,
+    "avg_change": 2.59,
     "stocks": [
       {
-        "code": "002578",
-        "name": "闽发铝业",
-        "rank": 53,
-        "change_pct": 6.61
+        "code": "600658",
+        "name": "电子城",
+        "rank": 69,
+        "change_pct": 9.89
       },
       {
-        "code": "601899",
-        "name": "紫金矿业",
-        "rank": 88,
-        "change_pct": 2.05
-      }
-    ]
-  },
-  {
-    "sector": "小金属",
-    "count": 2,
-    "avg_change": 5.09,
-    "stocks": [
-      {
-        "code": "002428",
-        "name": "云南锗业",
-        "rank": 80,
-        "change_pct": 0.19
-      },
-      {
-        "code": "002149",
-        "name": "西部材料",
+        "code": "000002",
+        "name": "万科A",
         "rank": 97,
-        "change_pct": 10.0
+        "change_pct": -4.72
+      }
+    ]
+  },
+  {
+    "sector": "电网设备",
+    "count": 2,
+    "avg_change": 3.77,
+    "stocks": [
+      {
+        "code": "603191",
+        "name": "望变电气",
+        "rank": 71,
+        "change_pct": 10.02
+      },
+      {
+        "code": "600869",
+        "name": "远东股份",
+        "rank": 94,
+        "change_pct": -2.48
       }
     ]
   },
   {
     "sector": "小家电",
     "count": 1,
-    "avg_change": 2.75,
+    "avg_change": 6.71,
     "stocks": [
       {
         "code": "002242",
         "name": "九阳股份",
-        "rank": 4,
-        "change_pct": 2.75
-      }
-    ]
-  },
-  {
-    "sector": "黑色家电",
-    "count": 1,
-    "avg_change": 1.3,
-    "stocks": [
-      {
-        "code": "600839",
-        "name": "四川长虹",
-        "rank": 5,
-        "change_pct": 1.3
-      }
-    ]
-  },
-  {
-    "sector": "其他电子Ⅱ",
-    "count": 1,
-    "avg_change": -2.86,
-    "stocks": [
-      {
-        "code": "000062",
-        "name": "深圳华强",
-        "rank": 9,
-        "change_pct": -2.86
-      }
-    ]
-  },
-  {
-    "sector": "农化制品",
-    "count": 1,
-    "avg_change": 10.1,
-    "stocks": [
-      {
-        "code": "000525",
-        "name": "红太阳",
-        "rank": 12,
-        "change_pct": 10.1
-      }
-    ]
-  },
-  {
-    "sector": "渔业",
-    "count": 1,
-    "avg_change": 10.07,
-    "stocks": [
-      {
-        "code": "600467",
-        "name": "好当家",
-        "rank": 17,
-        "change_pct": 10.07
-      }
-    ]
-  },
-  {
-    "sector": "白色家电",
-    "count": 1,
-    "avg_change": 9.96,
-    "stocks": [
-      {
-        "code": "000521",
-        "name": "长虹美菱",
-        "rank": 20,
-        "change_pct": 9.96
-      }
-    ]
-  },
-  {
-    "sector": "工程机械",
-    "count": 1,
-    "avg_change": 4.32,
-    "stocks": [
-      {
-        "code": "002685",
-        "name": "华东重机",
-        "rank": 24,
-        "change_pct": 4.32
-      }
-    ]
-  },
-  {
-    "sector": "化学原料",
-    "count": 1,
-    "avg_change": 3.81,
-    "stocks": [
-      {
-        "code": "600722",
-        "name": "金牛化工",
-        "rank": 28,
-        "change_pct": 3.81
-      }
-    ]
-  },
-  {
-    "sector": "装修建材",
-    "count": 1,
-    "avg_change": 10.02,
-    "stocks": [
-      {
-        "code": "603038",
-        "name": "华立股份",
-        "rank": 34,
-        "change_pct": 10.02
-      }
-    ]
-  },
-  {
-    "sector": "休闲食品",
-    "count": 1,
-    "avg_change": 10.04,
-    "stocks": [
-      {
-        "code": "000716",
-        "name": "黑芝麻",
-        "rank": 41,
-        "change_pct": 10.04
-      }
-    ]
-  },
-  {
-    "sector": "出版",
-    "count": 1,
-    "avg_change": 5.53,
-    "stocks": [
-      {
-        "code": "600825",
-        "name": "新华传媒",
-        "rank": 47,
-        "change_pct": 5.53
-      }
-    ]
-  },
-  {
-    "sector": "游戏Ⅱ",
-    "count": 1,
-    "avg_change": 5.34,
-    "stocks": [
-      {
-        "code": "600715",
-        "name": "文投控股",
-        "rank": 50,
-        "change_pct": 5.34
-      }
-    ]
-  },
-  {
-    "sector": "调味发酵品Ⅱ",
-    "count": 1,
-    "avg_change": 3.81,
-    "stocks": [
-      {
-        "code": "600186",
-        "name": "莲花控股",
-        "rank": 56,
-        "change_pct": 3.81
-      }
-    ]
-  },
-  {
-    "sector": "光伏设备",
-    "count": 1,
-    "avg_change": 0.0,
-    "stocks": [
-      {
-        "code": "603778",
-        "name": "国晟科技",
-        "rank": 60,
-        "change_pct": 0.0
-      }
-    ]
-  },
-  {
-    "sector": "照明设备Ⅱ",
-    "count": 1,
-    "avg_change": 2.48,
-    "stocks": [
-      {
-        "code": "002724",
-        "name": "海洋王",
-        "rank": 61,
-        "change_pct": 2.48
-      }
-    ]
-  },
-  {
-    "sector": "房地产开发",
-    "count": 1,
-    "avg_change": 0.65,
-    "stocks": [
-      {
-        "code": "000002",
-        "name": "万科A",
-        "rank": 69,
-        "change_pct": 0.65
-      }
-    ]
-  },
-  {
-    "sector": "包装印刷",
-    "count": 1,
-    "avg_change": 6.25,
-    "stocks": [
-      {
-        "code": "002565",
-        "name": "顺灏股份",
-        "rank": 72,
-        "change_pct": 6.25
+        "rank": 2,
+        "change_pct": 6.71
       }
     ]
   },
   {
     "sector": "酒店餐饮",
     "count": 1,
-    "avg_change": 9.94,
+    "avg_change": 9.99,
     "stocks": [
       {
         "code": "000721",
         "name": "西安饮食",
-        "rank": 73,
-        "change_pct": 9.94
+        "rank": 6,
+        "change_pct": 9.99
       }
     ]
   },
   {
-    "sector": "种植业",
+    "sector": "工程机械",
     "count": 1,
-    "avg_change": -2.28,
+    "avg_change": 4.28,
     "stocks": [
       {
-        "code": "600371",
-        "name": "万向德农",
-        "rank": 75,
-        "change_pct": -2.28
+        "code": "002685",
+        "name": "华东重机",
+        "rank": 7,
+        "change_pct": 4.28
       }
     ]
   },
   {
-    "sector": "医疗服务",
+    "sector": "黑色家电",
     "count": 1,
-    "avg_change": -6.9,
+    "avg_change": -9.94,
     "stocks": [
       {
-        "code": "002173",
-        "name": "创新医疗",
-        "rank": 77,
-        "change_pct": -6.9
+        "code": "600839",
+        "name": "四川长虹",
+        "rank": 8,
+        "change_pct": -9.94
       }
     ]
   },
   {
-    "sector": "房地产服务",
+    "sector": "医疗器械",
     "count": 1,
-    "avg_change": 3.77,
+    "avg_change": 10.0,
     "stocks": [
       {
-        "code": "000560",
-        "name": "我爱我家",
-        "rank": 81,
-        "change_pct": 3.77
+        "code": "002432",
+        "name": "九安医疗",
+        "rank": 14,
+        "change_pct": 10.0
+      }
+    ]
+  },
+  {
+    "sector": "农化制品",
+    "count": 1,
+    "avg_change": 10.02,
+    "stocks": [
+      {
+        "code": "000525",
+        "name": "红太阳",
+        "rank": 15,
+        "change_pct": 10.02
+      }
+    ]
+  },
+  {
+    "sector": "渔业",
+    "count": 1,
+    "avg_change": 10.09,
+    "stocks": [
+      {
+        "code": "600467",
+        "name": "好当家",
+        "rank": 18,
+        "change_pct": 10.09
+      }
+    ]
+  },
+  {
+    "sector": "普钢",
+    "count": 1,
+    "avg_change": 10.04,
+    "stocks": [
+      {
+        "code": "600126",
+        "name": "杭钢股份",
+        "rank": 21,
+        "change_pct": 10.04
+      }
+    ]
+  },
+  {
+    "sector": "饮料乳品",
+    "count": 1,
+    "avg_change": 10.02,
+    "stocks": [
+      {
+        "code": "605179",
+        "name": "一鸣食品",
+        "rank": 22,
+        "change_pct": 10.02
+      }
+    ]
+  },
+  {
+    "sector": "白酒Ⅱ",
+    "count": 1,
+    "avg_change": 1.08,
+    "stocks": [
+      {
+        "code": "600519",
+        "name": "贵州茅台",
+        "rank": 27,
+        "change_pct": 1.08
+      }
+    ]
+  },
+  {
+    "sector": "林业Ⅱ",
+    "count": 1,
+    "avg_change": 0.72,
+    "stocks": [
+      {
+        "code": "000592",
+        "name": "平潭发展",
+        "rank": 31,
+        "change_pct": 0.72
+      }
+    ]
+  },
+  {
+    "sector": "非白酒",
+    "count": 1,
+    "avg_change": -5.46,
+    "stocks": [
+      {
+        "code": "601579",
+        "name": "会稽山",
+        "rank": 33,
+        "change_pct": -5.46
+      }
+    ]
+  },
+  {
+    "sector": "饲料",
+    "count": 1,
+    "avg_change": 10.06,
+    "stocks": [
+      {
+        "code": "002696",
+        "name": "百洋股份",
+        "rank": 40,
+        "change_pct": 10.06
+      }
+    ]
+  },
+  {
+    "sector": "包装印刷",
+    "count": 1,
+    "avg_change": 10.0,
+    "stocks": [
+      {
+        "code": "000812",
+        "name": "陕西金叶",
+        "rank": 53,
+        "change_pct": 10.0
+      }
+    ]
+  },
+  {
+    "sector": "休闲食品",
+    "count": 1,
+    "avg_change": 10.03,
+    "stocks": [
+      {
+        "code": "001219",
+        "name": "青岛食品",
+        "rank": 54,
+        "change_pct": 10.03
+      }
+    ]
+  },
+  {
+    "sector": "电机Ⅱ",
+    "count": 1,
+    "avg_change": 10.01,
+    "stocks": [
+      {
+        "code": "603370",
+        "name": "华新精科",
+        "rank": 57,
+        "change_pct": 10.01
       }
     ]
   },
   {
     "sector": "自动化设备",
     "count": 1,
-    "avg_change": 5.45,
+    "avg_change": 1.25,
     "stocks": [
       {
         "code": "688836",
         "name": "宇树科技",
-        "rank": 82,
-        "change_pct": 5.45
+        "rank": 59,
+        "change_pct": 1.25
       }
     ]
   },
   {
-    "sector": "电力",
+    "sector": "照明设备Ⅱ",
     "count": 1,
-    "avg_change": 10.05,
+    "avg_change": -3.32,
     "stocks": [
       {
-        "code": "600505",
-        "name": "西昌电力",
-        "rank": 85,
-        "change_pct": 10.05
+        "code": "002724",
+        "name": "海洋王",
+        "rank": 61,
+        "change_pct": -3.32
       }
     ]
   },
   {
-    "sector": "环境治理",
+    "sector": "专用设备",
     "count": 1,
-    "avg_change": 0.22,
+    "avg_change": 1.94,
     "stocks": [
       {
-        "code": "000711",
-        "name": "京蓝科技",
-        "rank": 92,
-        "change_pct": 0.22
+        "code": "002786",
+        "name": "银宝山新",
+        "rank": 62,
+        "change_pct": 1.94
       }
     ]
   },
   {
-    "sector": "纺织制造",
+    "sector": "家电零部件Ⅱ",
     "count": 1,
-    "avg_change": -6.29,
+    "avg_change": 9.99,
     "stocks": [
       {
-        "code": "600156",
-        "name": "华升股份",
-        "rank": 93,
-        "change_pct": -6.29
+        "code": "603112",
+        "name": "华翔股份",
+        "rank": 70,
+        "change_pct": 9.99
       }
     ]
   },
   {
-    "sector": "电网设备",
+    "sector": "其他电子Ⅱ",
     "count": 1,
-    "avg_change": -6.42,
+    "avg_change": -7.16,
     "stocks": [
       {
-        "code": "002298",
-        "name": "中电鑫龙",
-        "rank": 95,
-        "change_pct": -6.42
+        "code": "000062",
+        "name": "深圳华强",
+        "rank": 73,
+        "change_pct": -7.16
       }
     ]
   },
   {
-    "sector": "银行Ⅱ",
+    "sector": "乘用车",
     "count": 1,
-    "avg_change": -1.66,
+    "avg_change": 0.92,
     "stocks": [
       {
-        "code": "601398",
-        "name": "工商银行",
-        "rank": 96,
-        "change_pct": -1.66
+        "code": "002594",
+        "name": "比亚迪",
+        "rank": 75,
+        "change_pct": 0.92
       }
     ]
   },
   {
-    "sector": "电池",
+    "sector": "化学制药",
     "count": 1,
-    "avg_change": -2.21,
+    "avg_change": 1.2,
     "stocks": [
       {
-        "code": "300750",
-        "name": "宁德时代",
-        "rank": 98,
-        "change_pct": -2.21
+        "code": "600664",
+        "name": "哈药股份",
+        "rank": 77,
+        "change_pct": 1.2
       }
     ]
   },
   {
-    "sector": "贵金属",
+    "sector": "调味发酵品Ⅱ",
+    "count": 1,
+    "avg_change": 10.03,
+    "stocks": [
+      {
+        "code": "603696",
+        "name": "安记食品",
+        "rank": 78,
+        "change_pct": 10.03
+      }
+    ]
+  },
+  {
+    "sector": "影视院线",
+    "count": 1,
+    "avg_change": 10.02,
+    "stocks": [
+      {
+        "code": "603103",
+        "name": "横店影视",
+        "rank": 81,
+        "change_pct": 10.02
+      }
+    ]
+  },
+  {
+    "sector": "教育",
     "count": 1,
     "avg_change": 10.01,
     "stocks": [
       {
-        "code": "001337",
-        "name": "四川黄金",
-        "rank": 99,
+        "code": "003032",
+        "name": "传智教育",
+        "rank": 86,
         "change_pct": 10.01
+      }
+    ]
+  },
+  {
+    "sector": "家居用品",
+    "count": 1,
+    "avg_change": 10.12,
+    "stocks": [
+      {
+        "code": "002162",
+        "name": "悦心健康",
+        "rank": 98,
+        "change_pct": 10.12
+      }
+    ]
+  },
+  {
+    "sector": "综合Ⅱ",
+    "count": 1,
+    "avg_change": 10.06,
+    "stocks": [
+      {
+        "code": "600682",
+        "name": "南京新百",
+        "rank": 99,
+        "change_pct": 10.06
+      }
+    ]
+  },
+  {
+    "sector": "油气开采Ⅱ",
+    "count": 1,
+    "avg_change": -3.68,
+    "stocks": [
+      {
+        "code": "600938",
+        "name": "中国海油",
+        "rank": 100,
+        "change_pct": -3.68
       }
     ]
   }

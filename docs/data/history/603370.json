@@ -1,0 +1,29 @@
+{
+  "code": "603370",
+  "name": "华新精科",
+  "history": [
+    {
+      "date": "2026-12-08",
+      "rank": 501
+    },
+    {
+      "date": "2026-12-09",
+      "rank": 259
+    },
+    {
+      "date": "2026-12-10",
+      "rank": 170
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 57,
+      "price": 30.23,
+      "change_pct": 10.0073
+    }
+  ],
+  "continuous_days": 4,
+  "monthly_count": 4,
+  "avg_rank": 246.8,
+  "best_rank": 57,
+  "trend": "stable"
+}

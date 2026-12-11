@@ -3,14 +3,6 @@
   "name": "贵州茅台",
   "history": [
     {
-      "date": "2026-11-09",
-      "rank": 143
-    },
-    {
-      "date": "2026-11-10",
-      "rank": 108
-    },
-    {
       "date": "2026-11-11",
       "rank": 124
     },
@@ -128,14 +120,18 @@
     },
     {
       "date": "2026-12-10",
-      "rank": 64,
-      "price": 1525.52,
-      "change_pct": 0.17
+      "rank": 43
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 27,
+      "price": 1542.0,
+      "change_pct": 1.0803
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 70.2,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 64.5,
   "best_rank": 13,
   "trend": "stable"
 }
