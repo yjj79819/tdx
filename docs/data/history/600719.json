@@ -1,0 +1,33 @@
+{
+  "code": "600719",
+  "name": "大连热电",
+  "history": [
+    {
+      "date": "2026-12-10",
+      "rank": 340
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 119
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 87
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 86
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 46,
+      "price": 6.78,
+      "change_pct": 10.0649
+    }
+  ],
+  "continuous_days": 5,
+  "monthly_count": 5,
+  "avg_rank": 135.6,
+  "best_rank": 46,
+  "trend": "stable"
+}

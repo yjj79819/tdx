@@ -3,14 +3,6 @@
   "name": "金健米业",
   "history": [
     {
-      "date": "2026-11-11",
-      "rank": 57
-    },
-    {
-      "date": "2026-11-12",
-      "rank": 47
-    },
-    {
       "date": "2026-11-13",
       "rank": 49
     },
@@ -124,14 +116,26 @@
     },
     {
       "date": "2026-12-11",
-      "rank": 23,
-      "price": 9.57,
-      "change_pct": 10.0
+      "rank": 26
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 25
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 33
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 36,
+      "price": 9.62,
+      "change_pct": 0.5225
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 76.6,
-  "best_rank": 23,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 74.0,
+  "best_rank": 25,
   "trend": "stable"
 }

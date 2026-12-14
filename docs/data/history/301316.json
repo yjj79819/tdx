@@ -3,14 +3,6 @@
   "name": "慧博云通",
   "history": [
     {
-      "date": "2026-11-11",
-      "rank": 1816
-    },
-    {
-      "date": "2026-11-12",
-      "rank": 1216
-    },
-    {
       "date": "2026-11-14",
       "rank": 1705
     },
@@ -112,18 +104,34 @@
     },
     {
       "date": "2026-12-09",
-      "rank": 38
+      "rank": 39
     },
     {
       "date": "2026-12-10",
-      "rank": 48,
-      "price": 66.2,
-      "change_pct": 12.39
+      "rank": 56
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 99
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 77
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 57
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 90,
+      "price": 60.0,
+      "change_pct": 4.4932
     }
   ],
-  "continuous_days": 29,
-  "monthly_count": 29,
-  "avg_rank": 643.4,
-  "best_rank": 38,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 514.8,
+  "best_rank": 39,
   "trend": "stable"
 }
