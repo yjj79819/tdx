@@ -124,7 +124,9 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 162
+      "rank": 162,
+      "price": 728.81,
+      "change_pct": 0.85
     }
   ],
   "continuous_days": 31,
