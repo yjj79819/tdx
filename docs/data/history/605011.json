@@ -3,10 +3,6 @@
   "name": "杭州热电",
   "history": [
     {
-      "date": "2026-11-13",
-      "rank": 1950
-    },
-    {
       "date": "2026-11-24",
       "rank": 1778
     },
@@ -24,18 +20,20 @@
     },
     {
       "date": "2026-12-13",
-      "rank": 83
+      "rank": 78
     },
     {
       "date": "2026-12-14",
-      "rank": 53,
-      "price": 17.56,
-      "change_pct": 10.03
+      "rank": 48
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 52
     }
   ],
   "continuous_days": 7,
   "monthly_count": 7,
-  "avg_rank": 631.6,
-  "best_rank": 53,
+  "avg_rank": 359.0,
+  "best_rank": 48,
   "trend": "stable"
 }

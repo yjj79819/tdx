@@ -1,0 +1,27 @@
+{
+  "code": "603400",
+  "name": "华之杰",
+  "history": [
+    {
+      "date": "2026-11-27",
+      "rank": 1894
+    },
+    {
+      "date": "2026-11-28",
+      "rank": 1609
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 456
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 432
+    }
+  ],
+  "continuous_days": 4,
+  "monthly_count": 4,
+  "avg_rank": 1097.8,
+  "best_rank": 432,
+  "trend": "stable"
+}

@@ -12,18 +12,32 @@
     },
     {
       "date": "2026-12-10",
-      "rank": 218
+      "rank": 217
     },
     {
       "date": "2026-12-11",
-      "rank": 69,
-      "price": 4.0,
-      "change_pct": 9.89
+      "rank": 74
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 65
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 230
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 102
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 101
     }
   ],
-  "continuous_days": 4,
-  "monthly_count": 4,
-  "avg_rank": 669.8,
-  "best_rank": 69,
+  "continuous_days": 8,
+  "monthly_count": 8,
+  "avg_rank": 397.6,
+  "best_rank": 65,
   "trend": "stable"
 }

@@ -3,14 +3,6 @@
   "name": "春秋电子",
   "history": [
     {
-      "date": "2026-11-13",
-      "rank": 1882
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 1735
-    },
-    {
       "date": "2026-11-15",
       "rank": 1434
     },
@@ -124,18 +116,20 @@
     },
     {
       "date": "2026-12-13",
-      "rank": 77
+      "rank": 80
     },
     {
       "date": "2026-12-14",
-      "rank": 64,
-      "price": 13.43,
-      "change_pct": 6.76
+      "rank": 105
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 105
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 1185.1,
-  "best_rank": 64,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 1111.5,
+  "best_rank": 80,
   "trend": "stable"
 }

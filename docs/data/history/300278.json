@@ -1,0 +1,35 @@
+{
+  "code": "300278",
+  "name": "华昌达",
+  "history": [
+    {
+      "date": "2026-11-22",
+      "rank": 1617
+    },
+    {
+      "date": "2026-11-23",
+      "rank": 1425
+    },
+    {
+      "date": "2026-11-24",
+      "rank": 1907
+    },
+    {
+      "date": "2026-11-29",
+      "rank": 1541
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 86
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 84
+    }
+  ],
+  "continuous_days": 6,
+  "monthly_count": 6,
+  "avg_rank": 1110.0,
+  "best_rank": 84,
+  "trend": "stable"
+}

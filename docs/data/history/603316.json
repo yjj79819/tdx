@@ -3,10 +3,6 @@
   "name": "诚邦股份",
   "history": [
     {
-      "date": "2026-11-11",
-      "rank": 1999
-    },
-    {
       "date": "2026-11-26",
       "rank": 1481
     },
@@ -48,18 +44,36 @@
     },
     {
       "date": "2026-12-09",
-      "rank": 82
+      "rank": 81
     },
     {
       "date": "2026-12-10",
-      "rank": 51,
-      "price": 12.46,
-      "change_pct": 9.97
+      "rank": 140
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 197
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 189
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 356
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 81
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 80
     }
   ],
-  "continuous_days": 13,
-  "monthly_count": 13,
-  "avg_rank": 1164.6,
-  "best_rank": 51,
+  "continuous_days": 17,
+  "monthly_count": 17,
+  "avg_rank": 831.3,
+  "best_rank": 80,
   "trend": "stable"
 }

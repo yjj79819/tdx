@@ -3,14 +3,6 @@
   "name": "杭钢股份",
   "history": [
     {
-      "date": "2026-11-13",
-      "rank": 1600
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 1732
-    },
-    {
       "date": "2026-11-15",
       "rank": 1231
     },
@@ -124,18 +116,20 @@
     },
     {
       "date": "2026-12-13",
-      "rank": 19
+      "rank": 20
     },
     {
       "date": "2026-12-14",
-      "rank": 22,
-      "price": 6.51,
-      "change_pct": 9.97
+      "rank": 32
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 32
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 815.2,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 735.5,
   "best_rank": 4,
   "trend": "stable"
 }

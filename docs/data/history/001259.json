@@ -1,0 +1,27 @@
+{
+  "code": "001259",
+  "name": "利仁科技",
+  "history": [
+    {
+      "date": "2026-11-21",
+      "rank": 1364
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 883
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 369
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 362
+    }
+  ],
+  "continuous_days": 4,
+  "monthly_count": 4,
+  "avg_rank": 744.5,
+  "best_rank": 362,
+  "trend": "stable"
+}

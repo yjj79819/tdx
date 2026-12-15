@@ -1,0 +1,19 @@
+{
+  "code": "605555",
+  "name": "德昌股份",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "rank": 559
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 530
+    }
+  ],
+  "continuous_days": 2,
+  "monthly_count": 2,
+  "avg_rank": 544.5,
+  "best_rank": 530,
+  "trend": "stable"
+}

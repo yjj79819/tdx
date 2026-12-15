@@ -3,30 +3,6 @@
   "name": "有研新材",
   "history": [
     {
-      "date": "2026-11-09",
-      "rank": 45
-    },
-    {
-      "date": "2026-11-10",
-      "rank": 39
-    },
-    {
-      "date": "2026-11-11",
-      "rank": 44
-    },
-    {
-      "date": "2026-11-12",
-      "rank": 79
-    },
-    {
-      "date": "2026-11-13",
-      "rank": 163
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 177
-    },
-    {
       "date": "2026-11-15",
       "rank": 75
     },
@@ -124,18 +100,36 @@
     },
     {
       "date": "2026-12-09",
-      "rank": 43
+      "rank": 42
     },
     {
       "date": "2026-12-10",
-      "rank": 79,
-      "price": 42.53,
-      "change_pct": 2.8
+      "rank": 81
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 149
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 130
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 94
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 41
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 40
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 51.8,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 50.5,
   "best_rank": 5,
   "trend": "stable"
 }

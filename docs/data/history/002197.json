@@ -3,14 +3,6 @@
   "name": "证通电子",
   "history": [
     {
-      "date": "2026-11-13",
-      "rank": 1161
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 1167
-    },
-    {
       "date": "2026-11-17",
       "rank": 236
     },
@@ -116,18 +108,20 @@
     },
     {
       "date": "2026-12-13",
-      "rank": 28
+      "rank": 29
     },
     {
       "date": "2026-12-14",
-      "rank": 26,
-      "price": 9.59,
-      "change_pct": -9.95
+      "rank": 64
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 64
     }
   ],
-  "continuous_days": 30,
-  "monthly_count": 30,
-  "avg_rank": 182.0,
+  "continuous_days": 29,
+  "monthly_count": 29,
+  "avg_rank": 111.6,
   "best_rank": 4,
   "trend": "stable"
 }

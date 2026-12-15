@@ -1,0 +1,19 @@
+{
+  "code": "600375",
+  "name": "汉马科技",
+  "history": [
+    {
+      "date": "2026-12-14",
+      "rank": 272
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 266
+    }
+  ],
+  "continuous_days": 2,
+  "monthly_count": 2,
+  "avg_rank": 269.0,
+  "best_rank": 266,
+  "trend": "stable"
+}
