@@ -3,18 +3,6 @@
   "name": "吉大正元",
   "history": [
     {
-      "date": "2026-11-13",
-      "rank": 697
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 715
-    },
-    {
-      "date": "2026-11-15",
-      "rank": 1356
-    },
-    {
       "date": "2026-11-16",
       "rank": 1344
     },
@@ -128,14 +116,26 @@
     },
     {
       "date": "2026-12-14",
-      "rank": 58,
-      "price": 24.27,
-      "change_pct": -6.33
+      "rank": 142
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 134
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 161
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 91,
+      "price": 22.05,
+      "change_pct": 2.6059
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 739.0,
+  "avg_rank": 667.2,
   "best_rank": 26,
   "trend": "stable"
 }

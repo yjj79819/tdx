@@ -7,104 +7,6 @@
         "code": "600664",
         "name": "哈药股份",
         "prev_rank": 3,
-        "prev_price": 8.19,
-        "today_rank": 3,
-        "today_price": 8.17,
-        "price_change": -0.24,
-        "still_in_top50": true,
-        "rank_change": 0
-      },
-      {
-        "code": "600613",
-        "name": "神奇制药",
-        "prev_rank": 2,
-        "prev_price": 9.9,
-        "today_rank": 2,
-        "today_price": 9.9,
-        "price_change": 0.0,
-        "still_in_top50": true,
-        "rank_change": 0
-      },
-      {
-        "code": "002716",
-        "name": "湖南白银",
-        "prev_rank": 4,
-        "prev_price": 11.15,
-        "today_rank": 5,
-        "today_price": 11.41,
-        "price_change": 2.33,
-        "still_in_top50": true,
-        "rank_change": -1
-      },
-      {
-        "code": "601212",
-        "name": "白银有色",
-        "prev_rank": 6,
-        "prev_price": 6.7,
-        "today_rank": 6,
-        "today_price": 6.7,
-        "price_change": 0.0,
-        "still_in_top50": true,
-        "rank_change": 0
-      },
-      {
-        "code": "002015",
-        "name": "协鑫能科",
-        "prev_rank": 12,
-        "prev_price": 15.57,
-        "today_rank": 15,
-        "today_price": 15.57,
-        "price_change": 0.0,
-        "still_in_top50": true,
-        "rank_change": -3
-      },
-      {
-        "code": "003040",
-        "name": "楚天龙",
-        "prev_rank": 21,
-        "prev_price": 14.07,
-        "today_rank": 33,
-        "today_price": 14.07,
-        "price_change": 0.0,
-        "still_in_top50": true,
-        "rank_change": -12
-      },
-      {
-        "code": "600721",
-        "name": "百花医药",
-        "prev_rank": 15,
-        "prev_price": 14.12,
-        "today_rank": 12,
-        "today_price": 14.09,
-        "price_change": -0.21,
-        "still_in_top50": true,
-        "rank_change": 3
-      },
-      {
-        "code": "000620",
-        "name": "盈新发展",
-        "prev_rank": 14,
-        "prev_price": 3.47,
-        "today_rank": 13,
-        "today_price": 3.47,
-        "price_change": 0.0,
-        "still_in_top50": true,
-        "rank_change": 1
-      }
-    ],
-    "win_rate": 12.5,
-    "win_count": 1,
-    "total": 8,
-    "rank_improved": 2
-  },
-  {
-    "review_date": "2026-08-24",
-    "target_date": "2026-08-24",
-    "results": [
-      {
-        "code": "600664",
-        "name": "哈药股份",
-        "prev_rank": 3,
         "prev_price": 8.17,
         "today_rank": 3,
         "today_price": 8.22,
@@ -8818,5 +8720,103 @@
     "win_count": 4,
     "total": 8,
     "rank_improved": 2
+  },
+  {
+    "review_date": "2026-12-17",
+    "target_date": "2026-12-17",
+    "results": [
+      {
+        "code": "002086",
+        "name": "东方海洋",
+        "prev_rank": 3,
+        "prev_price": 6.81,
+        "today_rank": 3,
+        "today_price": 6.76,
+        "price_change": -0.73,
+        "still_in_top50": true,
+        "rank_change": 0
+      },
+      {
+        "code": "002467",
+        "name": "二六三",
+        "prev_rank": 2,
+        "prev_price": 7.45,
+        "today_rank": 1,
+        "today_price": 7.45,
+        "price_change": 0.0,
+        "still_in_top50": true,
+        "rank_change": 1
+      },
+      {
+        "code": "600877",
+        "name": "电科芯片",
+        "prev_rank": 9,
+        "prev_price": 13.7,
+        "today_rank": 15,
+        "today_price": 13.7,
+        "price_change": 0.0,
+        "still_in_top50": true,
+        "rank_change": -6
+      },
+      {
+        "code": "002045",
+        "name": "国光电器",
+        "prev_rank": 15,
+        "prev_price": 12.24,
+        "today_rank": 39,
+        "today_price": 12.24,
+        "price_change": 0.0,
+        "still_in_top50": true,
+        "rank_change": -24
+      },
+      {
+        "code": "000721",
+        "name": "西安饮食",
+        "prev_rank": 10,
+        "prev_price": 9.59,
+        "today_rank": 12,
+        "today_price": 9.48,
+        "price_change": -1.15,
+        "still_in_top50": true,
+        "rank_change": -2
+      },
+      {
+        "code": "600376",
+        "name": "首开股份",
+        "prev_rank": 6,
+        "prev_price": 3.49,
+        "today_rank": 11,
+        "today_price": 3.49,
+        "price_change": 0.0,
+        "still_in_top50": true,
+        "rank_change": -5
+      },
+      {
+        "code": "600396",
+        "name": "华电辽能",
+        "prev_rank": 25,
+        "prev_price": 8.93,
+        "today_rank": 34,
+        "today_price": 8.92,
+        "price_change": -0.11,
+        "still_in_top50": true,
+        "rank_change": -9
+      },
+      {
+        "code": "600839",
+        "name": "四川长虹",
+        "prev_rank": 26,
+        "prev_price": 6.73,
+        "today_rank": 27,
+        "today_price": 6.74,
+        "price_change": 0.15,
+        "still_in_top50": true,
+        "rank_change": -1
+      }
+    ],
+    "win_rate": 12.5,
+    "win_count": 1,
+    "total": 8,
+    "rank_improved": 1
   }
 ]

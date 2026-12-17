@@ -3,10 +3,6 @@
   "name": "一鸣食品",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 420
-    },
-    {
       "date": "2026-11-16",
       "rank": 492
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 47,
-      "price": 23.47,
-      "change_pct": -10.01
+      "rank": 112
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 63
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 65,
+      "price": 22.74,
+      "change_pct": 3.7882
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 443.4,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 422.4,
   "best_rank": 24,
   "trend": "stable"
 }
