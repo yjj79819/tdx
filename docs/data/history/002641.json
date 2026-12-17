@@ -1,0 +1,25 @@
+{
+  "code": "002641",
+  "name": "公元股份",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "rank": 527
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 227
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 81,
+      "price": 3.49,
+      "change_pct": -1.4164
+    }
+  ],
+  "continuous_days": 3,
+  "monthly_count": 3,
+  "avg_rank": 278.3,
+  "best_rank": 81,
+  "trend": "stable"
+}

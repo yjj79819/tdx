@@ -3,10 +3,6 @@
   "name": "光迅科技",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 146
-    },
-    {
       "date": "2026-11-16",
       "rank": 170
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 20,
-      "price": 106.89,
-      "change_pct": 5.02
+      "rank": 42
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 51
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 67,
+      "price": 106.91,
+      "change_pct": 1.0587
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 106.9,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 103.4,
   "best_rank": 11,
   "trend": "stable"
 }

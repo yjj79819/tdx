@@ -3,10 +3,6 @@
   "name": "长鑫科技",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 14
-    },
-    {
       "date": "2026-11-16",
       "rank": 14
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 37,
-      "price": 40.07,
-      "change_pct": -0.57
+      "rank": 43
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 46
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 93,
+      "price": 40.32,
+      "change_pct": 0.2237
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 23.3,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 26.6,
   "best_rank": 8,
   "trend": "stable"
 }

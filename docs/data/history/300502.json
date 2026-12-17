@@ -3,10 +3,6 @@
   "name": "新易盛",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 6
-    },
-    {
       "date": "2026-11-16",
       "rank": 10
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 13,
-      "price": 189.0,
-      "change_pct": 2.81
+      "rank": 10
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 12
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 23,
+      "price": 202.1,
+      "change_pct": 1.4813
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 13.6,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 14.0,
   "best_rank": 3,
   "trend": "stable"
 }

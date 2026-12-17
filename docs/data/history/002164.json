@@ -3,10 +3,6 @@
   "name": "宁波东力",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 117
-    },
-    {
       "date": "2026-11-16",
       "rank": 193
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 79,
-      "price": 25.27,
-      "change_pct": -1.44
+      "rank": 110
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 61
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 35,
+      "price": 26.32,
+      "change_pct": 4.0316
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 126.5,
-  "best_rank": 36,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 122.8,
+  "best_rank": 35,
   "trend": "stable"
 }

@@ -3,10 +3,6 @@
   "name": "巨轮智能",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 485
-    },
-    {
       "date": "2026-11-16",
       "rank": 482
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 48,
-      "price": 5.1,
-      "change_pct": 9.91
+      "rank": 19
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 50
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 52,
+      "price": 5.08,
+      "change_pct": -2.1195
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 638.8,
-  "best_rank": 48,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 606.0,
+  "best_rank": 19,
   "trend": "stable"
 }

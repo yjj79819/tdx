@@ -1,0 +1,33 @@
+{
+  "code": "000586",
+  "name": "汇源通信",
+  "history": [
+    {
+      "date": "2026-12-07",
+      "rank": 1142
+    },
+    {
+      "date": "2026-12-08",
+      "rank": 1634
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 478
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 182
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 74,
+      "price": 11.26,
+      "change_pct": 9.9609
+    }
+  ],
+  "continuous_days": 5,
+  "monthly_count": 5,
+  "avg_rank": 702.0,
+  "best_rank": 74,
+  "trend": "stable"
+}

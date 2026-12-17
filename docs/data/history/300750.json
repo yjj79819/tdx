@@ -3,10 +3,6 @@
   "name": "宁德时代",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 31
-    },
-    {
       "date": "2026-11-16",
       "rank": 34
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 38,
-      "price": 205.3,
-      "change_pct": -1.22
+      "rank": 52
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 69
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 99,
+      "price": 206.74,
+      "change_pct": 0.2813
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 37.6,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 41.1,
   "best_rank": 14,
   "trend": "stable"
 }

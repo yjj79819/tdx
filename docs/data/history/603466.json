@@ -3,18 +3,6 @@
   "name": "风语筑",
   "history": [
     {
-      "date": "2026-11-13",
-      "rank": 53
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 39
-    },
-    {
-      "date": "2026-11-15",
-      "rank": 81
-    },
-    {
       "date": "2026-11-16",
       "rank": 131
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-13",
-      "rank": 95
+      "rank": 98
     },
     {
       "date": "2026-12-14",
-      "rank": 83,
-      "price": 16.35,
-      "change_pct": 0.86
+      "rank": 117
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 117
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 132
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 70,
+      "price": 14.61,
+      "change_pct": -1.6162
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 102.6,
+  "avg_rank": 108.3,
   "best_rank": 29,
   "trend": "stable"
 }

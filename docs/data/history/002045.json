@@ -3,26 +3,6 @@
   "name": "国光电器",
   "history": [
     {
-      "date": "2026-11-11",
-      "rank": 184
-    },
-    {
-      "date": "2026-11-12",
-      "rank": 295
-    },
-    {
-      "date": "2026-11-13",
-      "rank": 338
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 343
-    },
-    {
-      "date": "2026-11-15",
-      "rank": 251
-    },
-    {
       "date": "2026-11-16",
       "rank": 304
     },
@@ -120,18 +100,42 @@
     },
     {
       "date": "2026-12-10",
-      "rank": 334
+      "rank": 323
     },
     {
       "date": "2026-12-11",
-      "rank": 72,
-      "price": 9.55,
-      "change_pct": 10.02
+      "rank": 76
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 73
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 187
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 209
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 72
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 37
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 15,
+      "price": 12.24,
+      "change_pct": 9.973
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 646.6,
-  "best_rank": 72,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 600.6,
+  "best_rank": 15,
   "trend": "stable"
 }

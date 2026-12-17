@@ -3,18 +3,6 @@
   "name": "工业富联",
   "history": [
     {
-      "date": "2026-11-13",
-      "rank": 46
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 83
-    },
-    {
-      "date": "2026-11-15",
-      "rank": 18
-    },
-    {
       "date": "2026-11-16",
       "rank": 27
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-13",
-      "rank": 74
+      "rank": 76
     },
     {
       "date": "2026-12-14",
-      "rank": 97,
-      "price": 37.05,
-      "change_pct": 0.19
+      "rank": 93
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 59
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 39
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 36,
+      "price": 38.68,
+      "change_pct": 2.3828
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 59.7,
+  "avg_rank": 59.2,
   "best_rank": 10,
   "trend": "stable"
 }

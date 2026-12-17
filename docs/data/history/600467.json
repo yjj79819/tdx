@@ -3,10 +3,6 @@
   "name": "好当家",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 116
-    },
-    {
       "date": "2026-11-16",
       "rank": 71
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 46,
-      "price": 3.73,
-      "change_pct": -3.87
+      "rank": 93
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 102
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 77,
+      "price": 3.15,
+      "change_pct": -6.25
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 52.4,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 54.2,
   "best_rank": 13,
   "trend": "stable"
 }

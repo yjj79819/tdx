@@ -3,10 +3,6 @@
   "name": "兆易创新",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 23
-    },
-    {
       "date": "2026-11-16",
       "rank": 24
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 49,
-      "price": 221.32,
-      "change_pct": 1.87
+      "rank": 69
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 47
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 50,
+      "price": 226.94,
+      "change_pct": 1.7805
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 48.7,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 50.2,
   "best_rank": 17,
   "trend": "stable"
 }

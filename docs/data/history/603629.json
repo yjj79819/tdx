@@ -3,10 +3,6 @@
   "name": "利通电子",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 198
-    },
-    {
       "date": "2026-11-16",
       "rank": 190
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 251,
-      "price": 59.91,
-      "change_pct": -0.4
+      "rank": 70
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 106
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 94,
+      "price": 54.86,
+      "change_pct": 1.7433
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 148.1,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 137.9,
   "best_rank": 14,
   "trend": "stable"
 }

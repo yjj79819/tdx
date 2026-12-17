@@ -3,10 +3,6 @@
   "name": "华胜天成",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 11
-    },
-    {
       "date": "2026-11-16",
       "rank": 8
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 3,
-      "price": 22.0,
-      "change_pct": -6.3
+      "rank": 3
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 4
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 4,
+      "price": 21.27,
+      "change_pct": -3.8879
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 3.1,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 2.9,
   "best_rank": 1,
   "trend": "stable"
 }
