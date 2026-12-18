@@ -1,0 +1,29 @@
+{
+  "code": "002660",
+  "name": "茂硕电源",
+  "history": [
+    {
+      "date": "2026-11-30",
+      "rank": 1546
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 533
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 262
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 84,
+      "price": 8.02,
+      "change_pct": 10.0137
+    }
+  ],
+  "continuous_days": 4,
+  "monthly_count": 4,
+  "avg_rank": 606.2,
+  "best_rank": 84,
+  "trend": "stable"
+}

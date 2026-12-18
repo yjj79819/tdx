@@ -3,10 +3,6 @@
   "name": "九安医疗",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 256
-    },
-    {
       "date": "2026-11-17",
       "rank": 151
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 10,
-      "price": 60.5,
-      "change_pct": 6.3082
+      "rank": 25
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 36,
+      "price": 62.8,
+      "change_pct": 3.8017
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 257.1,
+  "avg_rank": 250.7,
   "best_rank": 8,
   "trend": "stable"
 }

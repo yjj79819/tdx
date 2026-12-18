@@ -1,0 +1,29 @@
+{
+  "code": "000881",
+  "name": "中广核技",
+  "history": [
+    {
+      "date": "2026-12-02",
+      "rank": 1830
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 445
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 141
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 67,
+      "price": 6.88,
+      "change_pct": 10.08
+    }
+  ],
+  "continuous_days": 4,
+  "monthly_count": 4,
+  "avg_rank": 620.8,
+  "best_rank": 67,
+  "trend": "stable"
+}

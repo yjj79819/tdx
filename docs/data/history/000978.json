@@ -3,14 +3,6 @@
   "name": "桂林旅游",
   "history": [
     {
-      "date": "2026-11-13",
-      "rank": 1456
-    },
-    {
-      "date": "2026-11-14",
-      "rank": 1422
-    },
-    {
       "date": "2026-11-20",
       "rank": 1539
     },
@@ -68,14 +60,30 @@
     },
     {
       "date": "2026-12-14",
-      "rank": 24,
-      "price": 7.31,
-      "change_pct": -2.14
+      "rank": 139
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 207
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 204
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 206
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 87,
+      "price": 6.33,
+      "change_pct": 2.9268
     }
   ],
-  "continuous_days": 17,
-  "monthly_count": 17,
-  "avg_rank": 978.8,
-  "best_rank": 24,
+  "continuous_days": 19,
+  "monthly_count": 19,
+  "avg_rank": 767.4,
+  "best_rank": 32,
   "trend": "stable"
 }

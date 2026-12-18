@@ -3,10 +3,6 @@
   "name": "广和通",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 1277
-    },
-    {
       "date": "2026-11-17",
       "rank": 1231
     },
@@ -112,18 +108,22 @@
     },
     {
       "date": "2026-12-16",
-      "rank": 50
+      "rank": 42
     },
     {
       "date": "2026-12-17",
-      "rank": 55,
-      "price": 21.25,
-      "change_pct": 19.9887
+      "rank": 53
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 99,
+      "price": 19.56,
+      "change_pct": -7.9529
     }
   ],
   "continuous_days": 29,
   "monthly_count": 29,
-  "avg_rank": 1117.4,
-  "best_rank": 50,
+  "avg_rank": 1076.4,
+  "best_rank": 42,
   "trend": "stable"
 }

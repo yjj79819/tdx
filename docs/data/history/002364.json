@@ -3,10 +3,6 @@
   "name": "中恒电气",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 1161
-    },
-    {
       "date": "2026-11-17",
       "rank": 1096
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-16",
-      "rank": 41
+      "rank": 39
     },
     {
       "date": "2026-12-17",
-      "rank": 30,
-      "price": 27.46,
-      "change_pct": 6.7237
+      "rank": 43
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 53,
+      "price": 28.05,
+      "change_pct": 2.2214
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 993.8,
-  "best_rank": 30,
+  "avg_rank": 959.6,
+  "best_rank": 33,
   "trend": "stable"
 }

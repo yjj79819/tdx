@@ -3,10 +3,6 @@
   "name": "黄河旋风",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 199
-    },
-    {
       "date": "2026-11-17",
       "rank": 239
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-16",
-      "rank": 89
+      "rank": 92
     },
     {
       "date": "2026-12-17",
-      "rank": 70,
-      "price": 10.05,
-      "change_pct": -1.3739
+      "rank": 115
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 93,
+      "price": 9.86,
+      "change_pct": -1.8905
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 270.2,
+  "avg_rank": 268.4,
   "best_rank": 53,
   "trend": "stable"
 }

@@ -3,10 +3,6 @@
   "name": "有研新材",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 12
-    },
-    {
       "date": "2026-11-17",
       "rank": 5
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 76,
-      "price": 41.25,
-      "change_pct": -0.889
+      "rank": 97
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 86,
+      "price": 41.24,
+      "change_pct": -0.0242
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 52.7,
+  "avg_rank": 55.7,
   "best_rank": 5,
   "trend": "stable"
 }

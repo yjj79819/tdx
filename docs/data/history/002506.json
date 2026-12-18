@@ -3,10 +3,6 @@
   "name": "协鑫集成",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 333
-    },
-    {
       "date": "2026-11-17",
       "rank": 361
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 73,
-      "price": 1.63,
-      "change_pct": -9.9448
+      "rank": 44
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 38,
+      "price": 1.47,
+      "change_pct": -9.816
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 535.6,
-  "best_rank": 56,
+  "avg_rank": 525.4,
+  "best_rank": 38,
   "trend": "stable"
 }

@@ -3,10 +3,6 @@
   "name": "国芳集团",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 243
-    },
-    {
       "date": "2026-11-17",
       "rank": 341
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-16",
-      "rank": 138
+      "rank": 146
     },
     {
       "date": "2026-12-17",
-      "rank": 98,
-      "price": 10.41,
-      "change_pct": -2.07
+      "rank": 98
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 70,
+      "price": 10.81,
+      "change_pct": 3.8425
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 240.5,
+  "avg_rank": 235.3,
   "best_rank": 51,
   "trend": "stable"
 }

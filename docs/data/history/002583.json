@@ -3,10 +3,6 @@
   "name": "海能达",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 1271
-    },
-    {
       "date": "2026-11-17",
       "rank": 876
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-16",
-      "rank": 99
+      "rank": 80
     },
     {
       "date": "2026-12-17",
-      "rank": 81,
-      "price": 9.32,
-      "change_pct": 10.0354
+      "rank": 28
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 13,
+      "price": 10.25,
+      "change_pct": 9.9785
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 634.9,
-  "best_rank": 81,
+  "avg_rank": 593.4,
+  "best_rank": 13,
   "trend": "stable"
 }

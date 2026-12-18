@@ -3,10 +3,6 @@
   "name": "亨通光电",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 42
-    },
-    {
       "date": "2026-11-17",
       "rank": 51
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 64,
-      "price": 39.36,
-      "change_pct": 0.665
+      "rank": 82
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 80,
+      "price": 38.4,
+      "change_pct": -2.439
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 73.4,
+  "avg_rank": 75.2,
   "best_rank": 31,
   "trend": "stable"
 }

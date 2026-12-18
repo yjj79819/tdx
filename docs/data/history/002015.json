@@ -3,10 +3,6 @@
   "name": "协鑫能科",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 826
-    },
-    {
       "date": "2026-11-17",
       "rank": 686
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-16",
-      "rank": 81
+      "rank": 84
     },
     {
       "date": "2026-12-17",
-      "rank": 93,
-      "price": 9.54,
-      "change_pct": -5.638
+      "rank": 112
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 82,
+      "price": 9.37,
+      "change_pct": -1.8868
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 713.9,
-  "best_rank": 81,
+  "avg_rank": 691.3,
+  "best_rank": 82,
   "trend": "stable"
 }

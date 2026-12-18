@@ -3,10 +3,6 @@
   "name": "襄阳轴承",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 20
-    },
-    {
       "date": "2026-11-17",
       "rank": 23
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 52,
-      "price": 18.46,
-      "change_pct": 10.0119
+      "rank": 20
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 17,
+      "price": 18.72,
+      "change_pct": 1.4085
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 35.0,
+  "avg_rank": 33.9,
   "best_rank": 7,
   "trend": "stable"
 }

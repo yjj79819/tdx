@@ -3,10 +3,6 @@
   "name": "瑞芯微",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 142
-    },
-    {
       "date": "2026-11-17",
       "rank": 137
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-16",
-      "rank": 24
+      "rank": 23
     },
     {
       "date": "2026-12-17",
-      "rank": 13,
-      "price": 239.0,
-      "change_pct": 6.9591
+      "rank": 30
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 25,
+      "price": 235.06,
+      "change_pct": -1.6485
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 97.8,
-  "best_rank": 13,
+  "avg_rank": 94.6,
+  "best_rank": 23,
   "trend": "stable"
 }

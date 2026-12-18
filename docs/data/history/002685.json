@@ -3,10 +3,6 @@
   "name": "华东重机",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 22
-    },
-    {
       "date": "2026-11-17",
       "rank": 11
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 6,
-      "price": 7.5,
-      "change_pct": -9.964
+      "rank": 9
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 11,
+      "price": 7.15,
+      "change_pct": -4.6667
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 15.3,
+  "avg_rank": 15.1,
   "best_rank": 4,
   "trend": "stable"
 }

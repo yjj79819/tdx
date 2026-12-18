@@ -3,10 +3,6 @@
   "name": "首开股份",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 1887
-    },
-    {
       "date": "2026-11-17",
       "rank": 1511
     },
@@ -104,14 +100,18 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 11,
-      "price": 3.49,
-      "change_pct": 10.0946
+      "rank": 10
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 5,
+      "price": 3.63,
+      "change_pct": 4.0115
     }
   ],
   "continuous_days": 26,
   "monthly_count": 26,
-  "avg_rank": 1435.5,
-  "best_rank": 11,
+  "avg_rank": 1363.0,
+  "best_rank": 5,
   "trend": "stable"
 }

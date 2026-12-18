@@ -1,0 +1,29 @@
+{
+  "code": "002888",
+  "name": "惠威科技",
+  "history": [
+    {
+      "date": "2026-12-15",
+      "rank": 1636
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 344
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 245
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 94,
+      "price": 16.52,
+      "change_pct": -4.065
+    }
+  ],
+  "continuous_days": 4,
+  "monthly_count": 4,
+  "avg_rank": 579.8,
+  "best_rank": 94,
+  "trend": "stable"
+}

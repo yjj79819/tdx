@@ -1,0 +1,17 @@
+{
+  "code": "920097",
+  "name": "泓毅股份",
+  "history": [
+    {
+      "date": "2026-12-18",
+      "rank": 100,
+      "price": 0,
+      "change_pct": 20.1631
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 100.0,
+  "best_rank": 100,
+  "trend": "stable"
+}

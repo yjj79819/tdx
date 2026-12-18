@@ -3,10 +3,6 @@
   "name": "万向钱潮",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 216
-    },
-    {
       "date": "2026-11-17",
       "rank": 330
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 43,
-      "price": 12.25,
-      "change_pct": 2.5963
+      "rank": 60
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 71,
+      "price": 11.67,
+      "change_pct": -4.7347
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 295.8,
+  "avg_rank": 291.8,
   "best_rank": 27,
   "trend": "stable"
 }

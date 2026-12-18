@@ -3,14 +3,6 @@
   "name": "海马汽车",
   "history": [
     {
-      "date": "2026-11-15",
-      "rank": 1695
-    },
-    {
-      "date": "2026-11-16",
-      "rank": 1754
-    },
-    {
       "date": "2026-11-17",
       "rank": 1029
     },
@@ -116,14 +108,26 @@
     },
     {
       "date": "2026-12-15",
-      "rank": 58,
-      "price": 3.41,
-      "change_pct": 10.0
+      "rank": 89
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 153
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 58
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 30,
+      "price": 3.5,
+      "change_pct": 10.0629
     }
   ],
-  "continuous_days": 29,
-  "monthly_count": 29,
-  "avg_rank": 1467.1,
-  "best_rank": 58,
+  "continuous_days": 30,
+  "monthly_count": 30,
+  "avg_rank": 1312.3,
+  "best_rank": 30,
   "trend": "stable"
 }

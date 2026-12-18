@@ -3,10 +3,6 @@
   "name": "剑桥科技",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 57
-    },
-    {
       "date": "2026-11-17",
       "rank": 74
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-16",
-      "rank": 102
+      "rank": 104
     },
     {
       "date": "2026-12-17",
-      "rank": 82,
-      "price": 105.35,
-      "change_pct": -0.8937
+      "rank": 113
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 74,
+      "price": 100.73,
+      "change_pct": -4.3854
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 151.6,
+  "avg_rank": 153.2,
   "best_rank": 38,
   "trend": "stable"
 }
