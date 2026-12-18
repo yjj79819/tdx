@@ -3,10 +3,6 @@
   "name": "大港股份",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 665
-    },
-    {
       "date": "2026-11-17",
       "rank": 882
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-16",
-      "rank": 110
+      "rank": 112
     },
     {
       "date": "2026-12-17",
-      "rank": 86,
-      "price": 14.22,
-      "change_pct": 0.3529
+      "rank": 82
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 97,
+      "price": 14.63,
+      "change_pct": 2.8833
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 214.5,
+  "avg_rank": 196.7,
   "best_rank": 44,
   "trend": "stable"
 }

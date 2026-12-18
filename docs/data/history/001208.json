@@ -3,10 +3,6 @@
   "name": "华菱线缆",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 1962
-    },
-    {
       "date": "2026-11-17",
       "rank": 1929
     },
@@ -64,18 +60,22 @@
     },
     {
       "date": "2026-12-16",
-      "rank": 268
+      "rank": 120
     },
     {
       "date": "2026-12-17",
-      "rank": 89,
-      "price": 12.36,
-      "change_pct": 9.96
+      "rank": 92
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 79,
+      "price": 12.96,
+      "change_pct": 4.8544
     }
   ],
   "continuous_days": 17,
   "monthly_count": 17,
-  "avg_rank": 1601.2,
-  "best_rank": 89,
+  "avg_rank": 1481.9,
+  "best_rank": 79,
   "trend": "stable"
 }

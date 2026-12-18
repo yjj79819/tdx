@@ -3,10 +3,6 @@
   "name": "全筑股份",
   "history": [
     {
-      "date": "2026-11-16",
-      "rank": 451
-    },
-    {
       "date": "2026-11-17",
       "rank": 163
     },
@@ -96,18 +92,50 @@
     },
     {
       "date": "2026-12-09",
-      "rank": 78
+      "rank": 79
     },
     {
       "date": "2026-12-10",
-      "rank": 60,
-      "price": 2.55,
-      "change_pct": -1.54
+      "rank": 127
+    },
+    {
+      "date": "2026-12-11",
+      "rank": 133
+    },
+    {
+      "date": "2026-12-12",
+      "rank": 141
+    },
+    {
+      "date": "2026-12-13",
+      "rank": 163
+    },
+    {
+      "date": "2026-12-14",
+      "rank": 188
+    },
+    {
+      "date": "2026-12-15",
+      "rank": 199
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 253
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 102
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 49,
+      "price": 2.27,
+      "change_pct": 6.0748
     }
   ],
-  "continuous_days": 25,
-  "monthly_count": 25,
-  "avg_rank": 106.0,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 109.2,
   "best_rank": 6,
   "trend": "stable"
 }
