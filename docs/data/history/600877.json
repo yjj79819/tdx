@@ -3,14 +3,6 @@
   "name": "电科芯片",
   "history": [
     {
-      "date": "2026-11-18",
-      "rank": 1809
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 1988
-    },
-    {
       "date": "2026-11-22",
       "rank": 1723
     },
@@ -116,14 +108,26 @@
     },
     {
       "date": "2026-12-18",
-      "rank": 10,
-      "price": 14.16,
-      "change_pct": 3.3577
+      "rank": 25
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 21
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 26
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 21,
+      "price": 14.29,
+      "change_pct": 0.9887
     }
   ],
-  "continuous_days": 29,
-  "monthly_count": 29,
-  "avg_rank": 1246.6,
-  "best_rank": 10,
+  "continuous_days": 30,
+  "monthly_count": 30,
+  "avg_rank": 1081.2,
+  "best_rank": 11,
   "trend": "stable"
 }

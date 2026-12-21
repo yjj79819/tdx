@@ -3,18 +3,6 @@
   "name": "金牛化工",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 688
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 417
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 157
-    },
-    {
       "date": "2026-11-20",
       "rank": 150
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 85
+      "rank": 84
     },
     {
       "date": "2026-12-18",
-      "rank": 52,
-      "price": 12.46,
-      "change_pct": -2.8081
+      "rank": 148
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 177
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 148
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 100,
+      "price": 12.73,
+      "change_pct": 2.1669
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 119.8,
+  "avg_rank": 96.7,
   "best_rank": 8,
   "trend": "stable"
 }

@@ -3,18 +3,6 @@
   "name": "荣联科技",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 913
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 1216
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 171
-    },
-    {
       "date": "2026-11-20",
       "rank": 48
     },
@@ -128,14 +116,26 @@
     },
     {
       "date": "2026-12-18",
+      "rank": 9
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 13
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 19
+    },
+    {
+      "date": "2026-12-21",
       "rank": 27,
-      "price": 11.09,
-      "change_pct": 10.0198
+      "price": 11.4,
+      "change_pct": 2.7953
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 94.3,
+  "avg_rank": 23.7,
   "best_rank": 6,
   "trend": "stable"
 }

@@ -3,18 +3,6 @@
   "name": "五洲新春",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 381
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 377
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 286
-    },
-    {
       "date": "2026-11-20",
       "rank": 470
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 31
+      "rank": 32
     },
     {
       "date": "2026-12-18",
-      "rank": 19,
-      "price": 62.17,
-      "change_pct": -3.3276
+      "rank": 55
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 46
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 33
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 42,
+      "price": 64.16,
+      "change_pct": 3.2009
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 198.7,
+  "avg_rank": 171.0,
   "best_rank": 9,
   "trend": "stable"
 }

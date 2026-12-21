@@ -3,10 +3,6 @@
   "name": "海南发展",
   "history": [
     {
-      "date": "2026-11-19",
-      "rank": 1669
-    },
-    {
       "date": "2026-11-20",
       "rank": 1500
     },
@@ -92,18 +88,30 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 100
+      "rank": 90
     },
     {
       "date": "2026-12-18",
-      "rank": 66,
-      "price": 6.75,
-      "change_pct": 9.9349
+      "rank": 48
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 42
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 76
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 31,
+      "price": 6.84,
+      "change_pct": 1.3333
     }
   ],
-  "continuous_days": 24,
-  "monthly_count": 24,
-  "avg_rank": 1396.7,
-  "best_rank": 66,
+  "continuous_days": 26,
+  "monthly_count": 26,
+  "avg_rank": 1229.7,
+  "best_rank": 31,
   "trend": "stable"
 }

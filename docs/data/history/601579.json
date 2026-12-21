@@ -3,18 +3,6 @@
   "name": "会稽山",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 749
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 750
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 728
-    },
-    {
       "date": "2026-11-20",
       "rank": 560
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 120
+      "rank": 122
     },
     {
       "date": "2026-12-18",
-      "rank": 75,
-      "price": 23.95,
-      "change_pct": -3.3105
+      "rank": 153
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 116
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 112
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 49,
+      "price": 25.02,
+      "change_pct": 4.4676
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 475.2,
+  "avg_rank": 416.8,
   "best_rank": 17,
   "trend": "stable"
 }

@@ -3,18 +3,6 @@
   "name": "上海贝岭",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 1191
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 813
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 944
-    },
-    {
       "date": "2026-11-20",
       "rank": 919
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 20
+      "rank": 21
     },
     {
       "date": "2026-12-18",
-      "rank": 44,
-      "price": 25.01,
-      "change_pct": 5.9297
+      "rank": 26
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 27
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 45
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 53,
+      "price": 24.98,
+      "change_pct": -0.12
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 517.4,
+  "avg_rank": 428.7,
   "best_rank": 8,
   "trend": "stable"
 }

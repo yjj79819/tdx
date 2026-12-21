@@ -3,14 +3,6 @@
   "name": "鹿山新材",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 1855
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 1944
-    },
-    {
       "date": "2026-11-22",
       "rank": 960
     },
@@ -112,18 +104,30 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 83
+      "rank": 86
     },
     {
       "date": "2026-12-18",
-      "rank": 50,
-      "price": 32.17,
-      "change_pct": -0.5257
+      "rank": 150
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 130
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 131
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 48,
+      "price": 35.39,
+      "change_pct": 10.0093
     }
   ],
-  "continuous_days": 29,
-  "monthly_count": 29,
-  "avg_rank": 527.7,
-  "best_rank": 50,
+  "continuous_days": 30,
+  "monthly_count": 30,
+  "avg_rank": 397.2,
+  "best_rank": 48,
   "trend": "stable"
 }

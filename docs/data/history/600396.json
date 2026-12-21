@@ -3,18 +3,6 @@
   "name": "华电辽能",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 360
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 269
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 406
-    },
-    {
       "date": "2026-11-20",
       "rank": 265
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 24
+      "rank": 23
     },
     {
       "date": "2026-12-18",
-      "rank": 33,
-      "price": 9.81,
-      "change_pct": 9.9776
+      "rank": 20
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 22
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 42
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 22,
+      "price": 9.9,
+      "change_pct": 0.9174
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 381.7,
+  "avg_rank": 351.6,
   "best_rank": 11,
   "trend": "stable"
 }

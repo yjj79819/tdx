@@ -3,18 +3,6 @@
   "name": "神州信息",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 1771
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 1859
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 1882
-    },
-    {
       "date": "2026-11-21",
       "rank": 1884
     },
@@ -116,18 +104,30 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 32
+      "rank": 33
     },
     {
       "date": "2026-12-18",
-      "rank": 28,
-      "price": 13.22,
-      "change_pct": 0.9931
+      "rank": 54
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 44
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 20
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 15,
+      "price": 14.54,
+      "change_pct": 9.9849
     }
   ],
   "continuous_days": 30,
   "monthly_count": 30,
-  "avg_rank": 596.5,
+  "avg_rank": 416.3,
   "best_rank": 10,
   "trend": "stable"
 }

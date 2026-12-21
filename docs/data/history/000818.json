@@ -3,18 +3,6 @@
   "name": "航锦科技",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 752
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 1098
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 1285
-    },
-    {
       "date": "2026-11-20",
       "rank": 1431
     },
@@ -128,14 +116,26 @@
     },
     {
       "date": "2026-12-18",
-      "rank": 56,
-      "price": 12.67,
-      "change_pct": 6.0251
+      "rank": 36
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 40
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 47
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 58,
+      "price": 12.4,
+      "change_pct": -2.0521
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 889.8,
+  "avg_rank": 795.7,
   "best_rank": 21,
   "trend": "stable"
 }

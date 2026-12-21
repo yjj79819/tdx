@@ -3,18 +3,6 @@
   "name": "中际旭创",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 3
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 3
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 5
-    },
-    {
       "date": "2026-11-20",
       "rank": 2
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 13
+      "rank": 12
     },
     {
       "date": "2026-12-18",
-      "rank": 18,
-      "price": 452.0,
-      "change_pct": -1.3079
+      "rank": 30
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 38
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 22
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 37,
+      "price": 445.0,
+      "change_pct": -1.5465
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 10.4,
+  "avg_rank": 13.4,
   "best_rank": 2,
   "trend": "stable"
 }

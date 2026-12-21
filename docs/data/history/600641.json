@@ -3,18 +3,6 @@
   "name": "先导基电",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 144
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 191
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 213
-    },
-    {
       "date": "2026-11-20",
       "rank": 249
     },
@@ -124,18 +112,30 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 53
+      "rank": 52
     },
     {
       "date": "2026-12-18",
-      "rank": 25,
-      "price": 32.15,
-      "change_pct": 0.8469
+      "rank": 130
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 103
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 100
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 80,
+      "price": 31.91,
+      "change_pct": -0.7465
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 148.2,
-  "best_rank": 25,
+  "avg_rank": 143.1,
+  "best_rank": 38,
   "trend": "stable"
 }
