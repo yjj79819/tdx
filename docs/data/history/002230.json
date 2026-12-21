@@ -3,10 +3,6 @@
   "name": "科大讯飞",
   "history": [
     {
-      "date": "2026-11-20",
-      "rank": 235
-    },
-    {
       "date": "2026-11-21",
       "rank": 282
     },
@@ -124,18 +120,18 @@
     },
     {
       "date": "2026-12-20",
-      "rank": 77
+      "rank": 68
     },
     {
       "date": "2026-12-21",
-      "rank": 55,
+      "rank": 72,
       "price": 37.3,
-      "change_pct": 7.31
+      "change_pct": 7.3072
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 337.8,
-  "best_rank": 55,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 341.3,
+  "best_rank": 68,
   "trend": "stable"
 }

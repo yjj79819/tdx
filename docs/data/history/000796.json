@@ -3,10 +3,6 @@
   "name": "凯撒旅业",
   "history": [
     {
-      "date": "2026-11-20",
-      "rank": 1627
-    },
-    {
       "date": "2026-11-21",
       "rank": 1838
     },
@@ -112,18 +108,18 @@
     },
     {
       "date": "2026-12-20",
-      "rank": 61
+      "rank": 66
     },
     {
       "date": "2026-12-21",
-      "rank": 45,
+      "rank": 32,
       "price": 3.72,
-      "change_pct": 10.06
+      "change_pct": 10.0592
     }
   ],
-  "continuous_days": 29,
-  "monthly_count": 29,
-  "avg_rank": 1144.0,
+  "continuous_days": 28,
+  "monthly_count": 28,
+  "avg_rank": 1126.5,
   "best_rank": 28,
   "trend": "stable"
 }

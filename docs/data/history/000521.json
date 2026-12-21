@@ -3,10 +3,6 @@
   "name": "长虹美菱",
   "history": [
     {
-      "date": "2026-11-20",
-      "rank": 268
-    },
-    {
       "date": "2026-11-21",
       "rank": 272
     },
@@ -124,18 +120,18 @@
     },
     {
       "date": "2026-12-20",
-      "rank": 106
+      "rank": 81
     },
     {
       "date": "2026-12-21",
-      "rank": 96,
+      "rank": 97,
       "price": 5.34,
-      "change_pct": 4.3
+      "change_pct": 4.2969
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 179.2,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 175.6,
   "best_rank": 7,
   "trend": "stable"
 }

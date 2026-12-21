@@ -3,10 +3,6 @@
   "name": "江淮汽车",
   "history": [
     {
-      "date": "2026-11-20",
-      "rank": 175
-    },
-    {
       "date": "2026-11-21",
       "rank": 262
     },
@@ -124,18 +120,18 @@
     },
     {
       "date": "2026-12-20",
-      "rank": 17
+      "rank": 20
     },
     {
       "date": "2026-12-21",
-      "rank": 18,
+      "rank": 38,
       "price": 17.84,
-      "change_pct": -0.72
+      "change_pct": -0.7234
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 221.2,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 223.4,
   "best_rank": 1,
   "trend": "stable"
 }

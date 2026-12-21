@@ -1,0 +1,41 @@
+{
+  "code": "603578",
+  "name": "三星新材",
+  "history": [
+    {
+      "date": "2026-11-21",
+      "rank": 1895
+    },
+    {
+      "date": "2026-12-16",
+      "rank": 704
+    },
+    {
+      "date": "2026-12-17",
+      "rank": 304
+    },
+    {
+      "date": "2026-12-18",
+      "rank": 116
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 96
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 192
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 41,
+      "price": 9.85,
+      "change_pct": 10.0559
+    }
+  ],
+  "continuous_days": 7,
+  "monthly_count": 7,
+  "avg_rank": 478.3,
+  "best_rank": 41,
+  "trend": "stable"
+}

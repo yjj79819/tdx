@@ -3,10 +3,6 @@
   "name": "福莱新材",
   "history": [
     {
-      "date": "2026-11-20",
-      "rank": 93
-    },
-    {
       "date": "2026-11-21",
       "rank": 78
     },
@@ -124,18 +120,18 @@
     },
     {
       "date": "2026-12-20",
-      "rank": 49
+      "rank": 52
     },
     {
       "date": "2026-12-21",
-      "rank": 63,
+      "rank": 43,
       "price": 54.96,
-      "change_pct": 10.01
+      "change_pct": 10.008
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 114.9,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 115.1,
   "best_rank": 31,
   "trend": "stable"
 }

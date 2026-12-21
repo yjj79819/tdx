@@ -3,10 +3,6 @@
   "name": "露笑科技",
   "history": [
     {
-      "date": "2026-11-20",
-      "rank": 745
-    },
-    {
       "date": "2026-11-21",
       "rank": 673
     },
@@ -124,18 +120,18 @@
     },
     {
       "date": "2026-12-20",
-      "rank": 53
+      "rank": 58
     },
     {
       "date": "2026-12-21",
-      "rank": 46,
+      "rank": 65,
       "price": 5.97,
-      "change_pct": 4.74
+      "change_pct": 4.7368
     }
   ],
-  "continuous_days": 32,
-  "monthly_count": 32,
-  "avg_rank": 729.2,
+  "continuous_days": 31,
+  "monthly_count": 31,
+  "avg_rank": 729.5,
   "best_rank": 24,
   "trend": "stable"
 }
