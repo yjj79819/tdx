@@ -3,22 +3,6 @@
   "name": "锋龙股份",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 194
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 197
-    },
-    {
-      "date": "2026-11-19",
-      "rank": 259
-    },
-    {
-      "date": "2026-11-20",
-      "rank": 263
-    },
-    {
       "date": "2026-11-21",
       "rank": 238
     },
@@ -124,18 +108,34 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 182
+      "rank": 178
     },
     {
       "date": "2026-12-18",
-      "rank": 83,
-      "price": 51.6,
-      "change_pct": 1.3952
+      "rank": 220
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 198
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 301
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 59
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 61,
+      "price": 55.99,
+      "change_pct": 7.384
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 248.6,
-  "best_rank": 83,
+  "avg_rank": 243.6,
+  "best_rank": 59,
   "trend": "stable"
 }
