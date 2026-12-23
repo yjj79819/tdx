@@ -1,9 +1,9 @@
 {
-  "up": 20,
-  "down": 14,
-  "flat": 3,
-  "limit_up": 6,
+  "up": 34,
+  "down": 16,
+  "flat": 2,
+  "limit_up": 15,
   "limit_down": 0,
-  "sentiment": 51.9,
-  "update_time": "2026-12-22 07:19:36"
+  "sentiment": 61.3,
+  "update_time": "2026-12-23 06:54:10"
 }

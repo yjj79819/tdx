@@ -3,10 +3,6 @@
   "name": "常山北明",
   "history": [
     {
-      "date": "2026-11-21",
-      "rank": 23
-    },
-    {
       "date": "2026-11-22",
       "rank": 28
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-22",
-      "rank": 4,
-      "price": 19.32,
-      "change_pct": 2.82
+      "rank": 1
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 3,
+      "price": 19.42,
+      "change_pct": 0.5694
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 5.9,
+  "avg_rank": 5.2,
   "best_rank": 1,
   "trend": "stable"
 }

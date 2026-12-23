@@ -3,10 +3,6 @@
   "name": "东山精密",
   "history": [
     {
-      "date": "2026-11-21",
-      "rank": 15
-    },
-    {
       "date": "2026-11-22",
       "rank": 13
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-21",
-      "rank": 27
+      "rank": 24
     },
     {
       "date": "2026-12-22",
-      "rank": 44,
-      "price": 71.64,
-      "change_pct": -8.4
+      "rank": 21
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 30,
+      "price": 67.29,
+      "change_pct": -6.072
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 23.6,
+  "avg_rank": 23.2,
   "best_rank": 4,
   "trend": "stable"
 }

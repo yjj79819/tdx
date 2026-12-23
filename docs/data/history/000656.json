@@ -3,10 +3,6 @@
   "name": "金科股份",
   "history": [
     {
-      "date": "2026-11-21",
-      "rank": 10
-    },
-    {
       "date": "2026-11-22",
       "rank": 130
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-21",
-      "rank": 33
+      "rank": 31
     },
     {
       "date": "2026-12-22",
-      "rank": 45,
-      "price": 0.41,
-      "change_pct": -10.87
+      "rank": 40
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 76,
+      "price": 0,
+      "change_pct": 0
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 235.2,
-  "best_rank": 10,
+  "avg_rank": 237.1,
+  "best_rank": 12,
   "trend": "stable"
 }

@@ -3,10 +3,6 @@
   "name": "模塑科技",
   "history": [
     {
-      "date": "2026-11-21",
-      "rank": 543
-    },
-    {
       "date": "2026-11-22",
       "rank": 223
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-21",
-      "rank": 53
+      "rank": 43
     },
     {
       "date": "2026-12-22",
-      "rank": 67,
-      "price": 19.71,
-      "change_pct": 7.47
+      "rank": 64
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 83,
+      "price": 19.68,
+      "change_pct": -0.2029
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 253.3,
-  "best_rank": 53,
+  "avg_rank": 238.5,
+  "best_rank": 43,
   "trend": "stable"
 }

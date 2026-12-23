@@ -3,10 +3,6 @@
   "name": "三星新材",
   "history": [
     {
-      "date": "2026-11-21",
-      "rank": 1895
-    },
-    {
       "date": "2026-12-16",
       "rank": 704
     },
@@ -28,18 +24,22 @@
     },
     {
       "date": "2026-12-21",
-      "rank": 134
+      "rank": 170
     },
     {
       "date": "2026-12-22",
-      "rank": 95,
-      "price": 9.4,
-      "change_pct": -4.57
+      "rank": 171
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 86,
+      "price": 10.34,
+      "change_pct": 10.0
     }
   ],
   "continuous_days": 8,
   "monthly_count": 8,
-  "avg_rank": 442.0,
-  "best_rank": 95,
+  "avg_rank": 229.9,
+  "best_rank": 86,
   "trend": "stable"
 }

@@ -3,14 +3,6 @@
   "name": "超声电子",
   "history": [
     {
-      "date": "2026-11-20",
-      "rank": 21
-    },
-    {
-      "date": "2026-11-21",
-      "rank": 14
-    },
-    {
       "date": "2026-11-22",
       "rank": 19
     },
@@ -124,18 +116,26 @@
     },
     {
       "date": "2026-12-20",
-      "rank": 99
+      "rank": 102
     },
     {
       "date": "2026-12-21",
-      "rank": 89,
-      "price": 20.56,
-      "change_pct": 2.29
+      "rank": 111
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 118
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 98,
+      "price": 18.53,
+      "change_pct": -1.9577
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 72.0,
+  "avg_rank": 78.4,
   "best_rank": 11,
   "trend": "stable"
 }
