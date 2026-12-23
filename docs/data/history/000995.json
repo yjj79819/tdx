@@ -124,7 +124,7 @@
     },
     {
       "date": "2026-12-22",
-      "rank": 56
+      "rank": 82
     },
     {
       "date": "2026-12-23",
@@ -135,7 +135,7 @@
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 182.0,
+  "avg_rank": 182.8,
   "best_rank": 28,
   "trend": "stable"
 }

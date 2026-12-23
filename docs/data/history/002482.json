@@ -3,10 +3,6 @@
   "name": "广田集团",
   "history": [
     {
-      "date": "2026-11-21",
-      "rank": 1782
-    },
-    {
       "date": "2026-11-22",
       "rank": 1155
     },
@@ -124,14 +120,22 @@
     },
     {
       "date": "2026-12-21",
-      "rank": 77,
-      "price": 0.97,
-      "change_pct": 10.2273
+      "rank": 130
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 107
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 99,
+      "price": 1.1,
+      "change_pct": 2.8037
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 1135.5,
-  "best_rank": 77,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 1052.4,
+  "best_rank": 99,
   "trend": "stable"
 }

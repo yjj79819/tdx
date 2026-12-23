@@ -1,104 +1,6 @@
 [
   {
     "review_date": "2026-08-26",
-    "target_date": "2026-08-25",
-    "results": [
-      {
-        "code": "600127",
-        "name": "金健米业",
-        "prev_rank": 4,
-        "prev_price": 9.31,
-        "today_rank": 5,
-        "today_price": 9.56,
-        "price_change": 2.69,
-        "still_in_top50": true,
-        "rank_change": -1
-      },
-      {
-        "code": "600664",
-        "name": "哈药股份",
-        "prev_rank": 8,
-        "prev_price": 8.21,
-        "today_rank": 13,
-        "today_price": 8.26,
-        "price_change": 0.61,
-        "still_in_top50": true,
-        "rank_change": -5
-      },
-      {
-        "code": "003040",
-        "name": "楚天龙",
-        "prev_rank": 7,
-        "prev_price": 15.48,
-        "today_rank": 16,
-        "today_price": 17.03,
-        "price_change": 10.01,
-        "still_in_top50": true,
-        "rank_change": -9
-      },
-      {
-        "code": "002437",
-        "name": "誉衡药业",
-        "prev_rank": 14,
-        "prev_price": 4.3,
-        "today_rank": 25,
-        "today_price": 4.11,
-        "price_change": -4.42,
-        "still_in_top50": true,
-        "rank_change": -11
-      },
-      {
-        "code": "601212",
-        "name": "白银有色",
-        "prev_rank": 2,
-        "prev_price": 6.58,
-        "today_rank": 20,
-        "today_price": 7.24,
-        "price_change": 10.03,
-        "still_in_top50": true,
-        "rank_change": -18
-      },
-      {
-        "code": "600722",
-        "name": "金牛化工",
-        "prev_rank": 6,
-        "prev_price": 14.02,
-        "today_rank": 12,
-        "today_price": 14.07,
-        "price_change": 0.36,
-        "still_in_top50": true,
-        "rank_change": -6
-      },
-      {
-        "code": "002015",
-        "name": "协鑫能科",
-        "prev_rank": 5,
-        "prev_price": 15.88,
-        "today_rank": 34,
-        "today_price": 17.16,
-        "price_change": 8.06,
-        "still_in_top50": true,
-        "rank_change": -29
-      },
-      {
-        "code": "600721",
-        "name": "百花医药",
-        "prev_rank": 11,
-        "prev_price": 14.96,
-        "today_rank": 6,
-        "today_price": 14.91,
-        "price_change": -0.33,
-        "still_in_top50": true,
-        "rank_change": 5
-      }
-    ],
-    "win_rate": 75.0,
-    "win_count": 6,
-    "total": 8,
-    "rank_improved": 1
-  },
-  {
-    "review_date": "2026-08-26",
     "target_date": "2026-08-26",
     "results": [
       {
@@ -8818,5 +8720,103 @@
     "win_count": 4,
     "total": 8,
     "rank_improved": 3
+  },
+  {
+    "review_date": "2026-12-23",
+    "target_date": "2026-12-23",
+    "results": [
+      {
+        "code": "002583",
+        "name": "海能达",
+        "prev_rank": 9,
+        "prev_price": 11.54,
+        "today_rank": 5,
+        "today_price": 11.48,
+        "price_change": -0.52,
+        "still_in_top50": true,
+        "rank_change": 4
+      },
+      {
+        "code": "002642",
+        "name": "荣联科技",
+        "prev_rank": 2,
+        "prev_price": 12.93,
+        "today_rank": 4,
+        "today_price": 12.63,
+        "price_change": -2.32,
+        "still_in_top50": true,
+        "rank_change": -2
+      },
+      {
+        "code": "600797",
+        "name": "浙大网新",
+        "prev_rank": 22,
+        "prev_price": 8.23,
+        "today_rank": 24,
+        "today_price": 8.26,
+        "price_change": 0.36,
+        "still_in_top50": true,
+        "rank_change": -2
+      },
+      {
+        "code": "002197",
+        "name": "证通电子",
+        "prev_rank": 11,
+        "prev_price": 9.7,
+        "today_rank": 13,
+        "today_price": 9.72,
+        "price_change": 0.21,
+        "still_in_top50": true,
+        "rank_change": -2
+      },
+      {
+        "code": "002017",
+        "name": "东信和平",
+        "prev_rank": 19,
+        "prev_price": 18.98,
+        "today_rank": 9,
+        "today_price": 18.98,
+        "price_change": 0.0,
+        "still_in_top50": true,
+        "rank_change": 10
+      },
+      {
+        "code": "000158",
+        "name": "常山北明",
+        "prev_rank": 3,
+        "prev_price": 19.42,
+        "today_rank": 3,
+        "today_price": 19.41,
+        "price_change": -0.05,
+        "still_in_top50": true,
+        "rank_change": 0
+      },
+      {
+        "code": "002969",
+        "name": "嘉美包装",
+        "prev_rank": 7,
+        "prev_price": 9.54,
+        "today_rank": 14,
+        "today_price": 9.54,
+        "price_change": 0.0,
+        "still_in_top50": true,
+        "rank_change": -7
+      },
+      {
+        "code": "002104",
+        "name": "恒宝股份",
+        "prev_rank": 18,
+        "prev_price": 11.1,
+        "today_rank": 32,
+        "today_price": 11.1,
+        "price_change": 0.0,
+        "still_in_top50": true,
+        "rank_change": -14
+      }
+    ],
+    "win_rate": 25.0,
+    "win_count": 2,
+    "total": 8,
+    "rank_improved": 2
   }
 ]
