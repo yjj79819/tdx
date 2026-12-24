@@ -3,14 +3,6 @@
   "name": "思特奇",
   "history": [
     {
-      "date": "2026-11-17",
-      "rank": 1033
-    },
-    {
-      "date": "2026-11-18",
-      "rank": 1533
-    },
-    {
       "date": "2026-11-26",
       "rank": 1773
     },
@@ -48,18 +40,42 @@
     },
     {
       "date": "2026-12-17",
-      "rank": 45
+      "rank": 55
     },
     {
       "date": "2026-12-18",
-      "rank": 89,
-      "price": 12.7,
-      "change_pct": -1.55
+      "rank": 84
+    },
+    {
+      "date": "2026-12-19",
+      "rank": 87
+    },
+    {
+      "date": "2026-12-20",
+      "rank": 97
+    },
+    {
+      "date": "2026-12-21",
+      "rank": 124
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 197
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 77
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 33,
+      "price": 11.98,
+      "change_pct": 11.8581
     }
   ],
-  "continuous_days": 13,
-  "monthly_count": 13,
-  "avg_rank": 1118.1,
-  "best_rank": 45,
+  "continuous_days": 17,
+  "monthly_count": 17,
+  "avg_rank": 740.5,
+  "best_rank": 33,
   "trend": "stable"
 }

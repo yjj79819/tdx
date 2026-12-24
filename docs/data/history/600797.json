@@ -3,10 +3,6 @@
   "name": "浙大网新",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 1555
-    },
-    {
       "date": "2026-11-23",
       "rank": 1508
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-22",
-      "rank": 21
+      "rank": 22
     },
     {
       "date": "2026-12-23",
-      "rank": 24,
-      "price": 8.26,
-      "change_pct": -2.9377
+      "rank": 31
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 40,
+      "price": 7.8,
+      "change_pct": -5.569
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 321.4,
+  "avg_rank": 274.3,
   "best_rank": 1,
   "trend": "stable"
 }

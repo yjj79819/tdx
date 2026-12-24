@@ -3,10 +3,6 @@
   "name": "电科网安",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 1903
-    },
-    {
       "date": "2026-11-23",
       "rank": 1885
     },
@@ -124,14 +120,18 @@
     },
     {
       "date": "2026-12-23",
-      "rank": 7,
-      "price": 26.92,
-      "change_pct": -2.0378
+      "rank": 10
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 12,
+      "price": 27.15,
+      "change_pct": 0.8544
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 416.5,
+  "avg_rank": 355.6,
   "best_rank": 2,
   "trend": "stable"
 }

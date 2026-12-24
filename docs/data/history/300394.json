@@ -3,10 +3,6 @@
   "name": "天孚通信",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 16
-    },
-    {
       "date": "2026-11-23",
       "rank": 16
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-22",
-      "rank": 34
+      "rank": 35
     },
     {
       "date": "2026-12-23",
-      "rank": 57,
-      "price": 133.52,
-      "change_pct": -2.5899
+      "rank": 30
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 74,
+      "price": 129.7,
+      "change_pct": -2.861
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 42.0,
+  "avg_rank": 43.0,
   "best_rank": 5,
   "trend": "stable"
 }

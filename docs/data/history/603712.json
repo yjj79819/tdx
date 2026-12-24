@@ -3,10 +3,6 @@
   "name": "七一二",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 1553
-    },
-    {
       "date": "2026-11-23",
       "rank": 1600
     },
@@ -64,18 +60,22 @@
     },
     {
       "date": "2026-12-22",
-      "rank": 57
+      "rank": 56
     },
     {
       "date": "2026-12-23",
-      "rank": 41,
-      "price": 14.18,
-      "change_pct": 2.6049
+      "rank": 90
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 80,
+      "price": 13.81,
+      "change_pct": -2.6093
     }
   ],
   "continuous_days": 17,
   "monthly_count": 17,
-  "avg_rank": 1046.0,
-  "best_rank": 41,
+  "avg_rank": 962.2,
+  "best_rank": 51,
   "trend": "stable"
 }

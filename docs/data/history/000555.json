@@ -3,10 +3,6 @@
   "name": "神州信息",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 1935
-    },
-    {
       "date": "2026-11-23",
       "rank": 1999
     },
@@ -124,14 +120,18 @@
     },
     {
       "date": "2026-12-23",
-      "rank": 40,
-      "price": 13.18,
-      "change_pct": 0.6875
+      "rank": 32
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 25,
+      "price": 13.68,
+      "change_pct": 3.7936
     }
   ],
   "continuous_days": 31,
   "monthly_count": 31,
-  "avg_rank": 345.0,
+  "avg_rank": 283.1,
   "best_rank": 10,
   "trend": "stable"
 }

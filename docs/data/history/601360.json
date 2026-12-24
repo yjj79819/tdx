@@ -3,10 +3,6 @@
   "name": "三六零",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 491
-    },
-    {
       "date": "2026-11-23",
       "rank": 530
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-22",
-      "rank": 39
+      "rank": 40
     },
     {
       "date": "2026-12-23",
-      "rank": 38,
-      "price": 8.58,
-      "change_pct": -6.7391
+      "rank": 26
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 30,
+      "price": 9.07,
+      "change_pct": 5.711
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 294.3,
+  "avg_rank": 279.5,
   "best_rank": 9,
   "trend": "stable"
 }

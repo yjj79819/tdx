@@ -3,10 +3,6 @@
   "name": "银河电子",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 1747
-    },
-    {
       "date": "2026-11-23",
       "rank": 1761
     },
@@ -92,18 +88,22 @@
     },
     {
       "date": "2026-12-22",
-      "rank": 118
+      "rank": 106
     },
     {
       "date": "2026-12-23",
-      "rank": 86,
-      "price": 4.91,
-      "change_pct": 10.0897
+      "rank": 83
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 53,
+      "price": 4.9,
+      "change_pct": -0.2037
     }
   ],
   "continuous_days": 24,
   "monthly_count": 24,
-  "avg_rank": 1498.0,
-  "best_rank": 86,
+  "avg_rank": 1426.8,
+  "best_rank": 53,
   "trend": "stable"
 }

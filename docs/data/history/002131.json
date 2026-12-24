@@ -3,10 +3,6 @@
   "name": "利欧股份",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 219
-    },
-    {
       "date": "2026-11-23",
       "rank": 37
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-23",
-      "rank": 15,
-      "price": 4.39,
-      "change_pct": 2.331
+      "rank": 24
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 28,
+      "price": 4.47,
+      "change_pct": 1.8223
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 78.7,
+  "avg_rank": 73.0,
   "best_rank": 7,
   "trend": "stable"
 }

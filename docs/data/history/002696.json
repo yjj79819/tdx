@@ -3,10 +3,6 @@
   "name": "百洋股份",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 133
-    },
-    {
       "date": "2026-11-23",
       "rank": 194
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-22",
-      "rank": 49
+      "rank": 48
     },
     {
       "date": "2026-12-23",
-      "rank": 45,
-      "price": 8.35,
-      "change_pct": 10.0132
+      "rank": 36
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 50,
+      "price": 8.62,
+      "change_pct": 3.2335
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 285.9,
-  "best_rank": 38,
+  "avg_rank": 283.0,
+  "best_rank": 36,
   "trend": "stable"
 }

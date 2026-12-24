@@ -3,10 +3,6 @@
   "name": "安记食品",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 1220
-    },
-    {
       "date": "2026-11-23",
       "rank": 1356
     },
@@ -128,14 +124,18 @@
     },
     {
       "date": "2026-12-23",
-      "rank": 27,
-      "price": 15.14,
-      "change_pct": 10.0291
+      "rank": 33
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 35,
+      "price": 14.86,
+      "change_pct": -1.8494
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 861.5,
-  "best_rank": 27,
+  "avg_rank": 824.7,
+  "best_rank": 33,
   "trend": "stable"
 }

@@ -3,14 +3,6 @@
   "name": "天融信",
   "history": [
     {
-      "date": "2026-11-21",
-      "rank": 614
-    },
-    {
-      "date": "2026-11-22",
-      "rank": 832
-    },
-    {
       "date": "2026-11-23",
       "rank": 983
     },
@@ -124,18 +116,26 @@
     },
     {
       "date": "2026-12-21",
-      "rank": 54
+      "rank": 70
     },
     {
       "date": "2026-12-22",
-      "rank": 57,
-      "price": 6.99,
-      "change_pct": -7.42
+      "rank": 124
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 50
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 18,
+      "price": 7.7,
+      "change_pct": 10.0
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 432.5,
-  "best_rank": 48,
+  "avg_rank": 392.0,
+  "best_rank": 18,
   "trend": "stable"
 }

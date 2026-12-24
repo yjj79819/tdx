@@ -3,10 +3,6 @@
   "name": "蓝色光标",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 46
-    },
-    {
       "date": "2026-11-23",
       "rank": 36
     },
@@ -124,18 +120,22 @@
     },
     {
       "date": "2026-12-22",
-      "rank": 35
+      "rank": 34
     },
     {
       "date": "2026-12-23",
-      "rank": 42,
-      "price": 12.45,
-      "change_pct": 1.5498
+      "rank": 49
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 73,
+      "price": 12.52,
+      "change_pct": 0.5622
     }
   ],
   "continuous_days": 32,
   "monthly_count": 32,
-  "avg_rank": 109.2,
+  "avg_rank": 110.2,
   "best_rank": 28,
   "trend": "stable"
 }

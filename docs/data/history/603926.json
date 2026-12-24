@@ -3,10 +3,6 @@
   "name": "铁流股份",
   "history": [
     {
-      "date": "2026-11-22",
-      "rank": 1701
-    },
-    {
       "date": "2026-11-23",
       "rank": 655
     },
@@ -120,14 +116,26 @@
     },
     {
       "date": "2026-12-21",
-      "rank": 87,
-      "price": 27.2,
-      "change_pct": 9.9879
+      "rank": 250
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 420
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 217
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 70,
+      "price": 31.12,
+      "change_pct": 10.0035
     }
   ],
-  "continuous_days": 30,
-  "monthly_count": 30,
-  "avg_rank": 803.4,
-  "best_rank": 87,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 727.2,
+  "best_rank": 70,
   "trend": "stable"
 }

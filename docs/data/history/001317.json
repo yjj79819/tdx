@@ -3,14 +3,6 @@
   "name": "三羊马",
   "history": [
     {
-      "date": "2026-11-21",
-      "rank": 672
-    },
-    {
-      "date": "2026-11-22",
-      "rank": 421
-    },
-    {
       "date": "2026-11-23",
       "rank": 564
     },
@@ -124,14 +116,26 @@
     },
     {
       "date": "2026-12-21",
-      "rank": 79,
-      "price": 46.34,
-      "change_pct": 3.0694
+      "rank": 146
+    },
+    {
+      "date": "2026-12-22",
+      "rank": 75
+    },
+    {
+      "date": "2026-12-23",
+      "rank": 63
+    },
+    {
+      "date": "2026-12-24",
+      "rank": 77,
+      "price": 45.36,
+      "change_pct": -4.7859
     }
   ],
-  "continuous_days": 31,
-  "monthly_count": 31,
-  "avg_rank": 690.3,
+  "continuous_days": 32,
+  "monthly_count": 32,
+  "avg_rank": 643.3,
   "best_rank": 39,
   "trend": "stable"
 }
