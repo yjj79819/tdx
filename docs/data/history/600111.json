@@ -3,15 +3,15 @@
   "name": "北方稀土",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 88,
-      "price": 34.73,
-      "change_pct": -1.0259
+      "date": "2026-12-25",
+      "rank": 13,
+      "price": 36.01,
+      "change_pct": 3.6856
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 88.0,
-  "best_rank": 88,
+  "avg_rank": 13.0,
+  "best_rank": 13,
   "trend": "stable"
 }

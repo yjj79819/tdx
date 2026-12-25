@@ -1,0 +1,17 @@
+{
+  "code": "002903",
+  "name": "宇环数控",
+  "history": [
+    {
+      "date": "2026-12-25",
+      "rank": 94,
+      "price": 21.4,
+      "change_pct": 0.1873
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 94.0,
+  "best_rank": 94,
+  "trend": "stable"
+}

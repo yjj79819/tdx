@@ -3,15 +3,15 @@
   "name": "铁流股份",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 93,
-      "price": 31.12,
-      "change_pct": 10.0035
+      "date": "2026-12-25",
+      "rank": 68,
+      "price": 30.64,
+      "change_pct": -1.5424
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 93.0,
-  "best_rank": 93,
+  "avg_rank": 68.0,
+  "best_rank": 68,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "五洲新春",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 17,
-      "price": 65.43,
-      "change_pct": 8.4355
+      "date": "2026-12-25",
+      "rank": 45,
+      "price": 62.13,
+      "change_pct": -5.0436
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 17.0,
-  "best_rank": 17,
+  "avg_rank": 45.0,
+  "best_rank": 45,
   "trend": "stable"
 }

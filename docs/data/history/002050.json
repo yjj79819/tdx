@@ -3,15 +3,15 @@
   "name": "三花智控",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 49,
-      "price": 36.04,
-      "change_pct": 5.0117
+      "date": "2026-12-25",
+      "rank": 89,
+      "price": 35.37,
+      "change_pct": -1.859
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 49.0,
-  "best_rank": 49,
+  "avg_rank": 89.0,
+  "best_rank": 89,
   "trend": "stable"
 }

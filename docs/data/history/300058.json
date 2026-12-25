@@ -3,15 +3,15 @@
   "name": "蓝色光标",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 90,
-      "price": 12.52,
-      "change_pct": 0.5622
+      "date": "2026-12-25",
+      "rank": 98,
+      "price": 11.7,
+      "change_pct": -6.5495
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 90.0,
-  "best_rank": 90,
+  "avg_rank": 98.0,
+  "best_rank": 98,
   "trend": "stable"
 }

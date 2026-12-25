@@ -3,15 +3,15 @@
   "name": "国光电器",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 46,
-      "price": 11.56,
-      "change_pct": -3.6667
+      "date": "2026-12-25",
+      "rank": 54,
+      "price": 11.66,
+      "change_pct": 0.8651
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 46.0,
-  "best_rank": 46,
+  "avg_rank": 54.0,
+  "best_rank": 54,
   "trend": "stable"
 }

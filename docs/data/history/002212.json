@@ -3,15 +3,15 @@
   "name": "天融信",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 52,
-      "price": 7.7,
+      "date": "2026-12-25",
+      "rank": 18,
+      "price": 8.47,
       "change_pct": 10.0
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 52.0,
-  "best_rank": 52,
+  "avg_rank": 18.0,
+  "best_rank": 18,
   "trend": "stable"
 }

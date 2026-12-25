@@ -3,15 +3,15 @@
   "name": "七一二",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 92,
-      "price": 13.81,
-      "change_pct": -2.6093
+      "date": "2026-12-25",
+      "rank": 64,
+      "price": 14.0,
+      "change_pct": 1.3758
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 92.0,
-  "best_rank": 92,
+  "avg_rank": 64.0,
+  "best_rank": 64,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "奥飞娱乐",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 70,
-      "price": 8.53,
-      "change_pct": 10.0645
+      "date": "2026-12-25",
+      "rank": 34,
+      "price": 8.2,
+      "change_pct": -3.8687
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 70.0,
-  "best_rank": 70,
+  "avg_rank": 34.0,
+  "best_rank": 34,
   "trend": "stable"
 }

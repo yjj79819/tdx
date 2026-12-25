@@ -3,15 +3,15 @@
   "name": "北特科技",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 71,
-      "price": 79.21,
-      "change_pct": 9.9986
+      "date": "2026-12-25",
+      "rank": 87,
+      "price": 79.3,
+      "change_pct": 0.1136
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 71.0,
-  "best_rank": 71,
+  "avg_rank": 87.0,
+  "best_rank": 87,
   "trend": "stable"
 }

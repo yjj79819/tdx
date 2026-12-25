@@ -3,15 +3,15 @@
   "name": "吉大正元",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 62,
-      "price": 23.69,
-      "change_pct": 5.102
+      "date": "2026-12-25",
+      "rank": 100,
+      "price": 25.11,
+      "change_pct": 5.9941
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 62.0,
-  "best_rank": 62,
+  "avg_rank": 100.0,
+  "best_rank": 100,
   "trend": "stable"
 }

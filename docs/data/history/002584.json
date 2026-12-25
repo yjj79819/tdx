@@ -3,15 +3,15 @@
   "name": "西陇科学",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 98,
-      "price": 8.65,
-      "change_pct": 3.4689
+      "date": "2026-12-25",
+      "rank": 82,
+      "price": 8.5,
+      "change_pct": -1.7341
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 98.0,
-  "best_rank": 98,
+  "avg_rank": 82.0,
+  "best_rank": 82,
   "trend": "stable"
 }

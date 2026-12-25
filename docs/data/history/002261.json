@@ -3,15 +3,15 @@
   "name": "拓维信息",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 55,
-      "price": 23.71,
-      "change_pct": -2.7082
+      "date": "2026-12-25",
+      "rank": 78,
+      "price": 23.1,
+      "change_pct": -2.5728
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 55.0,
-  "best_rank": 55,
+  "avg_rank": 78.0,
+  "best_rank": 78,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "赛微电子",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 91,
-      "price": 26.38,
-      "change_pct": 9.5515
+      "date": "2026-12-25",
+      "rank": 59,
+      "price": 27.88,
+      "change_pct": 5.6861
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 91.0,
-  "best_rank": 91,
+  "avg_rank": 59.0,
+  "best_rank": 59,
   "trend": "stable"
 }

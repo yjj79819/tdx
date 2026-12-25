@@ -3,15 +3,15 @@
   "name": "峨眉山A",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 8,
-      "price": 18.46,
-      "change_pct": 1.3729
+      "date": "2026-12-25",
+      "rank": 3,
+      "price": 19.83,
+      "change_pct": 7.4215
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 8.0,
-  "best_rank": 8,
+  "avg_rank": 3.0,
+  "best_rank": 3,
   "trend": "stable"
 }

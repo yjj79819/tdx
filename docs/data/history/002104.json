@@ -3,15 +3,15 @@
   "name": "恒宝股份",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 19,
-      "price": 12.21,
-      "change_pct": 10.0
+      "date": "2026-12-25",
+      "rank": 4,
+      "price": 13.43,
+      "change_pct": 9.9918
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 19.0,
-  "best_rank": 19,
+  "avg_rank": 4.0,
+  "best_rank": 4,
   "trend": "stable"
 }

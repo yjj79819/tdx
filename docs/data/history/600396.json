@@ -3,15 +3,15 @@
   "name": "华电辽能",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 100,
-      "price": 8.63,
-      "change_pct": 1.5294
+      "date": "2026-12-25",
+      "rank": 90,
+      "price": 7.79,
+      "change_pct": -9.7335
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 100.0,
-  "best_rank": 100,
+  "avg_rank": 90.0,
+  "best_rank": 90,
   "trend": "stable"
 }

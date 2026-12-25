@@ -3,15 +3,15 @@
   "name": "百花医药",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 53,
-      "price": 9.01,
-      "change_pct": 10.0122
+      "date": "2026-12-25",
+      "rank": 48,
+      "price": 8.9,
+      "change_pct": -1.2209
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 53.0,
-  "best_rank": 53,
+  "avg_rank": 48.0,
+  "best_rank": 48,
   "trend": "stable"
 }

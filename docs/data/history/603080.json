@@ -3,15 +3,15 @@
   "name": "新疆火炬",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 37,
-      "price": 38.6,
-      "change_pct": 2.4144
+      "date": "2026-12-25",
+      "rank": 70,
+      "price": 37.11,
+      "change_pct": -3.8601
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 37.0,
-  "best_rank": 37,
+  "avg_rank": 70.0,
+  "best_rank": 70,
   "trend": "stable"
 }

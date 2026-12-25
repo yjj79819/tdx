@@ -3,15 +3,15 @@
   "name": "三六零",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 35,
-      "price": 9.07,
-      "change_pct": 5.711
+      "date": "2026-12-25",
+      "rank": 40,
+      "price": 9.08,
+      "change_pct": 0.1103
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 35.0,
-  "best_rank": 35,
+  "avg_rank": 40.0,
+  "best_rank": 40,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "飞亚达",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 99,
-      "price": 31.0,
-      "change_pct": 10.0071
+      "date": "2026-12-25",
+      "rank": 86,
+      "price": 32.89,
+      "change_pct": 6.0968
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 99.0,
-  "best_rank": 99,
+  "avg_rank": 86.0,
+  "best_rank": 86,
   "trend": "stable"
 }
