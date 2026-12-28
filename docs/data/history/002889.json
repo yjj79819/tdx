@@ -3,15 +3,15 @@
   "name": "东方嘉盛",
   "history": [
     {
-      "date": "2026-12-25",
-      "rank": 17,
-      "price": 18.33,
-      "change_pct": 10.02
+      "date": "2026-12-28",
+      "rank": 46,
+      "price": 16.5,
+      "change_pct": -9.9836
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 17.0,
-  "best_rank": 17,
+  "avg_rank": 46.0,
+  "best_rank": 46,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "中际旭创",
   "history": [
     {
-      "date": "2026-12-25",
-      "rank": 28,
-      "price": 361.74,
-      "change_pct": -4.2
+      "date": "2026-12-28",
+      "rank": 32,
+      "price": 369.02,
+      "change_pct": 2.0125
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 28.0,
-  "best_rank": 28,
+  "avg_rank": 32.0,
+  "best_rank": 32,
   "trend": "stable"
 }

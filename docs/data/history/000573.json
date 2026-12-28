@@ -3,15 +3,15 @@
   "name": "粤宏远A",
   "history": [
     {
-      "date": "2026-12-25",
-      "rank": 21,
-      "price": 7.2,
-      "change_pct": -2.17
+      "date": "2026-12-28",
+      "rank": 50,
+      "price": 7.28,
+      "change_pct": 1.1111
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 21.0,
-  "best_rank": 21,
+  "avg_rank": 50.0,
+  "best_rank": 50,
   "trend": "stable"
 }

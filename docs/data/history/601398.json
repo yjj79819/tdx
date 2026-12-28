@@ -3,15 +3,15 @@
   "name": "工商银行",
   "history": [
     {
-      "date": "2026-12-25",
-      "rank": 66,
-      "price": 8.96,
-      "change_pct": 1.47
+      "date": "2026-12-28",
+      "rank": 83,
+      "price": 8.9,
+      "change_pct": -0.6696
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 66.0,
-  "best_rank": 66,
+  "avg_rank": 83.0,
+  "best_rank": 83,
   "trend": "stable"
 }

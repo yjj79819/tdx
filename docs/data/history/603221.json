@@ -3,15 +3,15 @@
   "name": "爱丽家居",
   "history": [
     {
-      "date": "2026-12-25",
-      "rank": 32,
-      "price": 18.77,
-      "change_pct": 10.02
+      "date": "2026-12-28",
+      "rank": 43,
+      "price": 16.89,
+      "change_pct": -10.016
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 32.0,
-  "best_rank": 32,
+  "avg_rank": 43.0,
+  "best_rank": 43,
   "trend": "stable"
 }

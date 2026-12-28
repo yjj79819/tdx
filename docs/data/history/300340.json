@@ -1,0 +1,17 @@
+{
+  "code": "300340",
+  "name": "科恒股份",
+  "history": [
+    {
+      "date": "2026-12-28",
+      "rank": 73,
+      "price": 8.84,
+      "change_pct": 7.6736
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 73.0,
+  "best_rank": 73,
+  "trend": "stable"
+}

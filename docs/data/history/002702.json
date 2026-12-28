@@ -3,15 +3,15 @@
   "name": "海欣食品",
   "history": [
     {
-      "date": "2026-12-25",
-      "rank": 72,
-      "price": 5.17,
-      "change_pct": 10.0
+      "date": "2026-12-28",
+      "rank": 80,
+      "price": 5.02,
+      "change_pct": -2.9014
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 72.0,
-  "best_rank": 72,
+  "avg_rank": 80.0,
+  "best_rank": 80,
   "trend": "stable"
 }
