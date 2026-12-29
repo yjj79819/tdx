@@ -1,0 +1,17 @@
+{
+  "code": "688561",
+  "name": "奇安信",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "rank": 46,
+      "price": 37.62,
+      "change_pct": 20.0
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 46.0,
+  "best_rank": 46,
+  "trend": "stable"
+}

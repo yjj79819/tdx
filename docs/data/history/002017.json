@@ -3,15 +3,15 @@
   "name": "东信和平",
   "history": [
     {
-      "date": "2026-12-28",
-      "rank": 17,
-      "price": 20.41,
-      "change_pct": -2.81
+      "date": "2026-12-29",
+      "rank": 27,
+      "price": 21.17,
+      "change_pct": 3.7237
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 17.0,
-  "best_rank": 17,
+  "avg_rank": 27.0,
+  "best_rank": 27,
   "trend": "stable"
 }

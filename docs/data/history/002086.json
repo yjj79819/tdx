@@ -3,15 +3,15 @@
   "name": "东方海洋",
   "history": [
     {
-      "date": "2026-12-28",
-      "rank": 1,
-      "price": 6.35,
-      "change_pct": -10.06
+      "date": "2026-12-29",
+      "rank": 2,
+      "price": 6.79,
+      "change_pct": 6.9291
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 1.0,
-  "best_rank": 1,
+  "avg_rank": 2.0,
+  "best_rank": 2,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "海洋王",
   "history": [
     {
-      "date": "2026-12-28",
-      "rank": 16,
-      "price": 11.47,
-      "change_pct": -8.46
+      "date": "2026-12-29",
+      "rank": 28,
+      "price": 11.9,
+      "change_pct": 3.7489
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 16.0,
-  "best_rank": 16,
+  "avg_rank": 28.0,
+  "best_rank": 28,
   "trend": "stable"
 }

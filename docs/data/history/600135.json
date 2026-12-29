@@ -1,0 +1,17 @@
+{
+  "code": "600135",
+  "name": "乐凯胶片",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "rank": 70,
+      "price": 7.6,
+      "change_pct": 6.4426
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 70.0,
+  "best_rank": 70,
+  "trend": "stable"
+}

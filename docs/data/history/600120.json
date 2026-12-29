@@ -3,15 +3,15 @@
   "name": "浙江东方",
   "history": [
     {
-      "date": "2026-12-28",
-      "rank": 10,
-      "price": 5.25,
-      "change_pct": 10.06
+      "date": "2026-12-29",
+      "rank": 25,
+      "price": 5.27,
+      "change_pct": 0.381
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 10.0,
-  "best_rank": 10,
+  "avg_rank": 25.0,
+  "best_rank": 25,
   "trend": "stable"
 }

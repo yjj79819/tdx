@@ -3,15 +3,15 @@
   "name": "蔚蓝锂芯",
   "history": [
     {
-      "date": "2026-12-28",
-      "rank": 37,
-      "price": 11.29,
-      "change_pct": 3.58
+      "date": "2026-12-29",
+      "rank": 43,
+      "price": 10.52,
+      "change_pct": -6.8202
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 37.0,
-  "best_rank": 37,
+  "avg_rank": 43.0,
+  "best_rank": 43,
   "trend": "stable"
 }

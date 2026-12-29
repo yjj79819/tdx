@@ -3,71 +3,15 @@
   "name": "普联软件",
   "history": [
     {
-      "date": "2026-07-21",
-      "rank": 1913
-    },
-    {
-      "date": "2026-07-22",
-      "rank": 1237
-    },
-    {
-      "date": "2026-07-23",
-      "rank": 728
-    },
-    {
-      "date": "2026-07-24",
-      "rank": 311
-    },
-    {
-      "date": "2026-07-25",
-      "rank": 277
-    },
-    {
-      "date": "2026-07-26",
-      "rank": 1724
-    },
-    {
-      "date": "2026-07-29",
-      "rank": 150
-    },
-    {
-      "date": "2026-07-30",
-      "rank": 84
-    },
-    {
-      "date": "2026-07-31",
-      "rank": 24
-    },
-    {
-      "date": "2026-08-01",
-      "rank": 21
-    },
-    {
-      "date": "2026-08-02",
-      "rank": 63
-    },
-    {
-      "date": "2026-08-03",
-      "rank": 87
-    },
-    {
-      "date": "2026-08-04",
-      "rank": 91
-    },
-    {
-      "date": "2026-08-05",
-      "rank": 95
-    },
-    {
-      "date": "2026-08-06",
-      "rank": 91,
-      "price": 20.31,
-      "change_pct": 5.78
+      "date": "2026-12-29",
+      "rank": 63,
+      "price": 11.58,
+      "change_pct": 20.0
     }
   ],
-  "continuous_days": 15,
-  "monthly_count": 15,
-  "avg_rank": 459.7,
-  "best_rank": 21,
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 63.0,
+  "best_rank": 63,
   "trend": "stable"
 }

@@ -1,0 +1,17 @@
+{
+  "code": "002255",
+  "name": "海陆重工",
+  "history": [
+    {
+      "date": "2026-12-29",
+      "rank": 59,
+      "price": 7.63,
+      "change_pct": 5.0964
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 59.0,
+  "best_rank": 59,
+  "trend": "stable"
+}

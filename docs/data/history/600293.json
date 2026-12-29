@@ -3,15 +3,15 @@
   "name": "三峡新材",
   "history": [
     {
-      "date": "2026-12-28",
-      "rank": 22,
-      "price": 3.38,
-      "change_pct": 1.5
+      "date": "2026-12-29",
+      "rank": 82,
+      "price": 3.43,
+      "change_pct": 1.4793
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 22.0,
-  "best_rank": 22,
+  "avg_rank": 82.0,
+  "best_rank": 82,
   "trend": "stable"
 }

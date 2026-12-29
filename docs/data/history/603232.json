@@ -3,15 +3,15 @@
   "name": "格尔软件",
   "history": [
     {
-      "date": "2026-12-28",
-      "rank": 15,
-      "price": 25.5,
-      "change_pct": 3.57
+      "date": "2026-12-29",
+      "rank": 10,
+      "price": 26.54,
+      "change_pct": 4.0784
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 15.0,
-  "best_rank": 15,
+  "avg_rank": 10.0,
+  "best_rank": 10,
   "trend": "stable"
 }

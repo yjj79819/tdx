@@ -3,15 +3,15 @@
   "name": "飞天诚信",
   "history": [
     {
-      "date": "2026-12-28",
-      "rank": 99,
-      "price": 14.01,
-      "change_pct": -0.36
+      "date": "2026-12-29",
+      "rank": 51,
+      "price": 16.08,
+      "change_pct": 14.7752
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 99.0,
-  "best_rank": 99,
+  "avg_rank": 51.0,
+  "best_rank": 51,
   "trend": "stable"
 }

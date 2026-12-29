@@ -3,15 +3,15 @@
   "name": "中公教育",
   "history": [
     {
-      "date": "2026-12-28",
-      "rank": 97,
-      "price": 0.92,
-      "change_pct": -9.8
+      "date": "2026-12-29",
+      "rank": 67,
+      "price": 0.83,
+      "change_pct": -9.7826
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 97.0,
-  "best_rank": 97,
+  "avg_rank": 67.0,
+  "best_rank": 67,
   "trend": "stable"
 }

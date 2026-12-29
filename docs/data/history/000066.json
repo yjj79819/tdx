@@ -3,15 +3,15 @@
   "name": "中国长城",
   "history": [
     {
-      "date": "2026-12-28",
-      "rank": 47,
-      "price": 12.11,
-      "change_pct": -4.72
+      "date": "2026-12-29",
+      "rank": 24,
+      "price": 13.32,
+      "change_pct": 9.9917
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 47.0,
-  "best_rank": 47,
+  "avg_rank": 24.0,
+  "best_rank": 24,
   "trend": "stable"
 }
