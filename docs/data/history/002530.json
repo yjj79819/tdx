@@ -1,0 +1,17 @@
+{
+  "code": "002530",
+  "name": "金财互联",
+  "history": [
+    {
+      "date": "2026-12-30",
+      "rank": 91,
+      "price": 8.0,
+      "change_pct": -0.7444
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 91.0,
+  "best_rank": 91,
+  "trend": "stable"
+}

@@ -3,15 +3,15 @@
   "name": "广东鸿图",
   "history": [
     {
-      "date": "2026-12-29",
-      "rank": 30,
-      "price": 9.9,
-      "change_pct": -4.35
+      "date": "2026-12-30",
+      "rank": 49,
+      "price": 8.91,
+      "change_pct": -10.0
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 30.0,
-  "best_rank": 30,
+  "avg_rank": 49.0,
+  "best_rank": 49,
   "trend": "stable"
 }

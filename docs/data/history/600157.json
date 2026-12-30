@@ -1,0 +1,17 @@
+{
+  "code": "600157",
+  "name": "永泰能源",
+  "history": [
+    {
+      "date": "2026-12-30",
+      "rank": 85,
+      "price": 0.86,
+      "change_pct": -9.4737
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 85.0,
+  "best_rank": 85,
+  "trend": "stable"
+}

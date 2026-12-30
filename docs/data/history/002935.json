@@ -1,0 +1,17 @@
+{
+  "code": "002935",
+  "name": "天奥电子",
+  "history": [
+    {
+      "date": "2026-12-30",
+      "rank": 71,
+      "price": 16.25,
+      "change_pct": 4.2335
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 71.0,
+  "best_rank": 71,
+  "trend": "stable"
+}

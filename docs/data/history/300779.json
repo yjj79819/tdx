@@ -1,0 +1,17 @@
+{
+  "code": "300779",
+  "name": "惠城环保",
+  "history": [
+    {
+      "date": "2026-12-30",
+      "rank": 61,
+      "price": 32.39,
+      "change_pct": 20.0074
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 61.0,
+  "best_rank": 61,
+  "trend": "stable"
+}

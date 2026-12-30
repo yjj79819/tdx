@@ -3,15 +3,15 @@
   "name": "启明星辰",
   "history": [
     {
-      "date": "2026-12-29",
-      "rank": 3,
-      "price": 19.36,
-      "change_pct": 10.0
+      "date": "2026-12-30",
+      "rank": 2,
+      "price": 21.3,
+      "change_pct": 10.0207
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 3.0,
-  "best_rank": 3,
+  "avg_rank": 2.0,
+  "best_rank": 2,
   "trend": "stable"
 }

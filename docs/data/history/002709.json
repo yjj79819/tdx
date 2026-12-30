@@ -3,15 +3,15 @@
   "name": "天赐材料",
   "history": [
     {
-      "date": "2026-12-29",
-      "rank": 77,
-      "price": 23.91,
-      "change_pct": -3.2
+      "date": "2026-12-30",
+      "rank": 48,
+      "price": 25.62,
+      "change_pct": 7.1518
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 77.0,
-  "best_rank": 77,
+  "avg_rank": 48.0,
+  "best_rank": 48,
   "trend": "stable"
 }

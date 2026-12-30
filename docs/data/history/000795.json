@@ -3,15 +3,15 @@
   "name": "英洛华",
   "history": [
     {
-      "date": "2026-12-29",
-      "rank": 33,
-      "price": 11.69,
-      "change_pct": 9.97
+      "date": "2026-12-30",
+      "rank": 10,
+      "price": 11.55,
+      "change_pct": -1.1976
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 33.0,
-  "best_rank": 33,
+  "avg_rank": 10.0,
+  "best_rank": 10,
   "trend": "stable"
 }

@@ -1,0 +1,17 @@
+{
+  "code": "600444",
+  "name": "国机通用",
+  "history": [
+    {
+      "date": "2026-12-30",
+      "rank": 58,
+      "price": 15.9,
+      "change_pct": 4.3307
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 58.0,
+  "best_rank": 58,
+  "trend": "stable"
+}

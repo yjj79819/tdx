@@ -3,15 +3,15 @@
   "name": "平潭发展",
   "history": [
     {
-      "date": "2026-12-29",
-      "rank": 58,
-      "price": 5.93,
-      "change_pct": 4.04
+      "date": "2026-12-30",
+      "rank": 74,
+      "price": 5.56,
+      "change_pct": -6.2395
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 58.0,
-  "best_rank": 58,
+  "avg_rank": 74.0,
+  "best_rank": 74,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "绿地控股",
   "history": [
     {
-      "date": "2026-12-29",
-      "rank": 96,
-      "price": 0.67,
-      "change_pct": -9.46
+      "date": "2026-12-30",
+      "rank": 86,
+      "price": 0.6,
+      "change_pct": -10.4478
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 96.0,
-  "best_rank": 96,
+  "avg_rank": 86.0,
+  "best_rank": 86,
   "trend": "stable"
 }

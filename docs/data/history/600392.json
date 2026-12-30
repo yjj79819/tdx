@@ -3,15 +3,15 @@
   "name": "盛和资源",
   "history": [
     {
-      "date": "2026-12-29",
-      "rank": 71,
-      "price": 16.48,
-      "change_pct": 0.86
+      "date": "2026-12-30",
+      "rank": 40,
+      "price": 17.41,
+      "change_pct": 5.6432
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 71.0,
-  "best_rank": 71,
+  "avg_rank": 40.0,
+  "best_rank": 40,
   "trend": "stable"
 }
