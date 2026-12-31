@@ -3,15 +3,15 @@
   "name": "顺灏股份",
   "history": [
     {
-      "date": "2026-12-25",
-      "rank": 91,
-      "price": 8.18,
-      "change_pct": -10.01
+      "date": "2026-12-31",
+      "rank": 84,
+      "price": 7.8,
+      "change_pct": 2.6316
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 91.0,
-  "best_rank": 91,
+  "avg_rank": 84.0,
+  "best_rank": 84,
   "trend": "stable"
 }

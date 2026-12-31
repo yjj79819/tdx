@@ -1,103 +1,5 @@
 [
   {
-    "review_date": "2026-09-03",
-    "target_date": "2026-09-03",
-    "results": [
-      {
-        "code": "002639",
-        "name": "雪人集团",
-        "prev_rank": 14,
-        "prev_price": 14.0,
-        "today_rank": 7,
-        "today_price": 14.07,
-        "price_change": 0.5,
-        "still_in_top50": true,
-        "rank_change": 7
-      },
-      {
-        "code": "600172",
-        "name": "黄河旋风",
-        "prev_rank": 10,
-        "prev_price": 15.92,
-        "today_rank": 10,
-        "today_price": 15.92,
-        "price_change": 0.0,
-        "still_in_top50": true,
-        "rank_change": 0
-      },
-      {
-        "code": "600127",
-        "name": "金健米业",
-        "prev_rank": 2,
-        "prev_price": 12.14,
-        "today_rank": 2,
-        "today_price": 12.67,
-        "price_change": 4.37,
-        "still_in_top50": true,
-        "rank_change": 0
-      },
-      {
-        "code": "600967",
-        "name": "内蒙一机",
-        "prev_rank": 4,
-        "prev_price": 13.71,
-        "today_rank": 12,
-        "today_price": 13.56,
-        "price_change": -1.09,
-        "still_in_top50": true,
-        "rank_change": -8
-      },
-      {
-        "code": "601086",
-        "name": "国芳集团",
-        "prev_rank": 3,
-        "prev_price": 12.21,
-        "today_rank": 6,
-        "today_price": 12.21,
-        "price_change": 0.0,
-        "still_in_top50": true,
-        "rank_change": -3
-      },
-      {
-        "code": "000892",
-        "name": "欢瑞世纪",
-        "prev_rank": 8,
-        "prev_price": 5.11,
-        "today_rank": 17,
-        "today_price": 5.08,
-        "price_change": -0.59,
-        "still_in_top50": true,
-        "rank_change": -9
-      },
-      {
-        "code": "002131",
-        "name": "利欧股份",
-        "prev_rank": 59,
-        "prev_price": 4.64,
-        "today_rank": 52,
-        "today_price": 4.68,
-        "price_change": 0.86,
-        "still_in_top50": true,
-        "rank_change": 7
-      },
-      {
-        "code": "601212",
-        "name": "白银有色",
-        "prev_rank": 30,
-        "prev_price": 7.29,
-        "today_rank": 26,
-        "today_price": 7.33,
-        "price_change": 0.55,
-        "still_in_top50": true,
-        "rank_change": 4
-      }
-    ],
-    "win_rate": 50.0,
-    "win_count": 4,
-    "total": 8,
-    "rank_improved": 3
-  },
-  {
     "review_date": "2026-09-04",
     "target_date": "2026-09-03",
     "results": [
@@ -8818,5 +8720,103 @@
     "win_count": 4,
     "total": 8,
     "rank_improved": 2
+  },
+  {
+    "review_date": "2026-12-31",
+    "target_date": "2026-12-30",
+    "results": [
+      {
+        "code": "002212",
+        "name": "天融信",
+        "prev_rank": 1,
+        "prev_price": 10.43,
+        "today_rank": 1,
+        "today_price": 11.47,
+        "price_change": 9.97,
+        "still_in_top50": true,
+        "rank_change": 0
+      },
+      {
+        "code": "000721",
+        "name": "西安饮食",
+        "prev_rank": 4,
+        "prev_price": 8.68,
+        "today_rank": "-",
+        "today_price": 8.68,
+        "price_change": 0.0,
+        "still_in_top50": false,
+        "rank_change": 0
+      },
+      {
+        "code": "002235",
+        "name": "安妮股份",
+        "prev_rank": 19,
+        "prev_price": 8.33,
+        "today_rank": 38,
+        "today_price": 8.02,
+        "price_change": -3.72,
+        "still_in_top50": true,
+        "rank_change": -19
+      },
+      {
+        "code": "600654",
+        "name": "中安科",
+        "prev_rank": 42,
+        "prev_price": 3.23,
+        "today_rank": 54,
+        "today_price": 3.33,
+        "price_change": 3.1,
+        "still_in_top50": true,
+        "rank_change": -12
+      },
+      {
+        "code": "002467",
+        "name": "二六三",
+        "prev_rank": 8,
+        "prev_price": 6.19,
+        "today_rank": 12,
+        "today_price": 6.11,
+        "price_change": -1.29,
+        "still_in_top50": true,
+        "rank_change": -4
+      },
+      {
+        "code": "000564",
+        "name": "供销大集",
+        "prev_rank": 90,
+        "prev_price": 1.02,
+        "today_rank": "-",
+        "today_price": 1.02,
+        "price_change": 0.0,
+        "still_in_top50": false,
+        "rank_change": 0
+      },
+      {
+        "code": "600850",
+        "name": "电科数字",
+        "prev_rank": 31,
+        "prev_price": 16.95,
+        "today_rank": 28,
+        "today_price": 18.65,
+        "price_change": 10.03,
+        "still_in_top50": true,
+        "rank_change": 3
+      },
+      {
+        "code": "002735",
+        "name": "王子新材",
+        "prev_rank": 62,
+        "prev_price": 10.86,
+        "today_rank": "-",
+        "today_price": 10.86,
+        "price_change": 0.0,
+        "still_in_top50": false,
+        "rank_change": 0
+      }
+    ],
+    "win_rate": 37.5,
+    "win_count": 3,
+    "total": 8,
+    "rank_improved": 1
   }
 ]

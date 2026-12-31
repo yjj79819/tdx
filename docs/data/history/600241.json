@@ -3,15 +3,15 @@
   "name": "时代万恒",
   "history": [
     {
-      "date": "2026-12-30",
-      "rank": 54,
-      "price": 7.63,
-      "change_pct": 9.94
+      "date": "2026-12-31",
+      "rank": 27,
+      "price": 8.15,
+      "change_pct": 6.8152
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 54.0,
-  "best_rank": 54,
+  "avg_rank": 27.0,
+  "best_rank": 27,
   "trend": "stable"
 }

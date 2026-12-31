@@ -3,15 +3,15 @@
   "name": "三未信安",
   "history": [
     {
-      "date": "2026-12-30",
-      "rank": 33,
-      "price": 63.49,
-      "change_pct": 7.98
+      "date": "2026-12-31",
+      "rank": 74,
+      "price": 73.68,
+      "change_pct": 16.0498
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 33.0,
-  "best_rank": 33,
+  "avg_rank": 74.0,
+  "best_rank": 74,
   "trend": "stable"
 }

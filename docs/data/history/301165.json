@@ -3,15 +3,15 @@
   "name": "锐捷网络",
   "history": [
     {
-      "date": "2026-12-30",
-      "rank": 97,
-      "price": 82.4,
-      "change_pct": 9.68
+      "date": "2026-12-31",
+      "rank": 59,
+      "price": 94.68,
+      "change_pct": 14.9029
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 97.0,
-  "best_rank": 97,
+  "avg_rank": 59.0,
+  "best_rank": 59,
   "trend": "stable"
 }

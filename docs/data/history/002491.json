@@ -3,15 +3,15 @@
   "name": "通鼎互联",
   "history": [
     {
-      "date": "2026-12-30",
-      "rank": 22,
-      "price": 13.26,
-      "change_pct": -2.07
+      "date": "2026-12-31",
+      "rank": 46,
+      "price": 13.51,
+      "change_pct": 1.8854
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 22.0,
-  "best_rank": 22,
+  "avg_rank": 46.0,
+  "best_rank": 46,
   "trend": "stable"
 }

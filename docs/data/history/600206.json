@@ -3,15 +3,15 @@
   "name": "有研新材",
   "history": [
     {
-      "date": "2026-12-25",
-      "rank": 60,
-      "price": 36.7,
-      "change_pct": -0.73
+      "date": "2026-12-31",
+      "rank": 76,
+      "price": 38.0,
+      "change_pct": 0.0
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 60.0,
-  "best_rank": 60,
+  "avg_rank": 76.0,
+  "best_rank": 76,
   "trend": "stable"
 }

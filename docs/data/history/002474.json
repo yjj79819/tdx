@@ -3,15 +3,15 @@
   "name": "榕基软件",
   "history": [
     {
-      "date": "2026-12-30",
-      "rank": 11,
-      "price": 7.6,
-      "change_pct": 9.99
+      "date": "2026-12-31",
+      "rank": 16,
+      "price": 7.84,
+      "change_pct": 3.1579
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 11.0,
-  "best_rank": 11,
+  "avg_rank": 16.0,
+  "best_rank": 16,
   "trend": "stable"
 }

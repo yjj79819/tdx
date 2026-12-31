@@ -1,0 +1,17 @@
+{
+  "code": "300768",
+  "name": "迪普科技",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "rank": 82,
+      "price": 25.13,
+      "change_pct": 20.0096
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 82.0,
+  "best_rank": 82,
+  "trend": "stable"
+}

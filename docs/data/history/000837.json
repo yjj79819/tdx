@@ -3,15 +3,15 @@
   "name": "秦川机床",
   "history": [
     {
-      "date": "2026-12-30",
-      "rank": 17,
-      "price": 15.26,
-      "change_pct": -5.1
+      "date": "2026-12-31",
+      "rank": 30,
+      "price": 15.29,
+      "change_pct": 0.1966
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 17.0,
-  "best_rank": 17,
+  "avg_rank": 30.0,
+  "best_rank": 30,
   "trend": "stable"
 }

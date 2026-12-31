@@ -3,15 +3,15 @@
   "name": "龙蟠科技",
   "history": [
     {
-      "date": "2026-12-30",
-      "rank": 38,
-      "price": 17.05,
-      "change_pct": 10.0
+      "date": "2026-12-31",
+      "rank": 10,
+      "price": 17.26,
+      "change_pct": 1.2317
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 38.0,
-  "best_rank": 38,
+  "avg_rank": 10.0,
+  "best_rank": 10,
   "trend": "stable"
 }

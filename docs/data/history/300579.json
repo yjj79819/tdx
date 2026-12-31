@@ -3,39 +3,15 @@
   "name": "数字认证",
   "history": [
     {
-      "date": "2026-11-04",
-      "rank": 1898
-    },
-    {
-      "date": "2026-11-29",
-      "rank": 1684
-    },
-    {
-      "date": "2026-11-30",
-      "rank": 753
-    },
-    {
-      "date": "2026-12-01",
-      "rank": 377
-    },
-    {
-      "date": "2026-12-02",
-      "rank": 127
-    },
-    {
-      "date": "2026-12-03",
-      "rank": 111
-    },
-    {
-      "date": "2026-12-04",
-      "rank": 77,
-      "price": 26.71,
-      "change_pct": -11.56
+      "date": "2026-12-31",
+      "rank": 96,
+      "price": 34.3,
+      "change_pct": 11.436
     }
   ],
-  "continuous_days": 7,
-  "monthly_count": 7,
-  "avg_rank": 718.1,
-  "best_rank": 77,
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 96.0,
+  "best_rank": 96,
   "trend": "stable"
 }

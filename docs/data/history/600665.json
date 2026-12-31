@@ -1,0 +1,17 @@
+{
+  "code": "600665",
+  "name": "天地源",
+  "history": [
+    {
+      "date": "2026-12-31",
+      "rank": 62,
+      "price": 3.3,
+      "change_pct": 7.4919
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 62.0,
+  "best_rank": 62,
+  "trend": "stable"
+}

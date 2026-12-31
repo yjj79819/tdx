@@ -3,15 +3,15 @@
   "name": "科森科技",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 84,
-      "price": 31.34,
-      "change_pct": 10.0035
+      "date": "2026-12-31",
+      "rank": 86,
+      "price": 32.89,
+      "change_pct": 10.0
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 84.0,
-  "best_rank": 84,
+  "avg_rank": 86.0,
+  "best_rank": 86,
   "trend": "stable"
 }
