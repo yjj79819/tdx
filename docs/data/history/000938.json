@@ -3,15 +3,15 @@
   "name": "紫光股份",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 5,
+      "date": "2027-01-01",
+      "rank": 8,
       "price": 27.9,
-      "change_pct": 10.02
+      "change_pct": 10.0158
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 5.0,
-  "best_rank": 5,
+  "avg_rank": 8.0,
+  "best_rank": 8,
   "trend": "stable"
 }

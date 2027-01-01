@@ -3,27 +3,15 @@
   "name": "宁波中百",
   "history": [
     {
-      "date": "2026-10-26",
-      "rank": 1924
-    },
-    {
-      "date": "2026-11-11",
-      "rank": 414
-    },
-    {
-      "date": "2026-11-12",
-      "rank": 167
-    },
-    {
-      "date": "2026-11-13",
-      "rank": 100,
-      "price": 16.3,
-      "change_pct": 8.67
+      "date": "2027-01-01",
+      "rank": 74,
+      "price": 12.24,
+      "change_pct": 9.973
     }
   ],
-  "continuous_days": 4,
-  "monthly_count": 4,
-  "avg_rank": 651.2,
-  "best_rank": 100,
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 74.0,
+  "best_rank": 74,
   "trend": "stable"
 }

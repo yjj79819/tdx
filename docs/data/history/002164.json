@@ -3,15 +3,15 @@
   "name": "宁波东力",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 67,
+      "date": "2027-01-01",
+      "rank": 20,
       "price": 28.58,
-      "change_pct": 10.01
+      "change_pct": 10.0077
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 67.0,
-  "best_rank": 67,
+  "avg_rank": 20.0,
+  "best_rank": 20,
   "trend": "stable"
 }

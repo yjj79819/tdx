@@ -3,15 +3,15 @@
   "name": "电科网安",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 7,
+      "date": "2027-01-01",
+      "rank": 3,
       "price": 33.04,
-      "change_pct": 5.9
+      "change_pct": 5.8974
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 7.0,
-  "best_rank": 7,
+  "avg_rank": 3.0,
+  "best_rank": 3,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "兰石重装",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 26,
+      "date": "2027-01-01",
+      "rank": 68,
       "price": 7.11,
-      "change_pct": 2.16
+      "change_pct": 2.1552
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 26.0,
-  "best_rank": 26,
+  "avg_rank": 68.0,
+  "best_rank": 68,
   "trend": "stable"
 }

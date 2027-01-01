@@ -3,15 +3,15 @@
   "name": "模塑科技",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 97,
+      "date": "2027-01-01",
+      "rank": 65,
       "price": 20.35,
       "change_pct": 10.0
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 97.0,
-  "best_rank": 97,
+  "avg_rank": 65.0,
+  "best_rank": 65,
   "trend": "stable"
 }

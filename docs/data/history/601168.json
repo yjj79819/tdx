@@ -1,0 +1,17 @@
+{
+  "code": "601168",
+  "name": "西部矿业",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "rank": 97,
+      "price": 28.18,
+      "change_pct": 9.9922
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 97.0,
+  "best_rank": 97,
+  "trend": "stable"
+}

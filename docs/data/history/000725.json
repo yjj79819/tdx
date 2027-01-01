@@ -3,15 +3,15 @@
   "name": "京东方A",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 44,
+      "date": "2027-01-01",
+      "rank": 82,
       "price": 4.2,
-      "change_pct": 3.19
+      "change_pct": 3.1941
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 44.0,
-  "best_rank": 44,
+  "avg_rank": 82.0,
+  "best_rank": 82,
   "trend": "stable"
 }

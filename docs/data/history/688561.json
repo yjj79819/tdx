@@ -3,15 +3,15 @@
   "name": "奇安信",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 61,
+      "date": "2027-01-01",
+      "rank": 33,
       "price": 47.45,
-      "change_pct": 20.01
+      "change_pct": 20.0051
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 61.0,
-  "best_rank": 61,
+  "avg_rank": 33.0,
+  "best_rank": 33,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "大唐电信",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 64,
+      "date": "2027-01-01",
+      "rank": 32,
       "price": 7.23,
       "change_pct": 7.27
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 64.0,
-  "best_rank": 64,
+  "avg_rank": 32.0,
+  "best_rank": 32,
   "trend": "stable"
 }

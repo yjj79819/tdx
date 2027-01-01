@@ -3,15 +3,15 @@
   "name": "宇信科技",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 47,
+      "date": "2027-01-01",
+      "rank": 81,
       "price": 24.4,
-      "change_pct": 6.78
+      "change_pct": 6.7834
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 47.0,
-  "best_rank": 47,
+  "avg_rank": 81.0,
+  "best_rank": 81,
   "trend": "stable"
 }

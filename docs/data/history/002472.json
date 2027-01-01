@@ -3,15 +3,15 @@
   "name": "双环传动",
   "history": [
     {
-      "date": "2026-12-25",
-      "rank": 49,
-      "price": 56.5,
-      "change_pct": -0.7
+      "date": "2027-01-01",
+      "rank": 41,
+      "price": 58.89,
+      "change_pct": 6.956
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 49.0,
-  "best_rank": 49,
+  "avg_rank": 41.0,
+  "best_rank": 41,
   "trend": "stable"
 }

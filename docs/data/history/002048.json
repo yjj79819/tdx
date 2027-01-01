@@ -1,0 +1,17 @@
+{
+  "code": "002048",
+  "name": "宁波华翔",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "rank": 59,
+      "price": 22.86,
+      "change_pct": 10.0096
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 59.0,
+  "best_rank": 59,
+  "trend": "stable"
+}

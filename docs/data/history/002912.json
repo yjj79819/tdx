@@ -3,15 +3,15 @@
   "name": "中新赛克",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 42,
+      "date": "2027-01-01",
+      "rank": 21,
       "price": 31.28,
-      "change_pct": 9.99
+      "change_pct": 9.9859
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 42.0,
-  "best_rank": 42,
+  "avg_rank": 21.0,
+  "best_rank": 21,
   "trend": "stable"
 }

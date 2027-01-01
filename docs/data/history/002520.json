@@ -3,15 +3,15 @@
   "name": "日发精机",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 56,
+      "date": "2027-01-01",
+      "rank": 66,
       "price": 8.47,
-      "change_pct": 2.29
+      "change_pct": 2.2947
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 56.0,
-  "best_rank": 56,
+  "avg_rank": 66.0,
+  "best_rank": 66,
   "trend": "stable"
 }

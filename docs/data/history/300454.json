@@ -3,15 +3,15 @@
   "name": "深信服",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 69,
+      "date": "2027-01-01",
+      "rank": 29,
       "price": 205.99,
-      "change_pct": 15.66
+      "change_pct": 15.6597
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 69.0,
-  "best_rank": 69,
+  "avg_rank": 29.0,
+  "best_rank": 29,
   "trend": "stable"
 }

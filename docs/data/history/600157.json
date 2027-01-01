@@ -3,15 +3,15 @@
   "name": "永泰能源",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 34,
+      "date": "2027-01-01",
+      "rank": 57,
       "price": 0.87,
-      "change_pct": 1.16
+      "change_pct": 1.1628
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 34.0,
-  "best_rank": 34,
+  "avg_rank": 57.0,
+  "best_rank": 57,
   "trend": "stable"
 }

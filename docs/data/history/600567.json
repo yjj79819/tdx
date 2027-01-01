@@ -3,15 +3,15 @@
   "name": "山鹰国际",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 89,
+      "date": "2027-01-01",
+      "rank": 69,
       "price": 0.34,
-      "change_pct": -10.53
+      "change_pct": -10.5263
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 89.0,
-  "best_rank": 89,
+  "avg_rank": 69.0,
+  "best_rank": 69,
   "trend": "stable"
 }

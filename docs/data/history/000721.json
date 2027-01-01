@@ -3,15 +3,15 @@
   "name": "西安饮食",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 20,
+      "date": "2027-01-01",
+      "rank": 47,
       "price": 8.08,
-      "change_pct": -6.91
+      "change_pct": -6.9124
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 20.0,
-  "best_rank": 20,
+  "avg_rank": 47.0,
+  "best_rank": 47,
   "trend": "stable"
 }

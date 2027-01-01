@@ -3,15 +3,15 @@
   "name": "楚天龙",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 31,
+      "date": "2027-01-01",
+      "rank": 27,
       "price": 14.72,
-      "change_pct": 10.01
+      "change_pct": 10.0149
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 31.0,
-  "best_rank": 31,
+  "avg_rank": 27.0,
+  "best_rank": 27,
   "trend": "stable"
 }

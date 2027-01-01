@@ -3,15 +3,15 @@
   "name": "拓普集团",
   "history": [
     {
-      "date": "2026-12-24",
-      "rank": 97,
-      "price": 53.55,
-      "change_pct": 5.6213
+      "date": "2027-01-01",
+      "rank": 96,
+      "price": 51.23,
+      "change_pct": 6.5073
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 97.0,
-  "best_rank": 97,
+  "avg_rank": 96.0,
+  "best_rank": 96,
   "trend": "stable"
 }

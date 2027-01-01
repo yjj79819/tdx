@@ -1,0 +1,17 @@
+{
+  "code": "603803",
+  "name": "瑞斯康达",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "rank": 86,
+      "price": 8.53,
+      "change_pct": 10.0645
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 86.0,
+  "best_rank": 86,
+  "trend": "stable"
+}

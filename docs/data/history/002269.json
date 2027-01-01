@@ -1,0 +1,17 @@
+{
+  "code": "002269",
+  "name": "美邦服饰",
+  "history": [
+    {
+      "date": "2027-01-01",
+      "rank": 94,
+      "price": 0.37,
+      "change_pct": -9.7561
+    }
+  ],
+  "continuous_days": 1,
+  "monthly_count": 1,
+  "avg_rank": 94.0,
+  "best_rank": 94,
+  "trend": "stable"
+}

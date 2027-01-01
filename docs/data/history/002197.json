@@ -3,15 +3,15 @@
   "name": "证通电子",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 13,
+      "date": "2027-01-01",
+      "rank": 15,
       "price": 8.64,
-      "change_pct": 10.06
+      "change_pct": 10.0637
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 13.0,
-  "best_rank": 13,
+  "avg_rank": 15.0,
+  "best_rank": 15,
   "trend": "stable"
 }

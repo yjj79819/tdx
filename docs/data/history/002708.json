@@ -3,15 +3,15 @@
   "name": "光洋股份",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 22,
+      "date": "2027-01-01",
+      "rank": 61,
       "price": 33.5,
-      "change_pct": 8.66
+      "change_pct": 8.6604
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 22.0,
-  "best_rank": 22,
+  "avg_rank": 61.0,
+  "best_rank": 61,
   "trend": "stable"
 }

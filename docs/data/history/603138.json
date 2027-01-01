@@ -3,15 +3,15 @@
   "name": "海量数据",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 65,
+      "date": "2027-01-01",
+      "rank": 51,
       "price": 17.41,
-      "change_pct": 9.98
+      "change_pct": 9.981
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 65.0,
-  "best_rank": 65,
+  "avg_rank": 51.0,
+  "best_rank": 51,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "绿盟科技",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 40,
+      "date": "2027-01-01",
+      "rank": 54,
       "price": 19.75,
-      "change_pct": 13.9
+      "change_pct": 13.8985
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 40.0,
-  "best_rank": 40,
+  "avg_rank": 54.0,
+  "best_rank": 54,
   "trend": "stable"
 }

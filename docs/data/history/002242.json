@@ -3,15 +3,15 @@
   "name": "九阳股份",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 11,
+      "date": "2027-01-01",
+      "rank": 10,
       "price": 21.93,
-      "change_pct": -7.0
+      "change_pct": -6.9975
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 11.0,
-  "best_rank": 11,
+  "avg_rank": 10.0,
+  "best_rank": 10,
   "trend": "stable"
 }

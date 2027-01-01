@@ -3,15 +3,15 @@
   "name": "星网锐捷",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 25,
+      "date": "2027-01-01",
+      "rank": 37,
       "price": 29.98,
-      "change_pct": 8.0
+      "change_pct": 7.9971
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 25.0,
-  "best_rank": 25,
+  "avg_rank": 37.0,
+  "best_rank": 37,
   "trend": "stable"
 }

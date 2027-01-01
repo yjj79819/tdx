@@ -3,15 +3,15 @@
   "name": "京北方",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 49,
+      "date": "2027-01-01",
+      "rank": 25,
       "price": 13.99,
-      "change_pct": 9.98
+      "change_pct": 9.9843
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 49.0,
-  "best_rank": 49,
+  "avg_rank": 25.0,
+  "best_rank": 25,
   "trend": "stable"
 }

@@ -3,15 +3,15 @@
   "name": "网宿科技",
   "history": [
     {
-      "date": "2026-12-31",
-      "rank": 52,
+      "date": "2027-01-01",
+      "rank": 30,
       "price": 23.41,
-      "change_pct": 19.99
+      "change_pct": 19.9897
     }
   ],
   "continuous_days": 1,
   "monthly_count": 1,
-  "avg_rank": 52.0,
-  "best_rank": 52,
+  "avg_rank": 30.0,
+  "best_rank": 30,
   "trend": "stable"
 }
